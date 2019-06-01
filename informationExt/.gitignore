@@ -1,0 +1,9 @@
+*.pyc
+*/data/output/*
+*/data/dataset*.json
+*DS_Store
+*egg-info
+*__pycache__*
+__pycache__
+cache/*
+*cache*

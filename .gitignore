@@ -1,0 +1,11 @@
+*.pyc
+*/data/output/*
+*.json
+*.pdf
+*png
+*DS_Store
+*egg-info
+*__pycache__*
+__pycache__
+cache/*
+*cache*
