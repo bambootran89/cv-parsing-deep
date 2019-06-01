@@ -149,9 +149,9 @@ if __name__ == '__main__':
                             "_publication", "_soft-skill", "_bod", "_gpa", "_sex",'expected-salary'}
 
     accepted = set(['key_value_name', 'key_value_dob', 'key_value_address',
-                    'key_tel', 'key_email', 'value_name', 'key_acadamic-degree', 'key_address', 'value_email',
-                    'value_tel',
-                    'value_address', 'value_dob', 'key_name', 'key_dob', 'value_acadamic-degree', 'key_value_tel',
+                    'key_tel', 'key_email', 'value_name', 'key_acadamic-degree',
+                    'key_address', 'value_email','value_tel','value_address', 'value_dob',
+                    'key_name', 'key_dob', 'value_acadamic-degree', 'key_value_tel',
                     'key_value_email'])
 
     def generate_more_data(org_data, i=0, is_delete=False, is_fake_location=False, is_block_delete=False, is_swap=True):

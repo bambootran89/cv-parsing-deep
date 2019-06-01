@@ -15,6 +15,7 @@ from graphcnn import modeling as modeling, optimization as optimization
 
 def get_key_value_model(v, adj, input_text, is_training, num_class_key, num_class_value, init_checkpoint,
                         global_step, sess=None, config=PassportConfig()):
+
     current_V = tf.keras.layers.Concatenate()([v, input_text])
 
     key_layer1 = make_dropout_layer(current_V, is_training)
@@ -36,26 +37,23 @@ def get_key_value_model(v, adj, input_text, is_training, num_class_key, num_clas
                                      name='final_key', with_bn=False,
                                      with_act_func=False)
 
-    #value_layer1 = tf.concat([current_V, output_key], -1)
-
-    #value_layer1 = make_dropout_layer(value_layer1, is_training)
 
     value_layer2 = make_graphcnn_layer(current_V, adj, config.graphcnn_value_layer, is_training, global_step)
 
     value_layer2 = make_dropout_layer(value_layer2, is_training)
 
-    value_layer3 = make_graphcnn_layer(tf.concat([key_layer3, value_layer2], -1), adj, config.graphcnn_key_layer*3//4,
+    value_layer3 = make_graphcnn_layer(tf.concat([key_layer2, value_layer2], -1), adj, config.graphcnn_key_layer*3//4,
                                        is_training, global_step)
 
     value_layer3 = make_dropout_layer(value_layer3, is_training)
 
-    value_layer4 = make_graphcnn_layer(tf.concat([key_layer4, value_layer3], -1), adj, config.graphcnn_key_layer*2//4,
+    value_layer4 = make_graphcnn_layer(tf.concat([key_layer3, value_layer3], -1), adj, config.graphcnn_key_layer*2//4,
                                        is_training, global_step)
 
     value_layer4 = make_dropout_layer(value_layer4, is_training)
 
-    value_layer2 = tf.concat([value_layer4, output_key], -1)
-    output_value = make_graphcnn_layer(value_layer2, adj,
+    value_layer4 = tf.concat([value_layer4, output_key], -1)
+    output_value = make_graphcnn_layer(value_layer4, adj,
                                        num_class_value, is_training, global_step,
                                        name='final_value', with_bn=False,
                                        with_act_func=False)

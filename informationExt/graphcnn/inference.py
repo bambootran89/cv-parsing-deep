@@ -193,7 +193,7 @@ class GraphCnnModel(object):
 
 if __name__ == '__main__':
 
-    test_sample = "../../labeled/B225_nguyễn văn nam_java_Tranghunt.json"
+    test_sample = "../test.json"
     graph_model = GraphCnnModel()
     import time
     time1 = time.time()

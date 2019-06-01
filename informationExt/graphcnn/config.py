@@ -1,9 +1,9 @@
 class PassportConfig:
 
-    max_features = 400
+    max_features = 600
     egde = 4
-    graphcnn_key_layer = 200
-    graphcnn_value_layer = 200
+    graphcnn_key_layer = 400
+    graphcnn_value_layer = 400
     default_model_path = "weights"
     default_class_path = "weights/classes_sum.json"
     default_tfidf_path = "weights/tfidf_tokenizer.joblib"

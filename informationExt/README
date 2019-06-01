@@ -1,9 +1,1 @@
-step 1: download sourcecode
-git clone https://gitlab.com/vnpt_innovation_cv/graph_cnn_doc_info_extraction.git
-step 2: preparing train/val/test data
-cd graph_cnn_doc_info_extraction
-python preprocessing_data/sum_data.py
-step 3: train
-CUDA_VISIBLE_DEVICES=0 sh train.sh
-step 4: test
-CUDA_VISIBLE_DEVICES=0 sh eval.sh
+will preparing in next some days
