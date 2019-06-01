@@ -9,3 +9,5 @@
 __pycache__
 cache/*
 *cache*
+*ipynb_checkpoints
+*idea
