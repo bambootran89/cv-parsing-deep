@@ -1,0 +1,1064 @@
+{
+    "text_line0": {
+      "value": "Hoang Trong Hieu",
+      "location": [
+        71,
+        23,
+        111,
+        271
+      ],
+      "label": "value_name"
+    },
+    "text_line1": {
+      "value": "BUSINESS ANALYST",
+      "location": [
+        114,
+        23,
+        131,
+        138
+      ],
+      "label": "value_current-position"
+    },
+    "text_line2": {
+      "value": "Contact information",
+      "location": [
+        206,
+        23,
+        230,
+        187
+      ],
+      "label": "key_personal-info"
+    },
+    "text_line3": {
+      "value": "December 07, 1994",
+      "location": [
+        237,
+        100,
+        251,
+        193
+      ],
+      "label": "value_dob"
+    },
+    "text_line4": {
+      "value": "Date of birth",
+      "location": [
+        237,
+        23,
+        251,
+        81
+      ],
+      "label": "key_dob"
+    },
+    "text_line5": {
+      "value": "Male",
+      "location": [
+        255,
+        100,
+        269,
+        124
+      ],
+      "label": "value_sex"
+    },
+    "text_line6": {
+      "value": "Gender",
+      "location": [
+        255,
+        23,
+        269,
+        57
+      ],
+      "label": "key_sex"
+    },
+    "text_line7": {
+      "value": "Phone",
+      "location": [
+        274,
+        23,
+        288,
+        53
+      ],
+      "label": "key_tel"
+    },
+    "text_line8": {
+      "value": "0969777504",
+      "location": [
+        274,
+        100,
+        288,
+        161
+      ],
+      "label": "value_tel"
+    },
+    "text_line9": {
+      "value": "tronghieuqhi@gmail.com",
+      "location": [
+        292,
+        100,
+        306,
+        220
+      ],
+      "label": "value_email"
+    },
+    "text_line10": {
+      "value": "Email",
+      "location": [
+        292,
+        23,
+        306,
+        49
+      ],
+      "label": "key_email"
+    },
+    "text_line11": {
+      "value": "Hanoi, Vietnam",
+      "location": [
+        310,
+        100,
+        325,
+        173
+      ],
+      "label": "value_address"
+    },
+    "text_line12": {
+      "value": "Address",
+      "location": [
+        310,
+        23,
+        325,
+        62
+      ],
+      "label": "key_address"
+    },
+    "text_line13": {
+      "value": "Website",
+      "location": [
+        329,
+        23,
+        343,
+        61
+      ],
+      "label": "key_personal-website"
+    },
+    "text_line14": {
+      "value": "fb.com/tronghieuqhi",
+      "location": [
+        329,
+        100,
+        343,
+        198
+      ],
+      "label": "value_personal-website"
+    },
+    "text_line15": {
+      "value": "Career Goals",
+      "location": [
+        373,
+        23,
+        397,
+        128
+      ],
+      "label": "key_career-objective"
+    },
+    "text_line16": {
+      "value": "- Short-term objectives: Seeking for a suitable,",
+      "location": [
+        403,
+        23,
+        418,
+        240
+      ],
+      "label": "value_career-objective"
+    },
+    "text_line17": {
+      "value": "stable and long-lasting job, from that",
+      "location": [
+        418,
+        23,
+        432,
+        197
+      ],
+      "label": "value_career-objective"
+    },
+    "text_line18": {
+      "value": "relentlessly keep learning on the purpose of",
+      "location": [
+        433,
+        23,
+        447,
+        230
+      ],
+      "label": "value_career-objective"
+    },
+    "text_line19": {
+      "value": "enhancing knowledge and working",
+      "location": [
+        447,
+        23,
+        461,
+        187
+      ],
+      "label": "value_career-objective"
+    },
+    "text_line20": {
+      "value": "experience.",
+      "location": [
+        462,
+        23,
+        476,
+        77
+      ],
+      "label": "value_career-objective"
+    },
+    "text_line21": {
+      "value": "- Long-term objectives: Successfully become",
+      "location": [
+        491,
+        23,
+        505,
+        235
+      ],
+      "label": "value_career-objective"
+    },
+    "text_line22": {
+      "value": "a professional Team Leader before the age of",
+      "location": [
+        506,
+        23,
+        520,
+        240
+      ],
+      "label": "value_career-objective"
+    },
+    "text_line23": {
+      "value": "28 and move further.",
+      "location": [
+        520,
+        23,
+        534,
+        122
+      ],
+      "label": "value_career-objective"
+    },
+    "text_line24": {
+      "value": "Personal Introduction",
+      "location": [
+        560,
+        23,
+        585,
+        199
+      ],
+      "label": "key_sum"
+    },
+    "text_line25": {
+      "value": "- Be a social and out-going person",
+      "location": [
+        591,
+        23,
+        605,
+        184
+      ],
+      "label": "value_sum"
+    },
+    "text_line26": {
+      "value": "- Be willing to listen to others’ comments to",
+      "location": [
+        605,
+        23,
+        620,
+        228
+      ],
+      "label": "value_sum"
+    },
+    "text_line27": {
+      "value": "complete myself",
+      "location": [
+        620,
+        23,
+        634,
+        102
+      ],
+      "label": "value_sum"
+    },
+    "text_line28": {
+      "value": "- Be highly responsible of work together with",
+      "location": [
+        635,
+        23,
+        649,
+        233
+      ],
+      "label": "value_sum"
+    },
+    "text_line29": {
+      "value": "daily duties",
+      "location": [
+        649,
+        23,
+        664,
+        77
+      ],
+      "label": "value_sum"
+    },
+    "text_line30": {
+      "value": "Skills",
+      "location": [
+        689,
+        23,
+        714,
+        66
+      ],
+      "label": "key_skill"
+    },
+    "text_line31": {
+      "value": "Logical thinking and creative",
+      "location": [
+        720,
+        23,
+        734,
+        159
+      ],
+      "label": "value_skill"
+    },
+    "text_line32": {
+      "value": "English",
+      "location": [
+        750,
+        23,
+        764,
+        57
+      ],
+      "label": "value_skill"
+    },
+    "text_line33": {
+      "value": "Office",
+      "location": [
+        780,
+        23,
+        794,
+        51
+      ],
+      "label": "value_skill"
+    },
+    "text_line34": {
+      "value": "Communication Skills",
+      "location": [
+        810,
+        23,
+        824,
+        126
+      ],
+      "label": "value_skill"
+    },
+    "text_line35": {
+      "value": "Educational Background",
+      "location": [
+        206,
+        257,
+        230,
+        456
+      ],
+      "label": "key_edu"
+    },
+    "text_line36": {
+      "value": "August 2013 - June 2017",
+      "location": [
+        231,
+        459,
+        246,
+        577
+      ],
+      "label": "value_edu-year"
+    },
+    "text_line37": {
+      "value": "University of Engineer and Technology – Vietnam National",
+      "location": [
+        253,
+        257,
+        267,
+        539
+      ],
+      "label": "value_edu-shool"
+    },
+    "text_line38": {
+      "value": "University",
+      "location": [
+        267,
+        257,
+        282,
+        305
+      ],
+      "label": "value_edu-shool"
+    },
+    "text_line39": {
+      "value": "Major: Information Technology",
+      "location": [
+        282,
+        257,
+        296,
+        404
+      ],
+      "label": "value_edu-major"
+    },
+    "text_line40": {
+      "value": "Degree Classification: Good",
+      "location": [
+        297,
+        257,
+        311,
+        389
+      ],
+      "label": "key_value_gpa"
+    },
+    "text_line41": {
+      "value": "Professional Experience",
+      "location": [
+        337,
+        257,
+        361,
+        454
+      ],
+      "label": "key_exp"
+    },
+    "text_line42": {
+      "value": "June 2016 - September 2017",
+      "location": [
+        362,
+        441,
+        376,
+        577
+      ],
+      "label": "value_exp-year"
+    },
+    "text_line43": {
+      "value": "FRAMGIA VIETNAM INC.,",
+      "location": [
+        383,
+        257,
+        398,
+        380
+      ],
+      "label": "value_exp-company"
+    },
+    "text_line44": {
+      "value": "Application Software Development Engineer",
+      "location": [
+        398,
+        257,
+        412,
+        466
+      ],
+      "label": "value_exp-title"
+    },
+    "text_line45": {
+      "value": "** Main responsibilities",
+      "location": [
+        427,
+        257,
+        441,
+        368
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line46": {
+      "value": "+ StayJapan Project (Aug 2016 – Dec 2016):",
+      "location": [
+        442,
+        257,
+        456,
+        474
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line47": {
+      "value": "- Project goals: Connecting hotel booking and accommocation",
+      "location": [
+        456,
+        257,
+        471,
+        564
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line48": {
+      "value": "renting systems in Japan",
+      "location": [
+        471,
+        257,
+        485,
+        377
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line49": {
+      "value": "- Scale: 7 persons",
+      "location": [
+        486,
+        257,
+        500,
+        352
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line50": {
+      "value": "- Demonstration, request analysis and development of Web",
+      "location": [
+        500,
+        257,
+        514,
+        548
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line51": {
+      "value": "application (on Ruby on Rails Framework basis), mapping hotel",
+      "location": [
+        515,
+        257,
+        529,
+        557
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line52": {
+      "value": "booking and accommodation renting systems in Japan",
+      "location": [
+        529,
+        257,
+        544,
+        519
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line53": {
+      "value": "+ Homeup Project (Jan 2017 – Sep 2017)",
+      "location": [
+        559,
+        257,
+        573,
+        460
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line54": {
+      "value": "- Project goals: Developing website capable of letting users",
+      "location": [
+        573,
+        257,
+        587,
+        548
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line55": {
+      "value": "create web pages by their references",
+      "location": [
+        588,
+        257,
+        602,
+        432
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line56": {
+      "value": "- Scale: 25 persons",
+      "location": [
+        602,
+        257,
+        617,
+        358
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line57": {
+      "value": "- Demonstration, request analysis and development of Web",
+      "location": [
+        617,
+        257,
+        631,
+        548
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line58": {
+      "value": "application (on Ruby on Rails Framework basis) which allow clients",
+      "location": [
+        632,
+        257,
+        646,
+        576
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line59": {
+      "value": "to create web pages or blog pages by their own references (as",
+      "location": [
+        646,
+        257,
+        661,
+        553
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line60": {
+      "value": "same as Wordpress)",
+      "location": [
+        661,
+        257,
+        675,
+        356
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line61": {
+      "value": "October 2017 - Now",
+      "location": [
+        682,
+        484,
+        696,
+        577
+      ],
+      "label": "value_exp-year"
+    },
+    "text_line62": {
+      "value": "VIETTEL INSTITUTE OF RESEARCH AND DEVELOPMENT",
+      "location": [
+        703,
+        257,
+        717,
+        531
+      ],
+      "label": "value_current-company"
+    },
+    "text_line63": {
+      "value": "(VIETTEL R&D)",
+      "location": [
+        718,
+        257,
+        732,
+        329
+      ],
+      "label": "value_current-company"
+    },
+    "text_line64": {
+      "value": "Software Development Engineer",
+      "location": [
+        732,
+        257,
+        747,
+        410
+      ],
+      "label": "value_current-position"
+    },
+    "text_line65": {
+      "value": "** Main responsibilities",
+      "location": [
+        761,
+        257,
+        776,
+        368
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line66": {
+      "value": "+ Tank Simulation Project (Oct 2017 – Dec 2017)",
+      "location": [
+        776,
+        257,
+        790,
+        496
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line67": {
+      "value": "- Project goals: Creating simulation of interior tank cabin",
+      "location": [
+        791,
+        257,
+        805,
+        538
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line68": {
+      "value": "- Scale: 12 persons",
+      "location": [
+        805,
+        257,
+        820,
+        358
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line69": {
+      "value": "- Request analysis and development of program interface for",
+      "location": [
+        820,
+        257,
+        834,
+        556
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line70": {
+      "value": "interior tank cabin simulation",
+      "location": [
+        835,
+        257,
+        849,
+        396
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line71": {
+      "value": "Team-working",
+      "location": [
+        843,
+        23,
+        857,
+        91
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line72": {
+      "value": "Certifications",
+      "location": [
+        890,
+        23,
+        915,
+        132
+      ],
+      "label": "key_cert"
+    },
+    "text_line73": {
+      "value": "TOEIC Certificate with score 645",
+      "location": [
+        937,
+        23,
+        951,
+        177
+      ],
+      "label": "value_edu-cer"
+    },
+    "text_line74": {
+      "value": "Awards",
+      "location": [
+        977,
+        23,
+        1002,
+        85
+      ],
+      "label": "key_achievement"
+    },
+    "text_line75": {
+      "value": "2017",
+      "location": [
+        916,
+        218,
+        930,
+        242
+      ],
+      "label": "None"
+    },
+    "text_line76": {
+      "value": "2016",
+      "location": [
+        1002,
+        218,
+        1017,
+        242
+      ],
+      "label": "None"
+    },
+    "text_line77": {
+      "value": "Young Employee with the best performace in",
+      "location": [
+        1024,
+        23,
+        1038,
+        236
+      ],
+      "label": "value_achievement"
+    },
+    "text_line78": {
+      "value": "2016 of Framgia Vietnam Inc.,",
+      "location": [
+        1039,
+        23,
+        1053,
+        166
+      ],
+      "label": "value_achievement"
+    },
+    "text_line79": {
+      "value": "Interests",
+      "location": [
+        1079,
+        23,
+        1103,
+        94
+      ],
+      "label": "None"
+    },
+    "text_line80": {
+      "value": "Soccer",
+      "location": [
+        1109,
+        23,
+        1124,
+        56
+      ],
+      "label": "None"
+    },
+    "text_line81": {
+      "value": "Reading books and",
+      "location": [
+        1128,
+        23,
+        1142,
+        114
+      ],
+      "label": "None"
+    },
+    "text_line82": {
+      "value": "special is Nguyen Nhat",
+      "location": [
+        1142,
+        23,
+        1157,
+        132
+      ],
+      "label": "None"
+    },
+    "text_line83": {
+      "value": "Anh books",
+      "location": [
+        1157,
+        23,
+        1171,
+        73
+      ],
+      "label": "None"
+    },
+    "text_line84": {
+      "value": "Swimming",
+      "location": [
+        1109,
+        132,
+        1124,
+        182
+      ],
+      "label": "None"
+    },
+    "text_line85": {
+      "value": "Watch hornor film",
+      "location": [
+        1128,
+        132,
+        1142,
+        217
+      ],
+      "label": "None"
+    },
+    "text_line86": {
+      "value": "+ VECO Project (Jan 2018 – Now)",
+      "location": [
+        856,
+        257,
+        871,
+        424
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line87": {
+      "value": "- Project goals: Developing PLM System (Project Lifecycle",
+      "location": [
+        871,
+        257,
+        885,
+        542
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line88": {
+      "value": "Management System) for work controlling of the entire Institute",
+      "location": [
+        886,
+        257,
+        900,
+        560
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line89": {
+      "value": "- Scale: 1 persons",
+      "location": [
+        900,
+        257,
+        915,
+        352
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line90": {
+      "value": "- Demonstration, request analysis and feature development for",
+      "location": [
+        915,
+        257,
+        929,
+        565
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line91": {
+      "value": "VECO Web System (as same as Redmine) on purpose of more",
+      "location": [
+        929,
+        257,
+        944,
+        552
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line92": {
+      "value": "effective work controlling and writing user guideline.",
+      "location": [
+        944,
+        257,
+        958,
+        505
+      ],
+      "label": "value_exp-detail"
+    },
+    "text_line93": {
+      "value": "Extra-Curriculum Activities",
+      "location": [
+        984,
+        257,
+        1009,
+        473
+      ],
+      "label": "None"
+    },
+    "text_line94": {
+      "value": "October 2013 - August 2014",
+      "location": [
+        1009,
+        445,
+        1024,
+        577
+      ],
+      "label": "None"
+    },
+    "text_line95": {
+      "value": "VOLUNTEER COMMITTEE AT VIETNAM NATIONAL UNIVERSITY",
+      "location": [
+        1031,
+        257,
+        1045,
+        567
+      ],
+      "label": "None"
+    },
+    "text_line96": {
+      "value": "Volunteer",
+      "location": [
+        1045,
+        257,
+        1060,
+        303
+      ],
+      "label": "None"
+    },
+    "text_line97": {
+      "value": "- Joined in University Entrance Exam Support Campaign in 2014 &",
+      "location": [
+        1060,
+        257,
+        1074,
+        574
+      ],
+      "label": "None"
+    },
+    "text_line98": {
+      "value": "2015",
+      "location": [
+        1075,
+        257,
+        1089,
+        281
+      ],
+      "label": "None"
+    },
+    "text_line99": {
+      "value": "September 2013 - June 2017",
+      "location": [
+        1095,
+        438,
+        1110,
+        577
+      ],
+      "label": "None"
+    },
+    "text_line100": {
+      "value": "CLASS MONITORING TEAM",
+      "location": [
+        1117,
+        257,
+        1131,
+        391
+      ],
+      "label": "None"
+    },
+    "text_line101": {
+      "value": "Secretary",
+      "location": [
+        1132,
+        257,
+        1146,
+        302
+      ],
+      "label": "None"
+    },
+    "text_line102": {
+      "value": "- Secretary of Ho Chi Minh Communist Youth Union of the Class",
+      "location": [
+        1146,
+        257,
+        1160,
+        565
+      ],
+      "label": "None"
+    },
+    "text_line103": {
+      "value": "K58CC, University of Engineer and Technology – Vietnam National",
+      "location": [
+        1161,
+        257,
+        1175,
+        572
+      ],
+      "label": "None"
+    },
+    "text_line104": {
+      "value": "University",
+      "location": [
+        1175,
+        257,
+        1190,
+        304
+      ],
+      "label": "None"
+    },
+    "text_line105": {
+      "value": "© topcv.vn",
+      "location": [
+        1667,
+        530,
+        1681,
+        578
+      ],
+      "label": "None"
+    },
+    "name": "T295_Hoàng Trọng Hiếu_BA_vnw.json"
+  }
+
