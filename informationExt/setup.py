@@ -3,14 +3,14 @@ import setuptools
 setuptools.setup(
     name="graphcnn",
     version="0.0.1",
-    author="VNPT-IT INNOVATION",
-    author_email="vnpt.innovation@gmail.com",
+    author="bambootran89",
+    author_email="bambootran89@gmail.com",
     description="Project for AI module integration",
     install_requires=[
     ],
     url="https://github.com/pypa/sampleproject",
     packages=setuptools.find_packages(),
-    package_data={'graphcnn': ['data/ouput/*']},
+    package_data={'graphcnn': ['weights/*']},
     include_package_data=True,
     classifiers=[
         "Programming Language :: Python :: 3",
