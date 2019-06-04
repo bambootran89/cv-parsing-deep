@@ -271,7 +271,7 @@ class HTMLConverter(PDFConverter):
     def write(self, text):
         if self.codec:
             text = text.encode(self.codec)
-        self.outfp.write(text)
+        self.outfp.write(text.decode('utf-8'))
         return
 
     def write_header(self):
@@ -445,7 +445,7 @@ class XMLConverter(PDFConverter):
     def write(self, text):
         if self.codec:
             text = text.encode(self.codec)
-        self.outfp.write(text)
+        self.outfp.write(text.decode('utf-8'))
         return
 
     def write_header(self):
