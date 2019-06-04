@@ -1,1 +1,13 @@
-will preparing in next some days
+install:
+
+python3 setup.py install
+
+train:
+
+1. collect label dataset
+2. run data_sum.py to generate train/dev/test dataset
+3. run sh graphcnn/train.sh
+
+Evaluate:
+
+run sh graphcnn/eval.sh
