@@ -2,23 +2,25 @@
 __author__ = 'Bamboo'
 import glob
 import numpy as np
-import re, json
-from graphcnn.model.tokenization import Tokenizer
+
+from graphcnn.embedding import Tfidfmodel
 from sklearn.model_selection import train_test_split
 
 import argparse
 parser = argparse.ArgumentParser()
 from graphcnn.utility.md_config import MdConfig
 
-
+import json, re
 config = MdConfig({
     'json_path':'../../labeled',
     'root_path':'./'
 })
-# get arguments
+
+
 def get_config():
     config, unparsed = parser.parse_known_args()
     return config
+
 
 data_arg = parser.add_argument_group('Data')
 data_arg.add_argument('--json_path', type=str, default=config.get_path('json_path'), help="json label dataset directory")
@@ -77,9 +79,8 @@ def create_standard_data(json_dir):
             result = {}
             for p in data:
                 result, offset, count, acc_classes = get_textline(data[p], result, offset, count)
-                accepted_classes+=acc_classes
+                accepted_classes += acc_classes
             result['name'] = f.split("/")[-1]
-
             l_result.append(result)
 
     return l_result, sorted(list(set(accepted_classes)))
@@ -139,8 +140,8 @@ if __name__ == '__main__':
             if l!='None':
                 swap_dict_label_value[l] = swap_dict_label_value.get(l,[])+[case[key]['value']]
 
-    #more data
-    #more data
+    #more embedding
+    #more embedding
     can_be_removed = {'value_skill', 'value_soft', 'value_lang', 'value_exp-detail'}
 
     can_not_be_swapped = {'value_sum', 'value_exp-year', 'value_exp-title', 'value_edu-major','value_achievement'
@@ -152,7 +153,7 @@ if __name__ == '__main__':
                     'key_tel', 'key_email', 'value_name', 'key_acadamic-degree',
                     'key_address', 'value_email','value_tel','value_address', 'value_dob',
                     'key_name', 'key_dob', 'value_acadamic-degree', 'key_value_tel',
-                    'key_value_email'])
+                    'key_value_email', 'key_skill', 'value_skill', 'key_edu','value_edu-major-school','value_acadamic-degree'])
 
     def generate_more_data(org_data, i=0, is_delete=False, is_fake_location=False, is_block_delete=False, is_swap=True):
         import copy
@@ -261,7 +262,7 @@ if __name__ == '__main__':
             if v is not None and v !="" and v!=" ":
                 values.append(v)
 
-    tokenizer = Tokenizer()
+    tokenizer = Tfidfmodel()
     tokenizer.fit_on_texts(values)
 
     from sklearn.externals import joblib

@@ -4,9 +4,10 @@ from graphcnn.data_accessor import DataAccessor
 from graphcnn.model.graph_cnn import model_fn_builder, input_fn_builder
 import tensorflow as tf
 import os
+from graphcnn.embedding import Word2VecModel
+from graphcnn.embedding import Tfidfmodel
+import numpy as np
 from sklearn.externals import joblib
-from graphcnn.model.tokenization import Tokenizer
-
 from graphcnn.utility.md_config import MdConfig
 flags = tf.flags
 FLAGS = flags.FLAGS
@@ -17,7 +18,8 @@ config = MdConfig({
     "train_dataset": "data/dataset_train_sum.json",
     "val_dataset": "data/dataset_val_sum.json",
     "classes": "data/classes_sum.json",
-    'tfidf':"data/tfidf_tokenizer.joblib"
+    'tfidf':"data/tfidf_tokenizer.joblib",
+    'vocab':"data/vocabs.npy"
 })
 ## Required parameters
 
@@ -52,13 +54,16 @@ flags.DEFINE_string(
     "tfidf", config.get_path('tfidf'),
     "tfidf")
 
+flags.DEFINE_string(
+    "vocab", config.get_path('vocab'),
+    "vocab")
 
 flags.DEFINE_bool("do_train", False, "Whether to run training.")
 
 flags.DEFINE_bool("do_eval", False, "Whether to run eval on the dev set.")
 
 flags.DEFINE_integer("batch_size", 1, "Total batch size for training.")
-flags.DEFINE_float("num_train_epochs", 100,
+flags.DEFINE_float("num_train_epochs", 50,
                            "Total number of training epochs to perform.")
 
 flags.DEFINE_float(
@@ -105,9 +110,10 @@ if __name__ == "__main__":
                                        path_list_classes=FLAGS.classes)
 
     tokenizer = joblib.load(FLAGS.tfidf)
+    vocab = np.load(FLAGS.vocab,allow_pickle=True).item()
 
     daiichidataAccessor.load()
-    trainset, testset, corpus, classes_key, classes_value, num_features = daiichidataAccessor.preprocess(tokenizer)
+    trainset, testset, corpus, classes_key, classes_value, num_features = daiichidataAccessor.preprocess(tokenizer,vocab)
 
     param = dict()
     param['num_vertex_feature'] = num_features

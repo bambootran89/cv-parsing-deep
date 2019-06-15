@@ -18,9 +18,9 @@ def get_key_value_model(v, adj, input_text, is_training, num_class_key, num_clas
 
     current_V = tf.keras.layers.Concatenate()([v, input_text])
 
-    key_layer1 = make_dropout_layer(current_V, is_training)
+    layer1 = make_dropout_layer(current_V, is_training)
 
-    key_layer2 = make_graphcnn_layer(key_layer1, adj, config.graphcnn_key_layer, is_training, global_step)
+    key_layer2 = make_graphcnn_layer(layer1, adj, config.graphcnn_key_layer, is_training, global_step)
 
     key_layer2 = make_dropout_layer(key_layer2, is_training)
 
@@ -37,22 +37,20 @@ def get_key_value_model(v, adj, input_text, is_training, num_class_key, num_clas
                                      name='final_key', with_bn=False,
                                      with_act_func=False)
 
-
-    value_layer2 = make_graphcnn_layer(current_V, adj, config.graphcnn_value_layer, is_training, global_step)
+    value_layer2 = make_graphcnn_layer(layer1, adj, config.graphcnn_value_layer, is_training, global_step)
 
     value_layer2 = make_dropout_layer(value_layer2, is_training)
 
-    value_layer3 = make_graphcnn_layer(tf.concat([key_layer2, value_layer2], -1), adj, config.graphcnn_key_layer*3//4,
+    value_layer3 = make_graphcnn_layer(tf.concat([key_layer3, value_layer2], -1), adj, config.graphcnn_key_layer*3//4,
                                        is_training, global_step)
 
     value_layer3 = make_dropout_layer(value_layer3, is_training)
 
-    value_layer4 = make_graphcnn_layer(tf.concat([key_layer3, value_layer3], -1), adj, config.graphcnn_key_layer*2//4,
+    value_layer4 = make_graphcnn_layer(tf.concat([key_layer4, value_layer3], -1), adj, config.graphcnn_key_layer*2//4,
                                        is_training, global_step)
 
     value_layer4 = make_dropout_layer(value_layer4, is_training)
 
-    value_layer4 = tf.concat([value_layer4, output_key], -1)
     output_value = make_graphcnn_layer(value_layer4, adj,
                                        num_class_value, is_training, global_step,
                                        name='final_value', with_bn=False,
@@ -85,6 +83,7 @@ def get_key_value_model(v, adj, input_text, is_training, num_class_key, num_clas
                                                  init_string))
 
     return output_key, output_value
+
 
 
 def model_fn_builder(num_features, num_class_key, num_class_value, init_checkpoint, learning_rate,
@@ -135,7 +134,7 @@ def model_fn_builder(num_features, num_class_key, num_class_value, init_checkpoi
                                                                      labels=lb_value,
                                                                      weights=weights_value + 2.0 * m_value_f)
 
-        main_loss = tf.reduce_mean(key_cross_entropy) + 5.0 * tf.reduce_mean(value_cross_entropy)
+        main_loss = tf.reduce_mean(key_cross_entropy) + 10.0 * tf.reduce_mean(value_cross_entropy)
 
         loss = main_loss
         output_spec = None

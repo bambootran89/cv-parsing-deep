@@ -6,7 +6,6 @@ import xml.etree.ElementTree as ET
 from graphcnn.preprocessing_data.sum_data import get_textline
 from graphcnn.inference import GraphCnnModel
 
-
 def charactor_level_parsing(tree):
     state = -1
     pre_state = -1
@@ -55,7 +54,7 @@ def charactor_level_parsing(tree):
     return page
 
 
-def pdf2json(graph_model,inputfile):
+def pdf2json(graph_model, inputfile):
     """
     :param inputfile:
     :return:
@@ -90,9 +89,11 @@ def pdf2json(graph_model,inputfile):
     return key, value
 
 if __name__ == '__main__':
+
     graph_model = GraphCnnModel()
-    key, value =pdf2json(graph_model,"./cv_sample/U86_AI.pdf")
+    key, value = pdf2json(graph_model,"./cv_sample/cv-anhdv-backend_20190520_113953585.pdf")
     print("key", key)
+    print("-" * 200)
     print("value", value)
 
 

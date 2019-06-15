@@ -4,9 +4,10 @@ from graphcnn.model.graph_cnn import get_key_value_model
 from graphcnn.data_accessor import InputDataAccessor
 import os
 import numpy as np
-from sklearn.externals import joblib
 import argparse
-
+from graphcnn.embedding import Word2VecModel
+from graphcnn.embedding import Tfidfmodel
+from sklearn.externals import joblib
 from graphcnn.config import PassportConfig
 
 tf.logging.set_verbosity(tf.logging.DEBUG)
@@ -24,13 +25,14 @@ config = get_config()
 
 
 class GraphCnnModel(object):
-    def __init__(self, class_path=None, model_path=None, tfidf_path = None, num_feature_path=None,is_training=False,
-                 config=PassportConfig()):
+    def __init__(self, class_path=None, model_path=None, embedding_path = None, num_feature_path=None, vocab_path=None,
+                 is_training=False, config=PassportConfig()):
 
         default_model_path = config.default_model_path
         default_class_path = config.default_class_path
-        default_tfidf_path = config.default_tfidf_path
+        default_embedding_path = config.default_embedding_path
         default_num_feature_path = config.default_num_feature_path
+        default_vocab_path = config.default_vocab_path
         self.output_key = None
         self.output_value = None
         self.sess = None
@@ -48,22 +50,27 @@ class GraphCnnModel(object):
 
         if class_path is None:
             class_path = os.path.join(self.current_dir, default_class_path)
-        if tfidf_path is None:
-            tfidf_path = os.path.join(self.current_dir, default_tfidf_path)
+        if embedding_path is None:
+            embedding_path = os.path.join(self.current_dir, default_embedding_path)
         if num_feature_path is None:
             num_feature_path = os.path.join(self.current_dir, default_num_feature_path)
 
+        if vocab_path is None:
+            vocab_path = os.path.join(self.current_dir, default_vocab_path)
+
+        self.vocab = np.load(vocab_path,allow_pickle=True).item()
         # tf.reset_default_graph()
         self.g = tf.Graph()
 
         self.is_training = is_training
         self.global_step = None
         self.input_data_accessor = InputDataAccessor(class_path)
-        self.tokenizer = joblib.load(tfidf_path)
+        self.tokenizer = joblib.load(embedding_path)
         self.num_feature = np.load(num_feature_path)
 
         self.classes_value = self.input_data_accessor.classes_value
         self.classes_key = self.input_data_accessor.classes_key
+
         self.load_model()
 
 
@@ -99,12 +106,10 @@ class GraphCnnModel(object):
                                                                          sess=self.sess,
                                                                          )
 
-
     def predict(self, json_input):
+        input_text, v, adj, graph = self.input_data_accessor.preprocess(self.tokenizer, json_input,self.vocab)
         with self.g.as_default():
             with self.sess.as_default():
-                input_text, v, adj, graph = self.input_data_accessor.preprocess(self.tokenizer, json_input)
-
                 v = np.expand_dims(v,0)
                 input_text = np.expand_dims(input_text, 0)
                 adj = np.expand_dims(adj,0)
@@ -114,16 +119,9 @@ class GraphCnnModel(object):
                                                       self.input_text: input_text,
                                                       self.adj: adj})
 
-
-
-                #print(key)
-
-                #value = "0  0  0  0  5  0  6  0  9  0  4  0 11  0  2  0 10  0 12  0  1  0  7  0 3  0  8  0  0".split(" ")
-                #value = [int(i.strip()) for i in value if len(i.strip()) >0]
                 return self.post_process(graph, self.classes_key,key[0]), self.post_process(graph,self.classes_value,value[0])
 
         return None, None
-
 
     def post_process(self, graph, name_class, pred):
         assigned_keys = []

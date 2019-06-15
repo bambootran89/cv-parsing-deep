@@ -4,6 +4,7 @@ import tensorflow as tf
 import numpy as np
 import json
 from graphcnn.config import PassportConfig
+from graphcnn.vocab import *
 
 def save_to_tfrecord(emb_v, v, adj, lb_key, lb_value, mark_key, mark_value, mark_key_focus, mark_value_focus,
                      output_filename):
@@ -39,7 +40,7 @@ def save_to_tfrecord(emb_v, v, adj, lb_key, lb_value, mark_key, mark_value, mark
 
 
 class DataAccessor(object):
-    def __init__(self, path_list_train, path_list_val, path_list_classes, config=PassportConfig(),*args, **kwargs):
+    def __init__(self, path_list_train, path_list_val, path_list_classes, config=PassportConfig(), *args, **kwargs):
         self.io_object = None
         self.dataset = None
         self.datasets = {"train": path_list_train, "val": path_list_val,
@@ -59,8 +60,6 @@ class DataAccessor(object):
         self.mark_value_focus = None
         self.config = config
 
-
-
     def load(self, *args, **kwargs):
         """ Function to load dataset using io object and dataset information
 
@@ -77,13 +76,11 @@ class DataAccessor(object):
             with open(self.datasets["val"]) as f:
                 self.dataset_test = json.load(f)
 
-
         with open(self.datasets["classes"]) as f:
             classes = json.load(f)
-            
-
-            self.classes_value = [classes[0]] + [cl for cl in classes if "value" in cl]# + [classes[-1]]
-            self.classes_key = [classes[0]] + [cl for cl in classes if "key" in cl]# + [classes[-1]]
+            import re
+            self.classes_value = sorted(list(set([classes[0]] + [re.sub("key_","",cl) for cl in classes if "value" in cl])))  # + [classes[-1]]
+            self.classes_key = sorted(list(set([classes[0]] + [re.sub("value_","",cl) for cl in classes if "key" in cl] ))) # + [classes[-1]]
 
             self.mark_key = [1] * len(self.classes_key)
             self.mark_key[0] = self.mark_key[-1] = 0
@@ -91,18 +88,18 @@ class DataAccessor(object):
             self.mark_value[0] = self.mark_value[-1] = 0
 
             self.mark_key_focus = None
-            self.mark_value_focus = [1 if ("name" in cl\
-                                           or "tel" in cl\
-                                           or "email" in cl\
-                                           or "current-position" in cl\
-                                           or "address" in cl\
-                                           or "edu-major" in cl\
-                                           or "acadamic-degree" in cl\
-                                           or "edu-shool" in cl\
+            self.mark_value_focus = [1 if ("name" in cl \
+                                           or "tel" in cl \
+                                           or "email" in cl \
+                                           or "current-position" in cl \
+                                           or "address" in cl \
+                                           or "edu-major" in cl \
+                                           or "acadamic-degree" in cl \
+                                           or "edu-shool" in cl \
                                            or "skill" in cl) else 0 for cl in self.classes_value]
 
-            self.mark_key_focus = [1 if ("name" in cl\
-                                         or "tel" in cl\
+            self.mark_key_focus = [1 if ("name" in cl \
+                                         or "tel" in cl \
                                          or "email" in cl \
                                          or "current-position" in cl \
                                          or "address" in cl \
@@ -111,25 +108,24 @@ class DataAccessor(object):
                                          or "edu-shool" in cl \
                                          or "skill" in cl) else 0 for cl in self.classes_key]
 
-
-    def preprocess(self, tokenizer, *arg, **kwargs):
+    def preprocess(self, tokenizer, vocab,*arg, **kwargs):
         """ Function to preprocess dataset/input into a standard that algorithm can process
 
         :param dataset_info: information of the dataset that needs preprocessing
         :param arg: additional arguments
         :param kwargs: additional arguments in form of key-value
-        :return: pre-processed data ready to pass into algorithm
+        :return: pre-processed embedding ready to pass into algorithm
         """
         trainset = None
-        testset  = None
+        testset = None
         self.num_features = -1
         if self.dataset_train:
-            trainset, self.num_features = self._get_graph_mats(self.dataset_train, tokenizer)
+            trainset, self.num_features = self._get_graph_mats(self.dataset_train, tokenizer, vocab)
         if self.dataset_test:
-            testset, self.num_features = self._get_graph_mats(self.dataset_test, tokenizer)
+            testset, self.num_features = self._get_graph_mats(self.dataset_test, tokenizer, vocab)
         return trainset, testset, self.corpus, self.classes_key, self.classes_value, self.num_features
 
-    def _get_graph_mats(self, dataset, tokenizer):
+    def _get_graph_mats(self, dataset, tokenizer, vocab):
 
         tfrecord_files = []
 
@@ -166,14 +162,9 @@ class DataAccessor(object):
 
             g = Graph(data, None)
 
-            max_x = max(n.x + n.w for n in g.nodes)
-            max_y = max(n.y + n.h for n in g.nodes)
-            
             for n in g.nodes:
-                vertex_type = 3
 
                 if n in g.text_lines:
-                    vertex_type = 0
                     lb = data[n.name]['label']
                     if not self.config.mode_debug and lb != 'None':
                         # print row and column to debug
@@ -188,23 +179,19 @@ class DataAccessor(object):
                             col = cell.col
                             if row:
                                 print('row: ', [c.get_text()
-                                              for c in row.cell_list])
+                                                for c in row.cell_list])
                             if col:
                                 print('col: ', [c.get_text()
-                                           for c in col.cell_list])
+                                                for c in col.cell_list])
                         print('-----------------------------------------')
                 elif n in g.table_cells:
-                    vertex_type = 1
                     lb = 'tablecell'
                 elif n in g.cols:
-                    vertex_type = 2
                     lb = 'None'
                 elif n in g.rows:
-                    vertex_type = 3
                     lb = 'None'
 
-                V.append(get_vertex_features(
-                    n, max_x, max_y, vertex_type))
+                V.append(get_vertex_features(n, vocab))
 
                 embedding_V.append(get_vertex_tfidf(n, tokenizer))
 
@@ -212,14 +199,14 @@ class DataAccessor(object):
                     index_key = self.classes_key.index(lb)
                     index_value = self.classes_value.index(lb)
                 else:
-                
+
                     if "key" in lb and 'value' not in lb:
                         try:
                             index_key = self.classes_key.index(lb)
                         except:
-                            index_value= self.classes_value.index("None")
+                            index_key = self.classes_key.index("None")
                             if self.config.mode_debug:
-                                print("---RELABLE---",lb,"---TO---None---")
+                                print("---RELABLE---", lb, "---TO---None---")
                         index_value = self.classes_value.index("None")
                     elif "key" not in lb and 'value' in lb:
                         index_key = self.classes_key.index("None")
@@ -228,22 +215,20 @@ class DataAccessor(object):
                         except:
                             index_value = self.classes_value.index("None")
                             if self.config.mode_debug:
-                                print("---RELABLE----",lb,"---TO---None---")
+                                print("---RELABLE----", lb, "---TO---None---")
                     else:
-                        lb = lb.split("-")[-1]
-                        try:                        
-                            index_value = self.classes_value.index("value-"+lb)
-                            try:
-                                index_key = self.classes_key.index("key-"+lb)
-                            except:
-                                index_key = self.classes_key.index("key_master-"+lb)
+                        lb = lb.split("_")[-1]
+                        try:
+                            index_value = self.classes_value.index("value_" + lb)
+                            index_key = self.classes_key.index("key_" + lb)
+
                             if self.config.mode_debug:
                                 print("pass here!")
                         except:
                             index_value = self.classes_value.index("None")
                             index_key = self.classes_key.index("None")
                             if self.config.mode_debug:
-                                print("+++RELABEL+++",lb, "+++TO+++None+++")
+                                print("+++RELABEL+++", lb, "+++TO+++None+++")
 
                 mark_key.append(self.mark_key[index_key])
                 mark_value.append(self.mark_value[index_value])
@@ -291,27 +276,27 @@ class InputDataAccessor(object):
         :return: loaded dataset in binary form
         """
         with open(class_path) as f:
+            import re
             classes = json.load(f)
 
-            self.classes_value = [classes[0]] + [cl for cl in classes if "value" in cl]  # + [classes[-1]]
-            self.classes_key = [classes[0]] + [cl for cl in classes if "key" in cl]  # + [classes[-1]]
+            self.classes_value = sorted(list(set([classes[0]] + [re.sub("key_","",cl) for cl in classes if "value" in cl])))  # + [classes[-1]]
+            self.classes_key = sorted(list(set([classes[0]] + [re.sub("value_","",cl) for cl in classes if "key" in cl])))  # + [classes[-1]]
 
-
-    def preprocess(self, tokenizer, json_input, *arg, **kwargs):
+    def preprocess(self, tokenizer, json_input, vocab ,*arg, **kwargs):
         """ Function to preprocess dataset/input into a standard that algorithm can process
 
         :param dataset_info: information of the dataset that needs preprocessing
         :param arg: additional arguments
         :param kwargs: additional arguments in form of key-value
-        :return: pre-processed data ready to pass into algorithm
+        :return: pre-processed embedding ready to pass into algorithm
         """
 
         if json_input:
-            graph_data = self._get_graph_mats(json_input, tokenizer)
+            graph_data = self._get_graph_mats(json_input, tokenizer, vocab)
 
         return graph_data
 
-    def _get_graph_mats(self, json_input, tokenizer):
+    def _get_graph_mats(self, json_input, tokenizer, vocab):
 
         if not isinstance(json_input, dict):
             with open(json_input) as f:
@@ -324,13 +309,8 @@ class InputDataAccessor(object):
 
         g = Graph(data, None)
 
-        max_x = max(n.x + n.w for n in g.nodes)
-        max_y = max(n.y + n.h for n in g.nodes)
-
         for n in g.nodes:
-            vertex_type = 3
             if n in g.text_lines:
-                vertex_type = 0
                 # print row and column to debug
                 if self.config.mode_debug:
                     cell = n.parent
@@ -350,17 +330,8 @@ class InputDataAccessor(object):
                                             for c in col.cell_list])
                     print('-----------------------------------------')
 
-            elif n in g.table_cells:
-                vertex_type = 1
 
-            elif n in g.cols:
-                vertex_type = 2
-
-            elif n in g.rows:
-                vertex_type = 3
-
-            V.append(get_vertex_features(n, max_x, max_y, vertex_type))
-
+            V.append(get_vertex_features(n, vocab))
             embedding_V.append(get_vertex_tfidf(n, tokenizer))
 
         V = np.array(V)
@@ -369,24 +340,7 @@ class InputDataAccessor(object):
         return embedding_V, V, np.array(g.adj), g
 
 
-def _is_contain_number(text):
-    import re
-    text = re.sub("[.,]", "", re.sub(" ", "", text))
-    if re.search("\d{2,}", text):
-        return True
-    else:
-        return False
-
-def _is_capital(text):
-    import re
-    text = re.sub(" ", "", text)
-    return all(map(str.isupper, text))
-
-def _is_capital_in_fist_leter(text):
-    text = "".join(map(lambda x: x[0], [t for t in text.split(" ") if len(t) > 0] ))
-    return all(map(str.isupper, text))
-
-def get_vertex_features(vertex, max_x, max_y, vertex_type=0):
+def get_vertex_features(vertex, vocab):
     features = []
     try:
         text = vertex.get_text()
@@ -394,15 +348,32 @@ def get_vertex_features(vertex, max_x, max_y, vertex_type=0):
         text = "TABLE"
 
     if True:
-        hand_features = np.array([
-                _is_capital(text),
-                _is_capital_in_fist_leter(text), \
-                _is_contain_number(text),\
-            ]).astype(float)
+        hand_features = np.array(
+            is_name(text, vocab['name'])\
+            + is_email(text)\
+            + is_contain_key(text, vocab['key_address'])\
+            + is_contain_key(text, vocab['key_tel'])\
+            + is_contain_key(text, vocab['key_dob'])\
+            + is_contain_key(text, vocab['key_edu_school']) \
+            + is_contain_key(text, vocab['key_edu_major']) \
+            + is_contain_key(text, vocab['value_edu_major']) \
+            + is_contain_key(text, vocab['key_acadamic_degree']) \
+            + is_contain_key(text, vocab['value_acadamic_degree'], request=['dr.sc','d.sc','sc.d','ph.d','phd','ba',
+                                                                            'bsc','bs','prof','m.d','m.s','m.sc','b.s',
+                                                                            'b.sc','dr.']) \
+            + is_contain_key(text, vocab['key_skill']) \
+            #+ is_contain_key(text, vocab['key_exp']) \
+            + is_contain_key(text, vocab['key_edu']) \
+            + get_futures(text, vocab['skills'])
+            #+ is_contain_key(text, vocab['key_exp_title'])\
+            #+ get_futures(text, vocab['exp']) \
+            #+ get_futures(text, vocab['value_exp-title'])
+            ).astype(float)
 
         features.append(hand_features)
 
     return np.concatenate(features)
+
 
 def get_vertex_tfidf(vertex, tokenizer):
     try:
@@ -411,9 +382,3 @@ def get_vertex_tfidf(vertex, tokenizer):
         text = "TABLE"
     vec = tokenizer.texts_to_sequences([text]).flatten()
     return vec
-
-
-
-
-
-
