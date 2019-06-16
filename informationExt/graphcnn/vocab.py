@@ -1,9 +1,11 @@
 import re
+import dateutil.parser as dparser
 
 def is_name(name, vocabs):
-    name = re.sub(r'[\(\):]', '', name)
+    name = re.sub(r'[\(\):•]', '', name)
     name = name.strip()
     tockens = name.lower().split(" ")[:5]
+
     in_vocabs = []
     for n in tockens:
         in_vocabs.append(n in vocabs)
@@ -58,10 +60,28 @@ def generate_ngrams(s, n):
     ngrams = zip(*[tokens[i:] for i in range(n)])
     return [" ".join(ngram) for ngram in ngrams]
 
+
 def get_futures(s,list_vocabs):
     fea = []
     for index in range(0, len(list_vocabs)):
         check = [i in list_vocabs[index] for i in generate_ngrams(s, index+1)]
         fea.append(1.0*sum(check)/(len(check)+1e-6))
     return fea
+
+
+def detect_numbers(text):
+    phone_regex = re.compile(r"(\+420)?\s*?(\d{3})\s*?(\d{3})\s*?(\d{3})")
+    if len(phone_regex.findall(text)):
+        return [1.0]
+    else:
+        return [0.0]
+
+def is_contain_date(text):
+    try:
+        dparser.parse(text, fuzzy=True)
+        return [1.0]
+    except:
+        return [0.0]
+
+
 

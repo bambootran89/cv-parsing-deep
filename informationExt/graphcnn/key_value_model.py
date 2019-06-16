@@ -198,17 +198,22 @@ if __name__ == "__main__":
         tf.logging.info("  Batch size = %d", FLAGS.batch_size)
 
         # hooks = [hvd.BroadcastGlobalVariablesHook(0)]
+        for n in range(int(FLAGS.num_train_epochs)):
+            train_spec = tf.estimator.TrainSpec(input_fn=train_input_fn)
+            eval_spec = tf.estimator.EvalSpec(input_fn=eval_input_fn)
+            result = tf.estimator.train_and_evaluate(estimator, train_spec, eval_spec)
+            print(result)
 
-        estimator.train(input_fn=train_input_fn, max_steps=num_train_steps, )  # hooks=hooks)
-        result = estimator.evaluate(
-            input_fn=eval_input_fn, steps=len(testset), )  # hooks=hooks)
+        #estimator.train(input_fn=train_input_fn, max_steps=num_train_steps, )  # hooks=hooks)
+        #result = estimator.evaluate(
+        #    input_fn=eval_input_fn, steps=len(testset), )  # hooks=hooks)
 
-        output_eval_file = os.path.join(FLAGS.output_dir, "eval_results.txt")
-        with tf.gfile.GFile(output_eval_file, "w") as writer:
-            tf.logging.info("***** Eval results *****")
-            for key in sorted(result.keys()):
-                tf.logging.info("  %s = %s", key, str(result[key]))
-                writer.write("%s = %s\n" % (key, str(result[key])))
+        #output_eval_file = os.path.join(FLAGS.output_dir, "eval_results.txt")
+        #with tf.gfile.GFile(output_eval_file, "w") as writer:
+        #    tf.logging.info("***** Eval results *****")
+        #    for key in sorted(result.keys()):
+        #        tf.logging.info("  %s = %s", key, str(result[key]))
+        #        writer.write("%s = %s\n" % (key, str(result[key])))
 
     if FLAGS.do_eval:
         tf.logging.info("***** Running evaluation *****")

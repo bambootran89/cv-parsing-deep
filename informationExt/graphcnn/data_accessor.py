@@ -6,6 +6,7 @@ import json
 from graphcnn.config import PassportConfig
 from graphcnn.vocab import *
 
+
 def save_to_tfrecord(emb_v, v, adj, lb_key, lb_value, mark_key, mark_value, mark_key_focus, mark_value_focus,
                      output_filename):
     def float_feature(value):
@@ -364,7 +365,9 @@ def get_vertex_features(vertex, vocab):
             + is_contain_key(text, vocab['key_skill']) \
             #+ is_contain_key(text, vocab['key_exp']) \
             + is_contain_key(text, vocab['key_edu']) \
-            + get_futures(text, vocab['skills'])
+            + get_futures(text, vocab['skills']) \
+            + detect_numbers(text) \
+            + is_contain_date(text)
             #+ is_contain_key(text, vocab['key_exp_title'])\
             #+ get_futures(text, vocab['exp']) \
             #+ get_futures(text, vocab['value_exp-title'])
