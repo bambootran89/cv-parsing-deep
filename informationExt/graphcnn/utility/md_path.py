@@ -13,7 +13,7 @@ class MdPath(dict):
         """
         :param model_root: path of model dict
         :param config_root: path of config dict
-        :param data_root: path od data dict
+        :param data_root: path od embedding dict
         """
         # self.root_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
         self.root_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -63,7 +63,7 @@ class MdPath(dict):
                 'R': root path,
                 'C': config path,
                 'M': model path,
-                'D': data path
+                'D': embedding path
         :return:
         """
         if i_path is not None:

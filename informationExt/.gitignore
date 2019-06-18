@@ -7,3 +7,5 @@
 __pycache__
 cache/*
 *cache*
+*txt
+*embedding/*
