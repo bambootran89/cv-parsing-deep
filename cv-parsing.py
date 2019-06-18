@@ -3,12 +3,10 @@
 
 # In[122]:
 
-
 import os 
 import xml.etree.ElementTree as ET
 import json
 from functools import cmp_to_key
-import re
 import numpy as np
 
 def charactor_level_parsing(tree):

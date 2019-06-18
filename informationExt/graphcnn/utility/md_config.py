@@ -64,7 +64,7 @@ class MdConfig(MdPath):
                 'R': root path,
                 'C': config path,
                 'M': model path,
-                'D': data path
+                'D': embedding path
         :return:
         """
         val = self.get(variable_name)
