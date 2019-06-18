@@ -40,7 +40,7 @@ def get_key_value_model(v, adj, input_text, is_training, num_class_key, num_clas
                                      name='final_key', with_bn=False,
                                      with_act_func=False)
 
-    value_layer2 = make_graphcnn_layer(layer2, adj, config.graphcnn_value_layer,
+    value_layer2 = make_graphcnn_layer(tf.concat([layer2, current_V],axis=-1), adj, config.graphcnn_value_layer,
                                        is_training, global_step, name='value_layer2')
 
     value_layer2 = make_dropout_layer(value_layer2, is_training, name='value_layer2_dropout')

@@ -10,6 +10,7 @@ from graphcnn.embedding import Word2VecModel
 from graphcnn.embedding import Tfidfmodel
 from sklearn.externals import joblib
 from graphcnn.config import PassportConfig
+import dateutil.parser as dparser
 
 tf.logging.set_verbosity(tf.logging.DEBUG)
 parser = argparse.ArgumentParser()
@@ -18,7 +19,6 @@ parser = argparse.ArgumentParser()
 def get_config():
     config, unparsed = parser.parse_known_args()
     return config
-
 
 data_arg = parser.add_argument_group('Data')
 data_arg.add_argument('--json_path', type=str, default=None, help="json label dataset directory")
@@ -33,9 +33,66 @@ def _value_auto_corect(values):
         'graphcnn_confidence': values['graphcnn_confidence'][index],
         'value':values['value'][index]
     }
-    return result
+    return [result]
 
-def _skill_auto_corect(values, threshold=0.95):
+def _dob_auto_correct(values):
+
+    index = np.argmax(values['graphcnn_confidence'])
+    result = {
+        'name':values['name'],
+        'graphcnn_confidence': values['graphcnn_confidence'][index],
+        'value':values['value'][index]
+    }
+    try:
+        dparser.parse(result['value'], fuzzy=True)
+        return [result]
+    except:
+        return None
+
+
+def _email_phone_auto_correct(values):
+    email = _email_auto_correct(values)
+    tel = _tel_auto_correct(values)
+    result = [i for i in [email, tel] if i]
+    if result:
+        return result
+    else:
+        return None
+
+
+def _email_auto_correct(values):
+    index = np.argmax(values['graphcnn_confidence'])
+    result = {
+        'name': "value_email",
+        'graphcnn_confidence': values['graphcnn_confidence'][index],
+        'value': values['value'][index]
+    }
+    pattern = "([a-zA-Z0-9_\-\.]+)@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.)|(([a-zA-Z0-9\-]+\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})(\]?)$"
+    email = re.search(pattern, result['value'])
+    if email:
+        result['value'] = email.group(0)
+        return result
+    else:
+        return None
+
+def _tel_auto_correct(values):
+
+    index = np.argmax(values['graphcnn_confidence'])
+    result = {
+        'name': "value_tel",
+        'graphcnn_confidence': values['graphcnn_confidence'][index],
+        'value': values['value'][index]
+    }
+
+    phone_regex = re.compile(r"([\(]*\+[84|65]+[\)]*)?\s*?(\d{3})\s*?(\d{3})\s*?(\d{3})")
+    tels = phone_regex.findall(result['value'])
+    if len(tels)>0:
+        result['value'] = " ".join(tels[-1])
+        return result
+    else:
+        return None
+
+def _skill_auto_corect(values, threshold=0.90):
 
     arr = np.array(values['graphcnn_confidence'])
     arr = np.argwhere(arr > threshold)
@@ -46,7 +103,30 @@ def _skill_auto_corect(values, threshold=0.95):
         'value': [values['value'][i] for i in range(len(values['value'])) if i in arr]
     }
 
-    return result
+    return [result]
+
+def _name_auto_correct(values):
+    index = np.argmax(values['graphcnn_confidence'])
+    result = {
+        'name': values['name'],
+        'graphcnn_confidence': values['graphcnn_confidence'][index],
+        'value': values['value'][index]
+    }
+    result['value'] = result['value'].split(":")[-1].strip()
+
+    return [result]
+
+
+def _address_auto_correct(values):
+    index = np.argmax(values['graphcnn_confidence'])
+    result = {
+        'name': values['name'],
+        'graphcnn_confidence': values['graphcnn_confidence'][index],
+        'value': values['value'][index]
+    }
+    result['value'] = result['value'].split(":")[-1].strip()
+
+    return [result]
 
 
 class GraphCnnModel(object):
@@ -98,10 +178,13 @@ class GraphCnnModel(object):
 
         self.load_model()
         self.auto_function_dict = {
+            'value_name': _name_auto_correct,
             'value_skill': _skill_auto_corect,
+            'value_dob': _dob_auto_correct,
+            'value_email':_email_phone_auto_correct,
+            'value_tel':_email_phone_auto_correct,
+            'value_address':_address_auto_correct
         }
-
-
 
     def load_model(self):
         """
@@ -172,7 +255,6 @@ class GraphCnnModel(object):
                 name_class[lb]
             except:
                 continue
-
             if name_class[lb] == 'None' or name_class[lb] == 'tablecell':
                 continue
 
@@ -220,7 +302,9 @@ class GraphCnnModel(object):
         result = []
 
         for d in data:
-            result.append(self.auto_correct(d['name'], d))
+            correct = self.auto_correct(d['name'], d)
+            if correct:
+                result+=correct
         return result
 
 
@@ -236,5 +320,3 @@ if __name__ == '__main__':
     print((time2-time1)/1)
     print("value",value)
     print("key",key)
-
-

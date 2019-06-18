@@ -91,7 +91,7 @@ def pdf2json(graph_model, inputfile):
 if __name__ == '__main__':
 
     graph_model = GraphCnnModel()
-    key, value = pdf2json(graph_model,"./cv_sample/4.pdf")
+    key, value = pdf2json(graph_model,"./cv_sample/V22_phạm thị mỹ lộc_BA_EDU.pdf")
     print("key", key)
     print("-" * 200)
     print("value", value)
