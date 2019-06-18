@@ -326,8 +326,8 @@ if __name__ == "__main__":
 
         # hooks = [hvd.BroadcastGlobalVariablesHook(0)]
 
-        #tf.estimator.train_and_evaluate(estimator_key, train_spec, key_eval_spec)
-        '''
+        tf.estimator.train_and_evaluate(estimator_key, train_spec, key_eval_spec)
+        
         for f in glob.glob("%s/%s/*" % (FLAGS.output_dir, "export/best_key_exporter")):
             source = f
             try:
@@ -335,7 +335,7 @@ if __name__ == "__main__":
                 shutil.copyfile(source, destination)
             except:
                 print("ERROR: ", f)
-        '''
+        
         tf.estimator.train_and_evaluate(estimator_value, train_spec, value_eval_spec)
 
 

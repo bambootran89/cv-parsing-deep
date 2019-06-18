@@ -11,5 +11,5 @@ class PassportConfig:
     default_num_feature_path = "weights/num_feature.npy"
     default_vocab_path = "weights/vocabs.npy"
     default_the_best_model = "weights/the_best_model/saved_model.pb"
-    threshold_confidence_score = 0.85
+    threshold_confidence_score = 0.60
     mode_debug = False

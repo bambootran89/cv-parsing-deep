@@ -5,6 +5,7 @@ from graphcnn.data_accessor import InputDataAccessor
 import os
 import numpy as np
 import argparse
+import re
 from graphcnn.embedding import Word2VecModel
 from graphcnn.embedding import Tfidfmodel
 from sklearn.externals import joblib
@@ -22,6 +23,30 @@ def get_config():
 data_arg = parser.add_argument_group('Data')
 data_arg.add_argument('--json_path', type=str, default=None, help="json label dataset directory")
 config = get_config()
+
+
+def _value_auto_corect(values):
+
+    index = np.argmax(values['graphcnn_confidence'])
+    result = {
+        'name':values['name'],
+        'graphcnn_confidence': values['graphcnn_confidence'][index],
+        'value':values['value'][index]
+    }
+    return result
+
+def _skill_auto_corect(values, threshold=0.95):
+
+    arr = np.array(values['graphcnn_confidence'])
+    arr = np.argwhere(arr > threshold)
+
+    result = {
+        'name': values['name'],
+        'graphcnn_confidence': [values['graphcnn_confidence'][i] for i in range(len(values['graphcnn_confidence'])) if i in arr],
+        'value': [values['value'][i] for i in range(len(values['value'])) if i in arr]
+    }
+
+    return result
 
 
 class GraphCnnModel(object):
@@ -72,6 +97,10 @@ class GraphCnnModel(object):
         self.classes_key = self.input_data_accessor.classes_key
 
         self.load_model()
+        self.auto_function_dict = {
+            'value_skill': _skill_auto_corect,
+        }
+
 
 
     def load_model(self):
@@ -123,6 +152,8 @@ class GraphCnnModel(object):
 
         return None, None
 
+    def auto_correct(self, key, values):
+        return self.auto_function_dict.get(key, _value_auto_corect)(values)
     def post_process(self, graph, name_class, pred):
         assigned_keys = []
         data = []
@@ -186,7 +217,11 @@ class GraphCnnModel(object):
                 field['graphcnn_confidence'] = [confidences[i]]
                 data.append(field)
 
-        return data
+        result = []
+
+        for d in data:
+            result.append(self.auto_correct(d['name'], d))
+        return result
 
 
 if __name__ == '__main__':
