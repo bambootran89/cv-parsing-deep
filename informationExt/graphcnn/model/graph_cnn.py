@@ -18,38 +18,42 @@ def get_key_value_model(v, adj, input_text, is_training, num_class_key, num_clas
 
     current_V = tf.keras.layers.Concatenate()([v, input_text])
 
-    layer1 = make_dropout_layer(current_V, is_training)
+    layer1 = make_dropout_layer(current_V, is_training, name='key_layer1_dropout')
 
-    key_layer2 = make_graphcnn_layer(layer1, adj, config.graphcnn_key_layer, is_training, global_step)
+    layer2 = make_graphcnn_layer(layer1, adj, config.graphcnn_key_layer,
+                                     is_training, global_step, name="key_layer2")
 
-    key_layer2 = make_dropout_layer(key_layer2, is_training)
+    layer2 = make_dropout_layer(layer2, is_training,name='key_layer2_dropout')
 
-    key_layer3 = make_graphcnn_layer(key_layer2, adj, config.graphcnn_key_layer*3//4, is_training, global_step)
+    #key_layer3 = make_graphcnn_layer(key_layer2, adj, config.graphcnn_key_layer*3//4,
+    #                                 is_training, global_step, name='key_layer3')
 
-    key_layer3 = make_dropout_layer(key_layer3, is_training)
+    #key_layer3 = make_dropout_layer(key_layer3, is_training, name='key_layer3_dropout')
 
-    key_layer4 = make_graphcnn_layer(key_layer3, adj, config.graphcnn_key_layer*2//4, is_training, global_step)
+    #key_layer4 = make_graphcnn_layer(key_layer3, adj, config.graphcnn_key_layer*2//4,
+    #                                 is_training, global_step, name="key_layer4")
 
-    key_layer4 = make_dropout_layer(key_layer4, is_training)
+    #key_layer4 = make_dropout_layer(key_layer4, is_training, name='key_layer4_dropout')
 
-    output_key = make_graphcnn_layer(key_layer4, adj,
+    output_key = make_graphcnn_layer(layer2, adj,
                                      num_class_key, is_training, global_step,
                                      name='final_key', with_bn=False,
                                      with_act_func=False)
 
-    value_layer2 = make_graphcnn_layer(layer1, adj, config.graphcnn_value_layer, is_training, global_step)
+    value_layer2 = make_graphcnn_layer(layer2, adj, config.graphcnn_value_layer,
+                                       is_training, global_step, name='value_layer2')
 
-    value_layer2 = make_dropout_layer(value_layer2, is_training)
+    value_layer2 = make_dropout_layer(value_layer2, is_training, name='value_layer2_dropout')
 
-    value_layer3 = make_graphcnn_layer(tf.concat([key_layer3, value_layer2], -1), adj, config.graphcnn_key_layer*3//4,
-                                       is_training, global_step)
+    value_layer3 = make_graphcnn_layer(value_layer2, adj, config.graphcnn_key_layer*3//4,
+                                       is_training, global_step, name='value_layer3')
 
-    value_layer3 = make_dropout_layer(value_layer3, is_training)
+    value_layer3 = make_dropout_layer(value_layer3, is_training, name='value_layer3_dropout')
 
-    value_layer4 = make_graphcnn_layer(tf.concat([key_layer4, value_layer3], -1), adj, config.graphcnn_key_layer*2//4,
-                                       is_training, global_step)
+    value_layer4 = make_graphcnn_layer(value_layer3, adj, config.graphcnn_key_layer*2//4,
+                                       is_training, global_step, name='value_layer4')
 
-    value_layer4 = make_dropout_layer(value_layer4, is_training)
+    value_layer4 = make_dropout_layer(value_layer4, is_training, name='value_layer4_dropout')
 
     output_value = make_graphcnn_layer(value_layer4, adj,
                                        num_class_value, is_training, global_step,
@@ -87,7 +91,7 @@ def get_key_value_model(v, adj, input_text, is_training, num_class_key, num_clas
 
 
 def model_fn_builder(num_features, num_class_key, num_class_value, init_checkpoint, learning_rate,
-                     num_train_steps, num_warmup_steps, use_tpu, config=PassportConfig()):
+                     num_train_steps, num_warmup_steps, use_tpu, config=PassportConfig(), is_key=False):
     """Returns `model_fn` closure for TPUEstimator."""
 
     def model_fn(features, labels, mode, params):  # pylint: disable=unused-argument
@@ -134,13 +138,18 @@ def model_fn_builder(num_features, num_class_key, num_class_value, init_checkpoi
                                                                      labels=lb_value,
                                                                      weights=weights_value + 2.0 * m_value_f)
 
-        main_loss = tf.reduce_mean(key_cross_entropy) + 10.0 * tf.reduce_mean(value_cross_entropy)
+        loss = tf.cond(tf.cast(is_key,tf.bool), lambda :10.0* tf.reduce_mean(key_cross_entropy) + tf.reduce_mean(value_cross_entropy),
+                            lambda : tf.reduce_mean(value_cross_entropy))
 
-        loss = main_loss
-        output_spec = None
         if mode == tf.estimator.ModeKeys.TRAIN:
-            train_op = optimization.create_optimizer(
-                loss, learning_rate, num_train_steps, num_warmup_steps, use_tpu)
+            tvars = tf.trainable_variables()
+            print(tvars)
+            if is_key:
+                train_op = optimization.create_optimizer(
+                    loss, learning_rate, num_train_steps, num_warmup_steps,tvars) #[x for x in tvars if 'key' in str(x)])
+            else:
+                train_op = optimization.create_optimizer(
+                    loss, learning_rate, num_train_steps, num_warmup_steps, [x for x in tvars if 'value' in str(x)])
 
             output_spec = tf.estimator.EstimatorSpec(mode=mode,
                                                      loss=loss,
@@ -318,7 +327,7 @@ def input_fn_builder(input_files,
         # For eval, we want no shuffling and parallel reading doesn't matter.
         if is_training:
             d = tf.data.Dataset.from_tensor_slices(tf.constant(input_files))
-            d = d.repeat()
+            d = d.repeat(params['iterations_per_loop'])
             d = d.shuffle(buffer_size=len(input_files))
 
             # `cycle_length` is the number of parallel files that get read.
@@ -336,7 +345,7 @@ def input_fn_builder(input_files,
             d = tf.data.TFRecordDataset(input_files)
             # Since we evaluate for a fixed number of steps we don't want to encounter
             # out-of-range exceptions.
-            d = d.repeat()
+            d = d.repeat(1)
 
         # We must `drop_remainder` on training because the TPU requires fixed
         # size dimensions. For eval, we assume we are evaluating on the CPU or GPU

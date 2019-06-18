@@ -1,6 +1,2 @@
-model_checkpoint_path: "model.ckpt-162690"
-all_model_checkpoint_paths: "model.ckpt-161370"
-all_model_checkpoint_paths: "model.ckpt-161700"
-all_model_checkpoint_paths: "model.ckpt-162030"
-all_model_checkpoint_paths: "model.ckpt-162360"
-all_model_checkpoint_paths: "model.ckpt-162690"
+model_checkpoint_path: "model.ckpt-46921"
+all_model_checkpoint_paths: "model.ckpt-46921"
