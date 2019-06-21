@@ -77,22 +77,23 @@ def _email_auto_correct(values):
 
 def _tel_auto_correct(values):
 
-    index = np.argmax(values['graphcnn_confidence'])
-    result = {
-        'name': "value_tel",
-        'graphcnn_confidence': values['graphcnn_confidence'][index],
-        'value': values['value'][index]
-    }
+    for index in range(len(values['value'])):
+        result = {
+            'name': "value_tel",
+            'graphcnn_confidence': values['graphcnn_confidence'][index],
+            'value': values['value'][index]
+        }
 
-    phone_regex = re.compile(r"([\(]*\+[84|65]+[\)]*)?\s*?(\d{3})\s*?(\d{3})\s*?(\d{3})")
-    tels = phone_regex.findall(result['value'])
-    if len(tels)>0:
-        result['value'] = " ".join(tels[-1])
-        return result
-    else:
-        return None
+        result['value'] = re.sub("\.|-","", result['value'])
+        phone_regex = re.compile(r"([\(]*\+[084|84|65|03]+[\)]*)?\s*?(\d{2,3})\s*?(\d{3})\s*?(\d{3,4})")
+        tels = phone_regex.findall(result['value'])
+        if len(tels)>0:
+            result['value'] = " ".join(tels[-1])
+            return result
 
-def _skill_auto_corect(values, threshold=0.90):
+    return None
+
+def _skill_auto_corect(values, threshold=0.93):
 
     arr = np.array(values['graphcnn_confidence'])
     arr = np.argwhere(arr > threshold)
@@ -124,7 +125,7 @@ def _address_auto_correct(values):
         'graphcnn_confidence': values['graphcnn_confidence'][index],
         'value': values['value'][index]
     }
-    result['value'] = result['value'].split(":")[-1].strip()
+    result['value'] = re.sub("\uf041","",result['value'].split(":")[-1].strip())
 
     return [result]
 
