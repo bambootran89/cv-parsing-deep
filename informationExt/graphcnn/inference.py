@@ -85,7 +85,7 @@ def _tel_auto_correct(values):
         }
 
         result['value'] = re.sub("\.|-","", result['value'])
-        phone_regex = re.compile(r"([\(]*\+[084|84|65|03]+[\)]*)?\s*?(\d{2,3})\s*?(\d{3})\s*?(\d{3,4})")
+        phone_regex = re.compile(r"([\(]*\+[084|84|65|03]+[\)]*)?\s*?(\d{2,3})\s*?(\d{3,4})\s*?(\d{3,4})")
         tels = phone_regex.findall(result['value'])
         if len(tels)>0:
             result['value'] = " ".join(tels[-1])
@@ -207,7 +207,6 @@ class GraphCnnModel(object):
 
                 self.global_step = tf.Variable(0, name='global_step', trainable=False,dtype=tf.int64)
 
-
                 self.output_key, self.output_value = get_key_value_model(self.v,
                                                                          self.adj,
                                                                          self.input_text,
@@ -227,17 +226,19 @@ class GraphCnnModel(object):
                 input_text = np.expand_dims(input_text, 0)
                 adj = np.expand_dims(adj,0)
 
-                value,key = self.sess.run([self.output_value, self.output_key],
+                value, key = self.sess.run([self.output_value, self.output_key],
                                            feed_dict={self.v: v,
                                                       self.input_text: input_text,
                                                       self.adj: adj})
 
-                return self.post_process(graph, self.classes_key,key[0]), self.post_process(graph,self.classes_value,value[0])
+                return self.post_process(graph, self.classes_key,key[0]), \
+                       self.post_process(graph, self.classes_value,value[0])
 
         return None, None
 
     def auto_correct(self, key, values):
         return self.auto_function_dict.get(key, _value_auto_corect)(values)
+
     def post_process(self, graph, name_class, pred):
         assigned_keys = []
         data = []
