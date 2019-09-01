@@ -1,15 +1,16 @@
 class PassportConfig:
 
-    max_features = 600
+    max_features = 300
+    max_seq_l = 20
     egde = 4
-    graphcnn_key_layer = 400
-    graphcnn_value_layer = 400
+    graphcnn_tag_layer = 64
     default_model_path = "weights"
     default_class_path = "weights/classes_sum.json"
-    default_tfidf_path = "weights/tfidf_tokenizer.joblib"
-    default_embedding_path = default_tfidf_path #"weights/pretrained_word2vec.bin"
+    default_vn_embedding_path = 'embedding/baomoi.window2.vn.model.bin'
+    default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin"
     default_num_feature_path = "weights/num_feature.npy"
-    default_vocab_path = "weights/vocabs.npy"
-    default_the_best_model = "weights/the_best_model/saved_model.pb"
-    threshold_confidence_score = 0.6
+    default_unknown_address = 'embedding/unknown_address.npy'
+    default_unknown_exp = 'embedding/unknown_exp.npy'
+    default_unknown_skill = 'embedding/unknown_skill.npy'
+    threshold_confidence_score = 0.7
     mode_debug = False

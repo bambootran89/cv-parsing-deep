@@ -1,5 +1,6 @@
 import tensorflow as tf
 
+
 class BiLSTM(object):
     def __init__(self, units, dropout, num_layers, name='bi-lstm'):
         self.units = units
@@ -17,11 +18,12 @@ class BiLSTM(object):
                 # weights, you can do that by giving variable_scope as "encoder" but do
                 # make sure first that reuse is set to tf.AUTO_REUSE
 
-                if is_training:
-                    keep_prob = 1-self.dropout
-                else:
-                    keep_prob = 1
-
+                #if is_training:
+                #    keep_prob = 1-self.dropout
+                #else:
+                #    keep_prob = 1
+                keep_prob = tf.cond(is_training, lambda: 1.0-self.dropout, lambda: 1.0)
+                
                 cell_fw = tf.nn.rnn_cell.LSTMCell(self.units, state_is_tuple=False)
                 cell_fw = tf.nn.rnn_cell.DropoutWrapper(cell_fw, input_keep_prob=keep_prob,
                                                         output_keep_prob=keep_prob,
@@ -65,11 +67,12 @@ class BiGRU(object):
                 # weights, you can do that by giving variable_scope as "encoder" but do
                 # make sure first that reuse is set to tf.AUTO_REUSE
 
-                if is_training:
-                    keep_prob = 1-self.dropout
-                else:
-                    keep_prob = 1
+                #if is_training:
+                #    keep_prob = 1-self.dropout
+                #else:
+                #    keep_prob = 1
 
+                keep_prob = tf.cond(is_training, lambda: 1.0-self.dropout, lambda: 1.0)
                 cell_fw = tf.nn.rnn_cell.GRUCell(self.units)
                 cell_fw = tf.nn.rnn_cell.DropoutWrapper(cell_fw, input_keep_prob=keep_prob,
                                                         output_keep_prob=keep_prob,

@@ -54,7 +54,7 @@ def charactor_level_parsing(tree):
     return page
 
 
-finputs = glob.glob("embedding/*pdf")
+finputs = glob.glob("not_labeled/*pdf")
 
 for inputfile in finputs:
 

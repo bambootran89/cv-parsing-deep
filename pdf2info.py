@@ -122,20 +122,28 @@ def pdf2json(graph_model, inputfile):
     count = 0
     result = {}
     for p in output:
-        result, offset, count, _ = get_textline(output[p], result, offset, count)
+        result, offset, count, _, _ = get_textline(output[p], result, offset, count)
 
     result['name'] = inputfile.replace(".pdf",'.json').split("/")[-1]
+    if len(result)<=1:
+        return []
 
     for i in range(1):
-        key, value = graph_model.predict(result)
+        tag = graph_model.predict(result)
 
-    return key, value
+    return tag
 
 
 if __name__ == '__main__':
 
-    graph_model = GraphCnnModel()
-    key, value = pdf2json(graph_model,"./cv_sample/1904A666_AI.pdf")
-    print("key", key)
+    graph_model = GraphCnnModel(default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin",\
+                            default_vn_embedding_path = "embedding/baomoi.window2.vn.model.bin", \
+                            default_unknown_address = "embedding/unknown_address.npy", \
+                            default_unknown_exp = "embedding/unknown_exp.npy", \
+                            default_unknown_skill = "embedding/unknown_skill.npy",\
+                            default_model_path = "informationExt/graphcnn/data/data/output/export/best_value_exporter",
+                            default_class_path = "informationExt/graphcnn/data/classes_sum.json"
+                           )
+    tag = pdf2json(graph_model,"./labeled/english/4.pdf")
+    print("tag", tag)
     print("-" * 200)
-    print("value", value)

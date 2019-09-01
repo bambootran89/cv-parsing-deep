@@ -4,19 +4,17 @@ from graphcnn.data_accessor import DataAccessor
 from graphcnn.model.graph_cnn import model_fn_builder, input_fn_builder
 import tensorflow as tf
 import os
-import tensorflow.logging as logging
-from graphcnn.embedding import Word2VecModel
-from graphcnn.embedding import Tfidfmodel
-import shutil
-import glob
-import re
+from graphcnn.config import PassportConfig
+from graphcnn.embedding import OurWord2Vec
+from pyvi import ViTokenizer
+import gensim
+from graphcnn.tune import BestExporter, _acc_bigger, serving_input_receiver_fn
 
 import numpy as np
-from sklearn.externals import joblib
 from graphcnn.utility.md_config import MdConfig
+
 flags = tf.flags
 FLAGS = flags.FLAGS
-from graphcnn.config import PassportConfig
 
 config = MdConfig({
     'output_dir': 'data/output',
@@ -24,8 +22,11 @@ config = MdConfig({
     "train_dataset": "data/dataset_train_sum.json",
     "val_dataset": "data/dataset_test_sum.json",
     "classes": "data/classes_sum.json",
-    'tfidf':"data/tfidf_tokenizer.joblib",
-    'vocab':"data/vocabs.npy"
+    'vn_embedding': 'embedding/baomoi.window2.vn.model.bin',
+    'en_embedding': "embedding/GoogleNews-vectors-negative300.bin",
+    'unknown_address': 'embedding/unknown_address.npy',
+    'unknown_exp': 'embedding/unknown_exp.npy',
+    'unknown_skill': 'embedding/unknown_skill.npy'
 })
 ## Required parameters
 
@@ -56,28 +57,21 @@ flags.DEFINE_string(
 flags.DEFINE_string(
     "classes", config.get_path('classes'),
     "class name of key and value")
-flags.DEFINE_string(
-    "tfidf", config.get_path('tfidf'),
-    "tfidf")
-
-flags.DEFINE_string(
-    "vocab", config.get_path('vocab'),
-    "vocab")
 
 flags.DEFINE_bool("do_train", False, "Whether to run training.")
 
 flags.DEFINE_bool("do_test", False, "Whether to run eval on the dev set.")
 
 flags.DEFINE_integer("batch_size", 1, "Total batch size for training.")
-flags.DEFINE_float("num_train_epochs", 100,
-                           "Total number of training epochs to perform.")
+flags.DEFINE_float("num_train_epochs", 50,
+                   "Total number of training epochs to perform.")
 
 flags.DEFINE_float(
-            "warmup_proportion", 0.2,
-            "Proportion of training to perform linear learning rate warmup for. "
-            "E.g., 0.1 = 10% of training.")
+    "warmup_proportion", 0.1,
+    "Proportion of training to perform linear learning rate warmup for. "
+    "E.g., 0.1 = 10% of training.")
 
-flags.DEFINE_float("learning_rate", 5e-5, "The initial learning rate for Adam.")
+flags.DEFINE_float("learning_rate", 1e-4, "The initial learning rate for Adam.")
 
 flags.DEFINE_integer("iterations_per_loop", 1,
                      "How many steps to make in each estimator call.")
@@ -112,26 +106,39 @@ if __name__ == "__main__":
 
     FLAGS.output_dir
 
-    daiichidataAccessor = DataAccessor(path_list_train=FLAGS.train_dataset, path_list_val=FLAGS.val_dataset,\
+    daiichidataAccessor = DataAccessor(path_list_train=FLAGS.train_dataset, path_list_val=FLAGS.val_dataset, \
                                        path_list_classes=FLAGS.classes)
 
-    tokenizer = joblib.load(FLAGS.tfidf)
-    vocab = np.load(FLAGS.vocab,allow_pickle=True).item()
+    wv_paths = [config.get_path('en_embedding')]
+    oov = None
 
-    daiichidataAccessor.load()
-    trainset, testset, corpus, classes_key, classes_value, num_features = daiichidataAccessor.preprocess(tokenizer,vocab)
+    tokenizers = [None]
+    embedding = None
+    '''
+    embedding = OurWord2Vec(wv_paths,
+                            PassportConfig().max_seq_l,
+                            method='concat',
+                            oov=oov,
+                            tokenizers=tokenizers)
+    '''
+    trainset, testset, classes_tag = daiichidataAccessor.preprocess(embedding)
+    import os
+    import numpy as np
+
+    train_sizes = np.array([os.path.getsize(i) for i in trainset]) < 1000
+    test_sizes = np.array([os.path.getsize(i) for i in testset]) < 1000
+
+    trainset = [trainset[i] for i in range(len(trainset)) if not train_sizes[i]]
+    testset = [testset[i] for i in range(len(testset)) if not test_sizes[i]]
 
     param = dict()
-    param['num_vertex_feature'] = num_features
-    param['num_class_key'] = len(classes_key)
-    param['num_class_value'] = len(classes_value)
 
+    param['num_class_tag'] = len(classes_tag)
 
     tf.logging.set_verbosity(tf.logging.INFO)
 
     if not FLAGS.do_train and not FLAGS.do_test:
         raise ValueError("At least one of `do_train` or `do_test` must be True.")
-
 
     tf.gfile.MakeDirs(FLAGS.output_dir)
 
@@ -141,9 +148,11 @@ if __name__ == "__main__":
             FLAGS.tpu_name, zone=FLAGS.tpu_zone, project=FLAGS.gcp_project)
     is_per_host = tf.contrib.tpu.InputPipelineConfig.PER_HOST_V2
 
-    config = tf.ConfigProto()
+    tfconfig = tf.ConfigProto()
+    tfconfig.gpu_options.allocator_type = 'BFC'
+    tfconfig.gpu_options.allow_growth = True
+    tfconfig.gpu_options.per_process_gpu_memory_fraction = 0.95
     save_checkpoints_steps = len(trainset)
-
 
     num_train_steps = None
     num_warmup_steps = None
@@ -158,44 +167,25 @@ if __name__ == "__main__":
         save_checkpoints_steps=save_checkpoints_steps,
         log_step_count_steps=25,
         keep_checkpoint_max=1,
-        session_config=config)
+        session_config=tfconfig)
 
-
-    model_fn_key = model_fn_builder(
-        num_features=num_features,
-        num_class_key=param['num_class_key'],
-        num_class_value=param['num_class_value'],
+    model_fn = model_fn_builder(
+        num_tag=param['num_class_tag'],
         init_checkpoint=FLAGS.init_checkpoint,
         learning_rate=FLAGS.learning_rate,
         num_train_steps=num_train_steps,
         num_warmup_steps=num_warmup_steps,
-        use_tpu=FLAGS.use_tpu,
-        is_key = True
-
-    )
-    model_fn_value = model_fn_builder(
-        num_features=num_features,
-        num_class_key=param['num_class_key'],
-        num_class_value=param['num_class_value'],
-        init_checkpoint=FLAGS.init_checkpoint,
-        learning_rate=FLAGS.learning_rate,
-        num_train_steps=num_train_steps,
-        num_warmup_steps=num_warmup_steps,
-        use_tpu=FLAGS.use_tpu,
-        is_key = False
     )
 
     # If TPU is not available, this will fall back to normal Estimator on CPU
     # or GPU.
-    estimator_key = tf.estimator.Estimator(
-        model_fn=model_fn_key,
+    estimator_tag = tf.estimator.Estimator(
+        model_fn=model_fn,
         config=run_config,
-        params={"batch_size":FLAGS.batch_size,"iterations_per_loop":int(FLAGS.num_train_epochs//2)})
-
-    estimator_value = tf.estimator.Estimator(
-        model_fn=model_fn_value,
-        config=run_config,
-        params={"batch_size": FLAGS.batch_size, "iterations_per_loop": int(FLAGS.num_train_epochs)})
+        params={"batch_size": FLAGS.batch_size,
+                "iterations_per_loop": int(FLAGS.num_train_epochs),
+                'global_step_offset': 900000  # max to reset tune
+                })
 
     train_input_fn = input_fn_builder(
         input_files=trainset,
@@ -213,150 +203,28 @@ if __name__ == "__main__":
         tf.logging.info("***** Running training *****")
         tf.logging.info("  Batch size = %d", FLAGS.batch_size)
 
-
-        class BestExporter(tf.estimator.BestExporter):
-
-            def export(self, estimator, export_path, checkpoint_path, eval_result,
-                       is_the_final_export):
-                logging.info("CUONG {}".format(export_path) )
-                if self._best_eval_result is None or \
-                        self._compare_fn(self._best_eval_result, eval_result):
-                    logging.info(
-                        'Exporting a better model ({} instead of {})...'.format(
-                            eval_result, self._best_eval_result))
-
-                    result = self._saved_model_exporter.export(
-                        estimator, export_path, checkpoint_path, eval_result,
-                        is_the_final_export)
-                    self._best_eval_result = eval_result
-                    self._garbage_collect_exports(export_path)
-                    logging.info(
-                        'checking ({} instead)...'.format(
-                            checkpoint_path))
-                    for f in ["%s/checkpoint" % FLAGS.output_dir] + glob.glob(checkpoint_path+"*"):
-                        source = f
-                        destination = "%s/%s" % (export_path, f.split("/")[-1])
-                        shutil.copyfile(source, destination)
-
-                    ckpt = tf.train.get_checkpoint_state(checkpoint_dir=export_path)
-
-                    for f in glob.glob("%s/model.ckpt*" % export_path):
-                        if ckpt.model_checkpoint_path not in f:
-                            os.remove(f)
-                    return result
-                else:
-                    logging.info(
-                        'Keeping the current best model ({} instead of {}).'.format(
-                            self._best_eval_result, eval_result))
-
-        def _key_acc_bigger(best_eval_result, current_eval_result):
-            default_key = 'masked_key_accuracy'
-            if not best_eval_result or default_key not in best_eval_result:
-                raise ValueError(
-                    'best_eval_result cannot be empty or no loss is found in it.')
-
-            if not current_eval_result or default_key not in current_eval_result:
-                raise ValueError(
-                    'current_eval_result cannot be empty or no loss is found in it.')
-
-            return best_eval_result[default_key] < current_eval_result[default_key]
-
-        def _value_acc_bigger(best_eval_result, current_eval_result):
-            default_key = 'masked_value_accuracy'
-            if not best_eval_result or default_key not in best_eval_result:
-                raise ValueError(
-                    'best_eval_result cannot be empty or no loss is found in it.')
-
-            if not current_eval_result or default_key not in current_eval_result:
-                raise ValueError(
-                    'current_eval_result cannot be empty or no loss is found in it.')
-
-            return best_eval_result[default_key] < current_eval_result[default_key]
-
-
-        def serving_input_receiver_fn():
-            system_config = PassportConfig()
-
-            feature_spec = {
-                'v':tf.placeholder(dtype=tf.float32, shape=[None, None, num_features], name='input_vertices'),
-
-                'adj':tf.placeholder(dtype=tf.float32, shape=[None, None, system_config.egde, None], name='input_adj'),
-
-                'input_text':tf.placeholder(dtype=tf.float32, shape=[None, None, system_config.max_features],
-                                             name='input_emb_vertices'),
-                'lb_key': tf.placeholder(dtype=tf.float32, shape=[None, None], name='lb_key'),
-                'lb_value': tf.placeholder(dtype=tf.float32, shape=[None, None], name='lb_value'),
-                'm_key': tf.placeholder(dtype=tf.float32, shape=[None, None], name='m_key'),
-                'm_value': tf.placeholder(dtype=tf.float32, shape=[None, None], name='m_value'),
-                'm_key_f': tf.placeholder(dtype=tf.float32, shape=[None, None], name='m_key_f'),
-                'm_value_f': tf.placeholder(dtype=tf.float32, shape=[None, None], name='m_value_f'),
-                'shape':tf.placeholder(tf.int32, shape=(1,4))
-            }
-
-            return tf.estimator.export.ServingInputReceiver(receiver_tensors=feature_spec,
-                                                            features=feature_spec)
-
-        key_exporter = BestExporter(
-            name="best_key_exporter",
-            serving_input_receiver_fn=serving_input_receiver_fn,
-            compare_fn=_key_acc_bigger,
-            exports_to_keep=1)
-
-        key_eval_spec = tf.estimator.EvalSpec(
-            input_fn=eval_input_fn,
-            steps=None,
-            exporters=key_exporter,
-            start_delay_secs=0,
-            throttle_secs=5)
-
-        value_exporter = BestExporter(
+        _exporter = BestExporter(
             name="best_value_exporter",
             serving_input_receiver_fn=serving_input_receiver_fn,
-            compare_fn=_value_acc_bigger,
-            exports_to_keep=1)
+            compare_fn=_acc_bigger,
+            exports_to_keep=1, flags=FLAGS)
 
         value_eval_spec = tf.estimator.EvalSpec(
             input_fn=eval_input_fn,
             steps=None,
-            exporters=value_exporter,
+            exporters=_exporter,
             start_delay_secs=0,
             throttle_secs=5)
 
         train_spec = tf.estimator.TrainSpec(input_fn=train_input_fn)
-
-        # hooks = [hvd.BroadcastGlobalVariablesHook(0)]
-
-        tf.estimator.train_and_evaluate(estimator_key, train_spec, key_eval_spec)
-        
-        for f in glob.glob("%s/%s/*" % (FLAGS.output_dir, "export/best_key_exporter")):
-            source = f
-            try:
-                destination = "%s/%s" % (FLAGS.output_dir, f.split("/")[-1])
-                shutil.copyfile(source, destination)
-            except:
-                print("ERROR: ", f)
-        
-        tf.estimator.train_and_evaluate(estimator_value, train_spec, value_eval_spec)
-
-
-
-        #estimator.train(input_fn=train_input_fn, max_steps=num_train_steps, )  # hooks=hooks)
-        #result = estimator.evaluate(
-        #    input_fn=eval_input_fn, steps=len(testset), )  # hooks=hooks)
-
-        #output_eval_file = os.path.join(FLAGS.output_dir, "eval_results.txt")
-        #with tf.gfile.GFile(output_eval_file, "w") as writer:
-        #    tf.logging.info("***** Eval results *****")
-        #    for key in sorted(result.keys()):
-        #        tf.logging.info("  %s = %s", key, str(result[key]))
-        #        writer.write("%s = %s\n" % (key, str(result[key])))
+        tf.estimator.train_and_evaluate(estimator_tag, train_spec, value_eval_spec)
 
     if FLAGS.do_test:
         tf.logging.info("***** Running evaluation *****")
         tf.logging.info("  Batch size = %d", FLAGS.batch_size)
         # hooks = [hvd.BroadcastGlobalVariablesHook(0)]
 
-        result = estimator_value.evaluate(
+        result = estimator_tag.evaluate(
             input_fn=eval_input_fn, steps=len(testset), )  # hooks=hooks)
 
         output_eval_file = os.path.join(FLAGS.output_dir, "eval_results.txt")
