@@ -64,11 +64,11 @@ flags.DEFINE_bool("do_train", False, "Whether to run training.")
 flags.DEFINE_bool("do_test", False, "Whether to run eval on the dev set.")
 
 flags.DEFINE_integer("batch_size", 1, "Total batch size for training.")
-flags.DEFINE_float("num_train_epochs", 50,
+flags.DEFINE_float("num_train_epochs", 100,
                    "Total number of training epochs to perform.")
 
 flags.DEFINE_float(
-    "warmup_proportion", 0.1,
+    "warmup_proportion", 0.15,
     "Proportion of training to perform linear learning rate warmup for. "
     "E.g., 0.1 = 10% of training.")
 

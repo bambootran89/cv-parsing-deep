@@ -30,7 +30,7 @@ def residual_block(input, adj, hidden_state, is_training, global_step, name):
     layer5 = make_graphcnn_layer(tf.concat([input, layer4], axis=-1), adj, hidden_state,
                                  is_training, global_step, name=name + "_concat_block")
 
-    layer5 = make_dropout_layer(layer5, is_training, keep_prob=0.65, name=name + "_block_dropout")
+    layer5 = make_dropout_layer(layer5, is_training, keep_prob=0.75, name=name + "_block_dropout")
 
     return layer5
 

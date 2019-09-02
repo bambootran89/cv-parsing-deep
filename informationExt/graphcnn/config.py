@@ -2,7 +2,7 @@ class PassportConfig:
     max_features = 400
     max_seq_l = 20
     egde = 4
-    graphcnn_tag_layer = 64
+    graphcnn_tag_layer = 100
     default_model_path = "weights"
     default_class_path = "weights/classes_sum.json"
     default_vn_embedding_path = 'embedding/baomoi.window2.vn.model.bin'
