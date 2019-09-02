@@ -144,6 +144,6 @@ if __name__ == '__main__':
                             default_model_path = "output/export/best_value_exporter",
                             default_class_path = "informationExt/graphcnn/data/classes_sum.json"
                            )
-    tag = pdf2json(graph_model,"./CVs/Truc_Tang_UI_UX_Designer_CV_1565054715.pdf")
+    tag = pdf2json(graph_model,"./CVs/CV_HO_TRINH_BAO_NGOC_CUSTOMER_SERVICE_1563407664.pdf")
     print("tag", tag)
     print("-" * 200)
