@@ -12,6 +12,7 @@ from graphcnn.tune import BestExporter, _acc_bigger, serving_input_receiver_fn
 
 import numpy as np
 from graphcnn.utility.md_config import MdConfig
+from embeddings import GloveEmbedding, KazumaCharEmbedding
 
 flags = tf.flags
 FLAGS = flags.FLAGS
@@ -109,18 +110,18 @@ if __name__ == "__main__":
     daiichidataAccessor = DataAccessor(path_list_train=FLAGS.train_dataset, path_list_val=FLAGS.val_dataset, \
                                        path_list_classes=FLAGS.classes)
 
-    wv_paths = [config.get_path('en_embedding')]
+    #wv_paths = [config.get_path('en_embedding')]
     oov = None
 
-    tokenizers = [None]
-    embedding = None
-    '''
-    embedding = OurWord2Vec(wv_paths,
+    tokenizers = [None, None]
+    #embedding = None
+
+    embedding = OurWord2Vec([(GloveEmbedding(), 300), (KazumaCharEmbedding(), 100)],
                             PassportConfig().max_seq_l,
                             method='concat',
                             oov=oov,
                             tokenizers=tokenizers)
-    '''
+
     trainset, testset, classes_tag = daiichidataAccessor.preprocess(embedding)
     import os
     import numpy as np

@@ -1,6 +1,5 @@
 class PassportConfig:
-
-    max_features = 300
+    max_features = 400
     max_seq_l = 20
     egde = 4
     graphcnn_tag_layer = 64
@@ -12,5 +11,5 @@ class PassportConfig:
     default_unknown_address = 'embedding/unknown_address.npy'
     default_unknown_exp = 'embedding/unknown_exp.npy'
     default_unknown_skill = 'embedding/unknown_skill.npy'
-    threshold_confidence_score = 0.7
+    threshold_confidence_score = 0.0
     mode_debug = False

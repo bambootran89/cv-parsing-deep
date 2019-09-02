@@ -32,83 +32,43 @@ config = get_config()
 print(config)  # print all the arguments
 
 
-def get_textline_plus(a_l, pass_result={}, offset=0, count=0, drop_threshold=4, max_y_page=850, name=None):
+def get_textline(a_l, pass_result={}, offset=0, count=0, drop_threshold=2, max_y_page=850, name=None):
     off = 0
     key_value_classes = []
     tag_classes = []
     result = {}
 
-    def per_page(a_l):
+    def per_page(a_l_inside):
         nonlocal count, result, off
-        check = True
-        for i in a_l:
-            if type(i) == list:
-                check = False
-        if len(a_l) > 1 and type(a_l) == list and check:
-            value = re.sub(" +", " ", a_l[1].strip())
-            value = unicodedata.normalize("NFD", value)
 
-            if len(value) < drop_threshold:
-                return
+        check = False
+        if isinstance(a_l_inside, list):
+            check = True
+            for i in a_l_inside:
+                if isinstance(i, list):
+                    check = False
+                    break
+        if check:
+            a_l_inside = [a_l_inside]
 
-            # normalizing text
-            if len(value[1::2].strip()) == 0:
-                value = value[0::2]
+        if isinstance(a_l_inside, str):
+            return
 
-            x1, y1, x2, y2 = [int(float(n)) for n in a_l[0].split(",")]
-            loc = [max_y_page - y2 + offset, x1, max_y_page - y1 + offset, x2]
-
-            off = max([(max_y_page - y2), off])
-            if len(a_l) <= 2:
-                label = 'None'
-                tag = 'None'
+        for a in a_l_inside:
+            if isinstance(a, str):
+                continue
+            elif len(a) > 1 and type(a[1]) == list:
+                per_page(a)
+            elif isinstance(a, list) and len(a)==1 and isinstance(a[0], list):
+                per_page(a[0])
             else:
-                if "tag" in a_l[2]:
-                    tag = a_l[2]
-                    try:
-                        label = a_l[3]
-                    except:
-                        label = 'None'
-                else:
-                    label = a_l[2]
-                    try:
-                        tag = a_l[3]
-                    except:
-                        tag = 'None'
-            if 'tag_ignore' in tag.strip():
-                tag = 'None'
-
-            key_value_classes.append(label)
-            tag_classes.append(tag)
-
-            result["text_line%d" % count] = {"value": value, "location": loc, "label": label, 'tag': tag}
-            count += 1
-
-        for a in a_l:
-            if len(a) > 1 and type(a[1]) == list:
-                per_page(a[1])
-
-    per_page(a_l)
-
-    pass_result.update(result)
-    return pass_result, off, count, key_value_classes, tag_classes
-
-
-def get_textline(a_l, pass_result={}, offset=0, count=0, drop_threshold=4, max_y_page=850, name=None):
-    off = 0
-    key_value_classes = []
-    tag_classes = []
-    result = {}
-
-    def per_page(a_l):
-        nonlocal count, result, off
-        for a in a_l:
-
-            if len(a) > 1 and type(a[1]) == list:
-                per_page(a[1])
-            else:
-
                 value = re.sub(" +", " ", a[1].strip())
+                try:
+                    check = value.split(",")
+                    [float(i) for i in check]
+                    continue
+                except:
+                    pass
                 value = unicodedata.normalize("NFD", value)
 
                 if len(value) < drop_threshold:
@@ -169,11 +129,16 @@ def create_standard_data(json_dir):
             count = 0
             result = {}
             is_accept = True
-            for p in data:
-                p_result = get_textline(data[p], result, offset, count, name=f)
-                if len(p_result[0]) == 0:
-                    p_result = get_textline_plus(data[p], result, offset, count, name=f)
+            if 'page_0' not in data:
+                if 'tag_ignore' in data:
+                    data['page_0'] = data['tag_ignore']
+                    del data['tag_ignore']
+                if 'page_ignore' in data:
+                    data['page_0'] = data['page_ignore']
+                    del data['page_ignore']
 
+            for p in sorted(data.keys()):
+                p_result = get_textline(data[p], result, offset, count, name=f)
                 result, offset, count, kv_classes, t_classes = p_result
                 key_value_classes += kv_classes
                 tag_classes += t_classes
@@ -276,8 +241,10 @@ if __name__ == '__main__':
                     continue
                 if case[key]['tag'] not in tag_accepted:
                     case[key]['tag'] = 'None'
-
-            adding_data_train.append(case)
+            if len(case)<30:
+                print(case['name'])
+            else:
+                adding_data_train.append(case)
         return adding_data_train
 
 

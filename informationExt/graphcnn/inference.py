@@ -15,7 +15,7 @@ import dateutil.parser as dparser
 
 tf.logging.set_verbosity(tf.logging.DEBUG)
 parser = argparse.ArgumentParser()
-
+from embeddings import GloveEmbedding, KazumaCharEmbedding
 
 # get arguments
 def get_config():
@@ -180,16 +180,14 @@ class GraphCnnModel(object):
 
         self.tags = self.input_data_accessor.tags
 
-        wv_paths = [default_en_embedding_path,
-                    default_vn_embedding_path]
-        oov = [default_unknown_address, \
-               default_unknown_exp, \
-               default_unknown_skill]
-        tokenizers = [gensim.utils, ViTokenizer]
+        #wv_paths = [default_en_embedding_path,
+        #            default_vn_embedding_path]
+        oov = None
+        tokenizers = [None, None]
 
-        self.embedding = OurWord2Vec(wv_paths,
+        self.embedding = OurWord2Vec([(GloveEmbedding(), 300), (KazumaCharEmbedding(), 100)],
                                      config.max_seq_l,
-                                     method='merged',
+                                     method='concat',
                                      oov=oov,
                                      tokenizers=tokenizers)
 

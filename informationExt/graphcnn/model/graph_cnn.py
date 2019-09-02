@@ -37,7 +37,7 @@ def residual_block(input, adj, hidden_state, is_training, global_step, name):
 
 def get_key_value_model(adj, input_text, seq_l, is_training, num_tag, init_checkpoint,
                         global_step, sess=None, config=PassportConfig()):
-    biGRU_model = BiGRU(units=config.graphcnn_tag_layer, dropout=0.35, num_layers=1, name='bi-gru_encoder_tag')
+    biGRU_model = BiGRU(units=config.graphcnn_tag_layer*2, dropout=0.35, num_layers=1, name='bi-gru_encoder_tag')
 
     v_embedding, v_states = biGRU_model(input_text, seq_l, initial_state_fw=None, initial_state_bw=None,
                                         is_training=is_training)

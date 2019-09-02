@@ -6,16 +6,17 @@ from pyvi import ViTokenizer
 import gensim
 import numpy as np
 
-from .design_pattern.singleton import Singleton
+
+from graphcnn.design_pattern.singleton import Singleton
 
 from nltk.corpus import stopwords
 set_stop_words = set(stopwords.words('english'))
 
 
 class OurWord2Vec(metaclass=Singleton):
-    def __init__(self, wv_paths, maxlen, method='concat', oov=None, tokenizers=None):
+    def __init__(self, embeddings, maxlen, method='concat', oov=None, tokenizers=None):
         '''
-        Preprocessor class to do cleaning, tokenization, embedding of a sentence
+        Preprocessor class to do cleaning, tokenization, embeddings of a sentence
         :param wv_path: str: path to keyvectors file
         :param maxlen: int: max length of a sentence
         '''
@@ -25,25 +26,36 @@ class OurWord2Vec(metaclass=Singleton):
         self.wvs = []
         self.off_set = 0  # 2^8 languages can be supported
         if tokenizers:
-            assert len(wv_paths) == len(tokenizers)
-        for path in wv_paths:
-            if '.kv' in path:
-                self.wvs.append(KeyedVectors.load(path))
+            assert len(embeddings) == len(tokenizers)
+        for emb in embeddings:
+            if not isinstance(emb, tuple):
+                if '.kv' in emb:
+                    self.wvs.append(KeyedVectors.load(emb))
+                else:
+                    self.wvs.append(KeyedVectors.load_word2vec_format(emb, binary=True))
             else:
-                self.wvs.append(KeyedVectors.load_word2vec_format(path, binary=True))
-
+                self.wvs.append(emb)
         self.method = method
         self.emb_dim = 0
         if self.method=='concat':
             for wv in self.wvs:
-                self.emb_dim += wv.vector_size
+                if isinstance(wv, tuple):
+                    self.emb_dim += wv[1]
+                else:
+                    self.emb_dim += wv.vector_size
+
         elif self.method == 'merged':
             vectors = []
-
             for wv in self.wvs:
-                if len(vectors)>0:
-                    assert wv.vector_size==vectors[-1]
-                vectors.append(wv.vector_size)
+                if isinstance(wv, tuple):
+                    if len(vectors) > 0:
+                        assert wv[1] == vectors[-1]
+                    vectors.append(wv[1])
+                else:
+                    if len(vectors) > 0:
+                        assert wv.vector_size == vectors[-1]
+                    vectors.append(wv.vector_size)
+
             self.emb_dim = vectors[-1] + self.off_set
         else:
             print("method mus be in:", ['concat', 'merged'])
@@ -54,7 +66,6 @@ class OurWord2Vec(metaclass=Singleton):
         self.UNK = np.random.rand(self.emb_dim, )
         self.SOS = np.random.rand(self.emb_dim, ) * 0.01
         self.EOS = np.random.rand(self.emb_dim, ) * 0.01
-        self.SEP = np.random.rand(self.emb_dim, ) * 0.05
         self.PAD = np.zeros(self.emb_dim, )
         self.ADDS = []
         if oov:
@@ -75,7 +86,8 @@ class OurWord2Vec(metaclass=Singleton):
             return []
         return r
 
-    def preprocess(self, text, funcs=[strip_tags, split_alphanum, remove_stopwords, strip_multiple_whitespaces]):
+    def preprocess(self, text, funcs=[strip_tags, split_alphanum, remove_stopwords,
+                                     strip_multiple_whitespaces]):
         '''
         Clean the raw text
         :param text: str: raw text
@@ -145,15 +157,22 @@ class OurWord2Vec(metaclass=Singleton):
         '''
         is_unknown = False
         if self.is_email(token):
-            tok_emb = self.EMAIL
+            if isinstance(self.wvs[at], tuple):
+                tok_emb = self.EMAIL[self.wvs[at][1] * at: self.wvs[at][1] * (at + 1)]
+            else:
+                tok_emb = self.EMAIL
         elif token.isdigit():
-            tok_emb = self.DIGIT
-        elif not token.isalnum():
-            tok_emb = self.SEP
+            if isinstance(self.wvs[at], tuple):
+                tok_emb = self.DIGIT[self.wvs[at][1] * at: self.wvs[at][1] * (at + 1)]
+            else:
+                tok_emb = self.DIGIT
         else:
             if self.method == 'merged':
                 try:
-                    tok_emb = self.wvs[at][token]
+                    if isinstance(self.wvs[at], tuple):
+                        tok_emb = np.array(self.wvs[at][0].emb(token))
+                    else:
+                        tok_emb = self.wvs[at][token]
                     tok_emb = np.concatenate([self.num_to_binary(at), tok_emb])
                 except:
                     is_unknown = True
@@ -162,22 +181,30 @@ class OurWord2Vec(metaclass=Singleton):
                         if token in self.oov[i]:
                             vecs.append(self.ADDS[i])
                     tok_emb = np.mean(vecs, axis=0)
+                if None in tok_emb:
+                    # for tuple case
+                    is_unknown = True
+                    tok_emb = self.UNK[self.wvs[at][1] * at: self.wvs[at][1] * (at + 1)]
             else:
-                tok_emb = []
-                for i in range(len(self.wvs)):
-                    try:
-                        emb = self.wvs[i][token]
-                    except:
-                        is_unknown = True
-                        vecs = [self.UNK[self.wvs[i].vector_size *i: self.wvs[i].vector_size*(i+1)]]
-                        for i in range(len(self.oov)):
-                            if token in self.oov[i]:
-                                vecs.append(self.ADDS[i][self.wvs[i].vector_size*i: self.wvs[i].vector_size*(i+1)])
-                        emb = np.mean(vecs, axis=0)
-                    tok_emb.append(emb)
+                try:
+                    if isinstance(self.wvs[at], tuple):
+                        tok_emb = np.array(self.wvs[at][0].emb(token))
+                    else:
+                        tok_emb = self.wvs[at][token]
+                except:
+                    # never to be here in case of tuple)
+                    is_unknown = True
+                    vecs = [self.UNK[self.wvs[at].vector_size * at: self.wvs[at].vector_size * (at + 1)]]
+                    for j in range(len(self.oov)):
+                        if token in self.oov[j]:
+                            vecs.append(self.ADDS[j][self.wvs[at].vector_size * at: self.wvs[at].vector_size * (at + 1)])
 
-                tok_emb=np.concatenate(tok_emb)
+                    tok_emb = np.mean(vecs, axis=0)
 
+                if None in tok_emb:
+                    # for tuple case
+                    is_unknown = True
+                    tok_emb = self.UNK[self.wvs[at][1] * at: self.wvs[at][1] * (at + 1)]
         return tok_emb, is_unknown
 
     def encode(self, text):
@@ -186,7 +213,6 @@ class OurWord2Vec(metaclass=Singleton):
         :param text: str: raw text
         :return: numpy array: a tensor of shape (maxlen, emb_dim)
         '''
-
         text = self.preprocess(text)
         tokens_list = list(self.tokenize(text))
         sum_tok_is_unknow_list = []
@@ -212,27 +238,28 @@ class OurWord2Vec(metaclass=Singleton):
             return tok_embs, len(tokens_list[save_i]) + 2, (save_i, tokens_list, sum_tok_is_unknow_list)
         else:
             tok_embs_list = []
-            max_len_token = max([len(i) for i in tokens_list])
+
             for i in range(len(tokens_list)):
                 if len(tokens_list[i]) == 0:
                     tokens_list[i] = ["FUCK"]
-                tok_embs, tok_is_unknow_list = list(zip(*[self.embed(token, None) for token in tokens_list[i]]))
+                tok_embs, tok_is_unknow_list = list(zip(*[self.embed(token, i) for token in tokens_list[i]]))
                 sum_tok_is_unknow_list += tok_is_unknow_list
-                pad_length = self.maxlen - 2 - max_len_token
-                eos_length = self.maxlen - 1 - len(tokens_list[i]) - pad_length
-                tok_embs = [self.SOS] + list(tok_embs) + [self.EOS]*eos_length + [self.PAD] * pad_length
                 tok_embs = np.array(tok_embs)
                 tok_embs_list.append(tok_embs)
-
-            return np.concatenate(tok_embs_list), max_len_token + 2, (None, tokens_list, sum_tok_is_unknow_list)
+            max_len_token = max([len(i) for i in tokens_list])
+            pad_length = self.maxlen - 2 - max_len_token
+            tok_embs = np.concatenate(tok_embs_list, axis=1)
+            tok_embs = [self.SOS] + list(tok_embs) + [self.EOS] + [self.PAD] * pad_length
+            tok_embs = np.array(tok_embs)
+            return tok_embs, max_len_token + 2, (None, tokens_list, sum_tok_is_unknow_list)
 
 
 if __name__ == "__main__":
-    wv_paths = ['../../embedding/GoogleNews-vectors-negative300.bin']
+    #embeddings = ['../../embedding/GoogleNews-vectors-negative300.bin']
     oov = None
-
-    tokenizers = [None]
-
+    from embeddings import GloveEmbedding, KazumaCharEmbedding
+    tokenizers = [None, None]
+    embeddings = [(GloveEmbedding(), 300), (KazumaCharEmbedding(), 100)]
     import json
 
     f = "data/dataset_train_sum.json"
@@ -251,12 +278,16 @@ if __name__ == "__main__":
             if l != 'None':
                 dict_label_value[l] = dict_label_value.get(l, []) + [case[key]['value']]
 
-    preprocessor = OurWord2Vec(wv_paths, 20, method='merged', oov=oov, tokenizers=tokenizers)
+    preprocessor = OurWord2Vec(embeddings, 20, method='concat', oov=oov, tokenizers=tokenizers)
     for key in dict_label_value:
         for text in dict_label_value[key]:
-            _,_,(_, sum_tok_embs, sum_tok_is_unknow_list) = preprocessor.encode(text)
-            if sum(sum_tok_is_unknow_list)>0:
-                print(text, sum_tok_embs, sum_tok_is_unknow_list)
+            tok_embs,_,(_, sum_tok_embs, sum_tok_is_unknow_list) = preprocessor.encode(text)
+            #if sum(sum_tok_is_unknow_list)>0:
+            #    print(text, sum_tok_embs, sum_tok_is_unknow_list)
+            if tok_embs.shape[0]!=20:
+                print("ERROR: ", tok_embs.shape)
+                # if sum(sum_tok_is_unknow_list)>0:
+
 
 
 

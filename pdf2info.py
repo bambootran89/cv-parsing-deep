@@ -30,15 +30,15 @@ def charactor_level_parsing(tree):
             pre_state = state
             state = 2
             if pre_state > state:
-                textline.append((line_location, "".join(text)))
+                textline.append([line_location, "".join(text)])
                 text = []
             line_location = elem.attrib['bbox']
         if elem.tag == 'textbox':
             pre_state = state
             state = 1
             if pre_state > state:
-                textline.append((line_location, "".join(text)))
-                textbox.append((box_location, textline))
+                textline.append([line_location, "".join(text)])
+                textbox.append([box_location, textline])
                 textline = []
                 text = []
             box_location = elem.attrib['bbox']
@@ -63,7 +63,7 @@ def charactor_level_parsing(tree):
                         firstbox = text_location[per_line_dict[key][0]].split(",")
                         lastbox = text_location[per_line_dict[key][-1]].split(",")
                         box_location = ",".join(firstbox[:2]+lastbox[-2:])
-                        textbox.append((box_location, textline))
+                        textbox.append([box_location, textline])
 
                     if len(textbox) > 0:
                         page.append(textbox)
@@ -90,7 +90,7 @@ def charactor_level_parsing(tree):
             firstbox = text_location[per_line_dict[key][0]].split(",")
             lastbox = text_location[per_line_dict[key][-1]].split(",")
             box_location = ",".join(firstbox[:2] + lastbox[-2:])
-            textbox.append((box_location, textline))
+            textbox.append([box_location, textline])
 
         if len(textbox) > 0:
             page.append(textbox)
@@ -144,6 +144,6 @@ if __name__ == '__main__':
                             default_model_path = "informationExt/graphcnn/data/output/export/best_value_exporter",
                             default_class_path = "informationExt/graphcnn/data/classes_sum.json"
                            )
-    tag = pdf2json(graph_model,"./labeled/english/4.pdf")
+    tag = pdf2json(graph_model,"./CVs/Truc_Tang_UI_UX_Designer_CV_1565054715.pdf")
     print("tag", tag)
     print("-" * 200)
