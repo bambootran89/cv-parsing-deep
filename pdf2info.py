@@ -141,7 +141,7 @@ if __name__ == '__main__':
                             default_unknown_address = "embedding/unknown_address.npy", \
                             default_unknown_exp = "embedding/unknown_exp.npy", \
                             default_unknown_skill = "embedding/unknown_skill.npy",\
-                            default_model_path = "informationExt/graphcnn/data/output/export/best_value_exporter",
+                            default_model_path = "output/export/best_value_exporter",
                             default_class_path = "informationExt/graphcnn/data/classes_sum.json"
                            )
     tag = pdf2json(graph_model,"./CVs/Truc_Tang_UI_UX_Designer_CV_1565054715.pdf")
