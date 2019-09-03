@@ -87,7 +87,7 @@ class OurWord2Vec(metaclass=Singleton):
         return r
 
     def preprocess(self, text, funcs=[strip_tags, split_alphanum, remove_stopwords,
-                                      strip_non_alphanum, strip_punctuation, strip_multiple_whitespaces]):
+                                      strip_multiple_whitespaces]):
 
         '''
         Clean the raw text
