@@ -1,5 +1,6 @@
-import numpy as np
+__author__ = 'bamboo'
 import cv2
+
 
 def overlap_element(pred, ele):
     xA = max(pred[0], ele[0])
@@ -16,8 +17,10 @@ def overlap_element(pred, ele):
 
     return iou
 
+
 def check_align(pred, gt):
     return abs(pred[1] - gt[1]) <= 20
+
 
 def _overlap(pred, list_loc):
     ious = []
@@ -29,9 +32,11 @@ def _overlap(pred, list_loc):
             idxs.append(idx)
     return ious, idxs
 
+
 def overlap_ratio(pred, target):
     ratio, idx = _overlap(pred, target)
     return ratio, idx
+
 
 def draw_label_with_key(regions, img, main_key):
     target_loc = []
@@ -67,11 +72,12 @@ def draw_label_with_key(regions, img, main_key):
         except:
             target_fm_key.append(region['region_attributes']['key'].strip())
         try:
-            target_checkbox.append(region['region_attributes']['text_category']=='checkbox')
+            target_checkbox.append(region['region_attributes']['text_category'] == 'checkbox')
         except:
-            target_checkbox.append(region['region_attributes']['category']=='checkbox')
+            target_checkbox.append(region['region_attributes']['category'] == 'checkbox')
         img = cv2.rectangle(img, (x, y), (x + width, y + height), color, 5)
     return img, target_loc, target_label, target_fm_key, target_type_key, target_checkbox
+
 
 def draw_label_wo_key(regions, img):
     target_loc = []
