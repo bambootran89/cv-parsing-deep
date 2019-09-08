@@ -8,7 +8,7 @@ To test run main.py
 python3 main.py
 
 
-example to write 
+how to use my model  
 
 -------------------------------------------------------------------------------------------------------------
 
