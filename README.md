@@ -15,7 +15,9 @@ example to write
 from pdf2info import pdf2json
 
 from hireme.inference import HiremeModel
+
 from hireme.config import VnConfig, EnConfig
+
 if __name__ == '__main__':
 
     en_graph_model = HiremeModel(default_en_embedding_path ="embedding/GoogleNews-vectors-negative300.bin", \
