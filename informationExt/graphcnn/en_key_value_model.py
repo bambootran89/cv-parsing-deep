@@ -1,5 +1,4 @@
 __author__ = 'Bamboo'
-
 from graphcnn.data_accessor import DataAccessor
 from graphcnn.model.graph_cnn import model_fn_builder, input_fn_builder
 import tensorflow as tf

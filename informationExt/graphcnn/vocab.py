@@ -1,3 +1,4 @@
+__author__ = 'bamboo'
 import re
 import dateutil.parser as dparser
 

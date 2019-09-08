@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # coding: utf-8
-
+__author__ = 'bamboo'
 import os
 import xml.etree.ElementTree as ET
 from graphcnn.preprocessing_data.textline_converter import get_textline

@@ -1,3 +1,4 @@
+__author__ = 'bamboo'
 import tensorflow as tf
 
 

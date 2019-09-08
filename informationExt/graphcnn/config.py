@@ -1,3 +1,4 @@
+__author__ = 'bamboo'
 class EnConfig:
     max_features = 400
     max_seq_l = 25

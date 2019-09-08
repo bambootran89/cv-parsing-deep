@@ -1,7 +1,6 @@
 #!/usr/bin/env python
 # coding: utf-8
-
-# In[122]:
+__author__ = 'bamboo'
 
 import os
 import xml.etree.ElementTree as ET

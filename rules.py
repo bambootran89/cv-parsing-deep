@@ -1,3 +1,4 @@
+__author__ = 'bamboo'
 from functools import cmp_to_key
 from sklearn.metrics.pairwise import manhattan_distances
 import numpy as np

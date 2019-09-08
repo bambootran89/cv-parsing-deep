@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+__author__ = 'bamboo'
 from gensim.models import KeyedVectors
 from gensim.parsing.preprocessing import strip_non_alphanum, strip_punctuation, \
     strip_multiple_whitespaces, split_alphanum, strip_tags, remove_stopwords

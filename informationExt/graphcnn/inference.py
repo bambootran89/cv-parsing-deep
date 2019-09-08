@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+__author__ = 'bamboo'
 import tensorflow as tf
 from graphcnn.model.graph_cnn import get_key_value_model
 from graphcnn.data_accessor import InputDataAccessor

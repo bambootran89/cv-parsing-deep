@@ -1,3 +1,4 @@
+__author__ = 'bamboo'
 import tensorflow as tf
 import tensorflow.logging as logging
 import glob
