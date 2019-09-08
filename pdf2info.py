@@ -3,8 +3,9 @@
 
 import os
 import xml.etree.ElementTree as ET
-from graphcnn.preprocessing_data.sum_data import get_textline
+from graphcnn.preprocessing_data.textline_converter import get_textline
 from graphcnn.inference import GraphCnnModel
+from rules import rules
 
 
 def charactor_level_parsing(tree):
@@ -131,7 +132,7 @@ def pdf2json(graph_model, inputfile):
     for i in range(1):
         tag = graph_model.predict(result)
 
-    return tag
+    return rules(result, tag)
 
 
 if __name__ == '__main__':
@@ -142,8 +143,8 @@ if __name__ == '__main__':
                             default_unknown_exp = "embedding/unknown_exp.npy", \
                             default_unknown_skill = "embedding/unknown_skill.npy",\
                             default_model_path = "output/export/best_value_exporter",
-                            default_class_path = "informationExt/graphcnn/data/classes_sum.json"
+                            default_class_path = "informationExt/graphcnn/data/en_classes_sum.json"
                            )
-    tag = pdf2json(graph_model,"./CVs/CV_1565054802.pdf")
+    tag = pdf2json(graph_model,"./not_labeled/CV_1565054802.pdf")
     print("tag", tag)
     print("-" * 200)

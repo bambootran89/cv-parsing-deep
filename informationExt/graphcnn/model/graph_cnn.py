@@ -9,7 +9,7 @@ __author__ = 'bamboo'
 
 from graphcnn.model.bi_network import BiGRU, BiLSTM
 from graphcnn.model.graphcnn import layers
-from graphcnn.config import PassportConfig
+from graphcnn.config import EnConfig
 from graphcnn import modeling as modeling, optimization as optimization
 import tensorflow as tf
 
@@ -36,8 +36,8 @@ def residual_block(input, adj, hidden_state, is_training, global_step, name):
 
 
 def get_key_value_model(adj, input_text, seq_l, is_training, num_tag, init_checkpoint,
-                        global_step, sess=None, config=PassportConfig()):
-    biGRU_model = BiGRU(units=config.graphcnn_tag_layer*2, dropout=0.35, num_layers=1, name='bi-gru_encoder_tag')
+                        global_step, sess=None, config=EnConfig()):
+    biGRU_model = BiGRU(units=128, dropout=0.35, num_layers=1, name='bi-gru_encoder_tag')
 
     v_embedding, v_states = biGRU_model(input_text, seq_l, initial_state_fw=None, initial_state_bw=None,
                                         is_training=is_training)
@@ -87,7 +87,7 @@ def get_key_value_model(adj, input_text, seq_l, is_training, num_tag, init_check
 
 
 def model_fn_builder(num_tag, init_checkpoint, learning_rate,
-                     num_train_steps, num_warmup_steps, config=PassportConfig()):
+                     num_train_steps, num_warmup_steps, config=EnConfig()):
     """Returns `model_fn` closure for TPUEstimator."""
 
     def model_fn(features, labels, mode, params):
@@ -110,7 +110,7 @@ def model_fn_builder(num_tag, init_checkpoint, learning_rate,
 
         output_tag = get_key_value_model(adj, input_text, seq_l,
                                          is_training, num_tag,
-                                         init_checkpoint, global_step)
+                                         init_checkpoint, global_step,config=config)
 
         lb_tag = tf.cast(lb_tag, tf.int64)
 

@@ -2,18 +2,14 @@
 from gensim.models import KeyedVectors
 from gensim.parsing.preprocessing import strip_non_alphanum, strip_punctuation, \
     strip_multiple_whitespaces, split_alphanum, strip_tags, remove_stopwords
-from pyvi import ViTokenizer
 import gensim
 import numpy as np
-
-
-from graphcnn.design_pattern.singleton import Singleton
 
 from nltk.corpus import stopwords
 set_stop_words = set(stopwords.words('english'))
 
 
-class OurWord2Vec(metaclass=Singleton):
+class OurWord2Vec():
     def __init__(self, embeddings, maxlen, method='concat', oov=None, tokenizers=None):
         '''
         Preprocessor class to do cleaning, tokenization, embeddings of a sentence
@@ -161,12 +157,12 @@ class OurWord2Vec(metaclass=Singleton):
             if isinstance(self.wvs[at], tuple):
                 tok_emb = self.EMAIL[self.wvs[at][1] * at: self.wvs[at][1] * (at + 1)]
             else:
-                tok_emb = self.EMAIL
+                tok_emb = self.EMAIL[self.wvs[at].vector_size * at: self.wvs[at].vector_size * (at + 1)]
         elif token.isdigit():
             if isinstance(self.wvs[at], tuple):
                 tok_emb = self.DIGIT[self.wvs[at][1] * at: self.wvs[at][1] * (at + 1)]
             else:
-                tok_emb = self.DIGIT
+                tok_emb = self.DIGIT[self.wvs[at].vector_size * at: self.wvs[at].vector_size * (at + 1)]
         else:
             if self.method == 'merged':
                 try:
@@ -260,10 +256,10 @@ if __name__ == "__main__":
     oov = None
     from embeddings import GloveEmbedding, KazumaCharEmbedding
     tokenizers = [None, None]
-    embeddings = [(GloveEmbedding(), 300), (KazumaCharEmbedding(), 100)]
+    embeddings = ['../../embedding/GoogleNews-vectors-negative300.bin', (KazumaCharEmbedding(), 100)]
     import json
 
-    f = "data/dataset_train_sum.json"
+    f = "data/en_dataset_train_sum.json"
     with open(f) as data_file:
         try:
             dataset = json.load(data_file)

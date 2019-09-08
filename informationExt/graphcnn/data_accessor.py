@@ -3,8 +3,9 @@ from graphcnn.model.graph_utils import Graph
 import tensorflow as tf
 import numpy as np
 import json
-from graphcnn.config import PassportConfig
+from graphcnn.config import EnConfig
 import unicodedata
+
 
 def save_to_tfrecord(emb_v, seq_l, adj, lb_tag, output_filename):
     def float_feature(value):
@@ -29,7 +30,7 @@ def save_to_tfrecord(emb_v, seq_l, adj, lb_tag, output_filename):
 
 
 class DataAccessor(object):
-    def __init__(self, path_list_train, path_list_val, path_list_classes, config=PassportConfig(), *args, **kwargs):
+    def __init__(self, path_list_train, path_list_val, path_list_classes, config=EnConfig()):
         self.num_features = -1
         self.tags = None
         self.io_object = None
@@ -76,7 +77,7 @@ class DataAccessor(object):
         tfrecord_files = []
         import os
 
-        directory = 'cache/'
+        directory = self.config.name_cache
 
         if not os.path.exists(directory):
             os.makedirs(directory)
@@ -156,12 +157,11 @@ class DataAccessor(object):
 
 
 class InputDataAccessor(object):
-    def __init__(self, class_path, config=PassportConfig()):
+    def __init__(self, class_path, config=EnConfig()):
         self.io_object = None
         self.tags = None
         self.load(class_path)
         self.config = config
-
 
     def load(self, class_path):
         """ Function to load dataset using io object and dataset information

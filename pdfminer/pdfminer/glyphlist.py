@@ -18,7 +18,7 @@ The following data was taken by
 # Permission is hereby granted, free of charge, to any person obtaining a
 # copy of this documentation file to use, copy, publish, distribute,
 # sublicense, and/or sell copies of the documentation, and to permit
-# others to do the same, provided that:
+# json_input to do the same, provided that:
 # - No modification, editing or other alteration of this document is
 # allowed; and
 # - The above copyright notice and this permission notice shall be
@@ -27,7 +27,7 @@ The following data was taken by
 # Permission is hereby granted, free of charge, to any person obtaining a
 # copy of this documentation file, to create their own derivative works
 # from the content of this document to use, copy, publish, distribute,
-# sublicense, and/or sell the derivative works, and to permit others to do
+# sublicense, and/or sell the derivative works, and to permit json_input to do
 # the same, provided that the derived work is not represented as being a
 # copy or version of this document.
 #

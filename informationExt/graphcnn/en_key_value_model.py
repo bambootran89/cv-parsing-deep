@@ -3,14 +3,10 @@ __author__ = 'Bamboo'
 from graphcnn.data_accessor import DataAccessor
 from graphcnn.model.graph_cnn import model_fn_builder, input_fn_builder
 import tensorflow as tf
-import os
-from graphcnn.config import PassportConfig
+from graphcnn.config import EnConfig
 from graphcnn.embedding import OurWord2Vec
-from pyvi import ViTokenizer
-import gensim
-from graphcnn.tune import BestExporter, _acc_bigger, serving_input_receiver_fn
+from graphcnn.tune import BestExporter, _acc_bigger, en_serving_input_receiver_fn
 
-import numpy as np
 from graphcnn.utility.md_config import MdConfig
 from embeddings import GloveEmbedding, KazumaCharEmbedding
 
@@ -18,16 +14,12 @@ flags = tf.flags
 FLAGS = flags.FLAGS
 
 config = MdConfig({
-    'output_dir': 'data/output',
-    "init_checkpoint": "data/output",
-    "train_dataset": "data/dataset_train_sum.json",
-    "val_dataset": "data/dataset_test_sum.json",
-    "classes": "data/classes_sum.json",
-    'vn_embedding': 'embedding/baomoi.window2.vn.model.bin',
+    'output_dir': 'data/en_output',
+    "init_checkpoint": "data/en_output",
+    "train_dataset": "data/en_dataset_train_sum.json",
+    "val_dataset": "data/en_dataset_test_sum.json",
+    "classes": "data/en_classes_sum.json",
     'en_embedding': "embedding/GoogleNews-vectors-negative300.bin",
-    'unknown_address': 'embedding/unknown_address.npy',
-    'unknown_exp': 'embedding/unknown_exp.npy',
-    'unknown_skill': 'embedding/unknown_skill.npy'
 })
 ## Required parameters
 
@@ -105,19 +97,15 @@ flags.DEFINE_integer(
 
 if __name__ == "__main__":
 
-    FLAGS.output_dir
-
     daiichidataAccessor = DataAccessor(path_list_train=FLAGS.train_dataset, path_list_val=FLAGS.val_dataset, \
-                                       path_list_classes=FLAGS.classes)
+                                       path_list_classes=FLAGS.classes, config=EnConfig())
 
-    #wv_paths = [config.get_path('en_embedding')]
     oov = None
 
     tokenizers = [None, None]
-    #embedding = None
 
-    embedding = OurWord2Vec([(GloveEmbedding(), 300), (KazumaCharEmbedding(), 100)],
-                            PassportConfig().max_seq_l,
+    embedding = OurWord2Vec([config.get_path('en_embedding'), (KazumaCharEmbedding(), 100)],
+                            EnConfig().max_seq_l,
                             method='concat',
                             oov=oov,
                             tokenizers=tokenizers)
@@ -176,6 +164,7 @@ if __name__ == "__main__":
         learning_rate=FLAGS.learning_rate,
         num_train_steps=num_train_steps,
         num_warmup_steps=num_warmup_steps,
+        config=EnConfig()
     )
 
     # If TPU is not available, this will fall back to normal Estimator on CPU
@@ -206,7 +195,7 @@ if __name__ == "__main__":
 
         _exporter = BestExporter(
             name="best_value_exporter",
-            serving_input_receiver_fn=serving_input_receiver_fn,
+            receiver_fn=en_serving_input_receiver_fn,
             compare_fn=_acc_bigger,
             exports_to_keep=1, flags=FLAGS)
 

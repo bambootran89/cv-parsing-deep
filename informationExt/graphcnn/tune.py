@@ -3,12 +3,10 @@ import tensorflow.logging as logging
 import glob
 import shutil
 import os
-from graphcnn.config import PassportConfig
+from graphcnn.config import EnConfig, VnConfig
 
 
-def serving_input_receiver_fn():
-    system_config = PassportConfig()
-
+def serving_input_receiver_fn(system_config):
     feature_spec = {
         'adj': tf.placeholder(dtype=tf.float32, shape=[None, None, system_config.egde, None], name='input_adj'),
 
@@ -24,16 +22,26 @@ def serving_input_receiver_fn():
                                                     features=feature_spec)
 
 
+def en_serving_input_receiver_fn():
+    system_config = EnConfig()
+    return serving_input_receiver_fn(system_config)
+
+
+def vn_serving_input_receiver_fn():
+    system_config = VnConfig()
+    return serving_input_receiver_fn(system_config)
+
+
 class BestExporter(tf.estimator.BestExporter):
     def __init__(self, name, \
-                 serving_input_receiver_fn, \
+                 receiver_fn, \
                  compare_fn, \
                  exports_to_keep,
                  flags):
         self.flags = flags
 
         super(BestExporter, self).__init__(name=name, \
-                                           serving_input_receiver_fn=serving_input_receiver_fn, \
+                                           serving_input_receiver_fn=receiver_fn, \
                                            compare_fn=compare_fn, \
                                            exports_to_keep=exports_to_keep)
 
