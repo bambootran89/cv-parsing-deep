@@ -127,7 +127,7 @@ class PDFParser(PSStackParser):
             self.push((pos, obj))
 
         else:
-            # others
+            # json_input
             self.push((pos, token))
 
         return
@@ -171,6 +171,6 @@ class PDFStreamParser(PDFParser):
                 # stream; the obj and endobj keywords are not used.
                 raise PDFSyntaxError('Keyword endobj found in stream')
             return
-        # others
+        # json_input
         self.push((pos, token))
         return

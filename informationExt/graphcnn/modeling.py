@@ -27,6 +27,7 @@ import numpy as np
 import six
 import tensorflow as tf
 
+
 class BertConfig(object):
   """Configuration for `BertModel`."""
 
