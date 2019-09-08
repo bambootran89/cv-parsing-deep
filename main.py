@@ -1,4 +1,4 @@
-from pdf2info import pdf2json
+from hireme.pdf2info import pdf2json
 
 from hireme.inference import HiremeModel
 from hireme.config import VnConfig, EnConfig

@@ -4,7 +4,7 @@ __author__ = 'bamboo'
 import os
 import xml.etree.ElementTree as ET
 from hireme.preprocessing_data.textline_converter import get_textline
-from rules import rules
+from hireme.rules import rules
 
 
 def charactor_level_parsing(tree):
