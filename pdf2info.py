@@ -4,9 +4,7 @@ __author__ = 'bamboo'
 import os
 import xml.etree.ElementTree as ET
 from hireme.preprocessing_data.textline_converter import get_textline
-from hireme.inference import GraphCnnModel
 from rules import rules
-from hireme.config import VnConfig, EnConfig
 
 
 def charactor_level_parsing(tree):
@@ -140,24 +138,3 @@ def pdf2json(en_graph_model, vn_graph_model ,inputfile):
         print("select english model", vn_num_unknown_words, en_num_unknown_words)
         en_tag = en_graph_model.predict(en_input_data)
         return rules(result, en_tag)
-
-
-
-if __name__ == '__main__':
-
-    en_graph_model = GraphCnnModel(default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin",\
-                            default_vn_embedding_path = "embedding/baomoi.window2.vn.model.bin", \
-                            default_model_path = "en_output/export/best_value_exporter",
-                            default_class_path = "informationExt/hireme/data/en_classes_sum.json",
-                            config=EnConfig()
-                           )
-    vn_graph_model = GraphCnnModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin", \
-                                   default_vn_embedding_path="embedding/baomoi.window2.vn.model.bin", \
-                                   default_model_path="vn_output/export/best_value_exporter",
-                                   default_class_path="informationExt/hireme/data/vn_classes_sum.json",
-                                   config=VnConfig()
-                                   )
-
-    tag = pdf2json(en_graph_model, vn_graph_model ,"./not_labeled/A10.pdf")
-    print("tag", tag)
-    print("-" * 200)

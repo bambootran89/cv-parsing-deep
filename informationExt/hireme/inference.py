@@ -15,7 +15,7 @@ parser = argparse.ArgumentParser()
 from embeddings import GloveEmbedding, KazumaCharEmbedding
 
 
-class GraphCnnModel(object):
+class HiremeModel(object):
     def __init__(self, default_en_embedding_path=None, \
                  default_vn_embedding_path=None, \
                  is_training=False,
