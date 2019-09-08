@@ -1,8 +1,8 @@
 import setuptools
 
 setuptools.setup(
-    name="graphcnn",
-    version="0.0.1",
+    name="hireme",
+    version="0.1.0",
     author="bambootran89",
     author_email="bambootran89@gmail.com",
     description="Project for AI module integration",
@@ -10,7 +10,7 @@ setuptools.setup(
     ],
     url="https://github.com/pypa/sampleproject",
     packages=setuptools.find_packages(),
-    package_data={'graphcnn': ['weights/*']},
+    package_data={'hireme': []},
     include_package_data=True,
     classifiers=[
         "Programming Language :: Python :: 3",

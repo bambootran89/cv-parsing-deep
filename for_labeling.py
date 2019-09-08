@@ -55,8 +55,8 @@ def charactor_level_parsing(tree):
     return page
 
 import re
-finputs = glob.glob("not_labeled/*pdf")
-done_inputs = set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("not_labeled/*json")])
+finputs = glob.glob("not_labeled/vietnamese/*pdf")
+done_inputs = set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("not_labeled/vietnamese/*json")])
 
 for inputfile in finputs:
     check = re.sub(".pdf","",inputfile.split("/")[-1])
