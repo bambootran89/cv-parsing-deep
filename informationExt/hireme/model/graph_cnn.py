@@ -2,15 +2,15 @@
 # -*- coding: utf-8 -*-
 
 """
-Filename: graphcnn.py
+Filename: hireme.py
 Implementation of graph-cnn model
 """
 __author__ = 'bamboo'
 
-from graphcnn.model.bi_network import BiGRU, BiLSTM
-from graphcnn.model.graphcnn import layers
-from graphcnn.config import EnConfig
-from graphcnn import modeling as modeling, optimization as optimization
+from hireme.model.bi_network import BiGRU
+from hireme.model.graphcnn import layers
+from hireme.config import EnConfig
+from hireme import modeling as modeling, optimization as optimization
 import tensorflow as tf
 
 

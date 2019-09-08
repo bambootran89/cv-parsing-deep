@@ -4,7 +4,7 @@ import tensorflow.logging as logging
 import glob
 import shutil
 import os
-from graphcnn.config import EnConfig, VnConfig
+from hireme.config import EnConfig, VnConfig
 
 
 def serving_input_receiver_fn(system_config):

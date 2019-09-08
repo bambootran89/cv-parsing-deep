@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
 __author__ = 'bamboo'
 import tensorflow as tf
-from graphcnn.model.graph_cnn import get_key_value_model
-from graphcnn.data_accessor import InputDataAccessor
+from hireme.model.graph_cnn import get_key_value_model
+from hireme.data_accessor import InputDataAccessor
 import os
 import numpy as np
 import argparse
-from graphcnn.embedding import OurWord2Vec
+from hireme.embedding import OurWord2Vec
 
-from graphcnn.config import EnConfig
+from hireme.config import EnConfig
 
 tf.logging.set_verbosity(tf.logging.DEBUG)
 parser = argparse.ArgumentParser()

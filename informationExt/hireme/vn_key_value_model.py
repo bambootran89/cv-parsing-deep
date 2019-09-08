@@ -1,13 +1,13 @@
 __author__ = 'Bamboo'
 
-from graphcnn.data_accessor import DataAccessor
-from graphcnn.model.graph_cnn import model_fn_builder, input_fn_builder
+from hireme.data_accessor import DataAccessor
+from hireme.model.graph_cnn import model_fn_builder, input_fn_builder
 import tensorflow as tf
-from graphcnn.config import VnConfig
-from graphcnn.embedding import OurWord2Vec
-from graphcnn.tune import BestExporter, _acc_bigger, vn_serving_input_receiver_fn
+from hireme.config import VnConfig
+from hireme.embedding import OurWord2Vec
+from hireme.tune import BestExporter, _acc_bigger, vn_serving_input_receiver_fn
 
-from graphcnn.utility.md_config import MdConfig
+from hireme.utility.md_config import MdConfig
 from embeddings import KazumaCharEmbedding
 
 flags = tf.flags

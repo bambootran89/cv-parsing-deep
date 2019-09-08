@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 import json
 from shutil import copyfile
-from graphcnn.utility.md_path import MdPath
+from hireme.utility.md_path import MdPath
 
 
 class MdConfig(MdPath):

@@ -1,9 +1,9 @@
 __author__ = 'bamboo'
-from graphcnn.model.graph_utils import Graph
+from hireme.model.graph_utils import Graph
 import tensorflow as tf
 import numpy as np
 import json
-from graphcnn.config import EnConfig
+from hireme.config import EnConfig
 import unicodedata
 
 

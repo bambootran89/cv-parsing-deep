@@ -5,8 +5,8 @@ from sklearn.model_selection import train_test_split
 import argparse
 
 parser = argparse.ArgumentParser()
-from graphcnn.utility.md_config import MdConfig
-from graphcnn.preprocessing_data.textline_converter import *
+from hireme.utility.md_config import MdConfig
+from hireme.preprocessing_data.textline_converter import *
 
 config = MdConfig({
     'json_path': '../../labeled/vietnamese',

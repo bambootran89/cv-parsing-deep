@@ -3,10 +3,10 @@
 __author__ = 'bamboo'
 import os
 import xml.etree.ElementTree as ET
-from graphcnn.preprocessing_data.textline_converter import get_textline
-from graphcnn.inference import GraphCnnModel
+from hireme.preprocessing_data.textline_converter import get_textline
+from hireme.inference import GraphCnnModel
 from rules import rules
-from graphcnn.config import VnConfig, EnConfig
+from hireme.config import VnConfig, EnConfig
 
 
 def charactor_level_parsing(tree):
@@ -148,13 +148,13 @@ if __name__ == '__main__':
     en_graph_model = GraphCnnModel(default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin",\
                             default_vn_embedding_path = "embedding/baomoi.window2.vn.model.bin", \
                             default_model_path = "en_output/export/best_value_exporter",
-                            default_class_path = "informationExt/graphcnn/data/en_classes_sum.json",
+                            default_class_path = "informationExt/hireme/data/en_classes_sum.json",
                             config=EnConfig()
                            )
     vn_graph_model = GraphCnnModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin", \
                                    default_vn_embedding_path="embedding/baomoi.window2.vn.model.bin", \
                                    default_model_path="vn_output/export/best_value_exporter",
-                                   default_class_path="informationExt/graphcnn/data/vn_classes_sum.json",
+                                   default_class_path="informationExt/hireme/data/vn_classes_sum.json",
                                    config=VnConfig()
                                    )
 
