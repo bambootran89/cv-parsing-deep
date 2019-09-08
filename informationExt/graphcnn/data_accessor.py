@@ -130,7 +130,7 @@ class DataAccessor(object):
                 elif n in g.rows:
                     tag = 'None'
 
-                emb_v, length = get_vertex_word2vec(n, embedding)
+                emb_v, length, _ = get_vertex_word2vec(n, embedding)
 
                 embedding_vec.append(emb_v)
                 seq_l.append(length)
@@ -198,6 +198,7 @@ class InputDataAccessor(object):
 
         embedding_vec = []
         seq_l = []
+        sum_tok_is_unknown_list = []
 
         g = Graph(data, None)
 
@@ -222,14 +223,15 @@ class InputDataAccessor(object):
                                             for c in col.cell_list])
                     print('-----------------------------------------')
 
-            emb_v, length = get_vertex_word2vec(n, embedding)
+            emb_v, length, tok_is_unknown_list = get_vertex_word2vec(n, embedding)
             seq_l.append(length)
             embedding_vec.append(emb_v)
+            sum_tok_is_unknown_list+=tok_is_unknown_list
 
         embedding_vec = np.array(embedding_vec)
         seq_l = np.array(seq_l)
 
-        return embedding_vec, seq_l, np.array(g.adj), g
+        return embedding_vec, seq_l, np.array(g.adj), g, sum(sum_tok_is_unknown_list)
 
 
 def get_vertex_word2vec(vertex, embedding):
@@ -237,5 +239,5 @@ def get_vertex_word2vec(vertex, embedding):
         text = unicodedata.normalize("NFD", vertex.get_text())
     except:
         text = "FUCK"
-    vec, length, _ = embedding.encode(text)
-    return vec, length
+    vec, length, (_, _, tok_is_unknown_list) = embedding.encode(text)
+    return vec, length, tok_is_unknown_list

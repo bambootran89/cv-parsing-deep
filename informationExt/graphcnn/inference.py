@@ -47,15 +47,17 @@ class GraphCnnModel(object):
 
         self.is_training = is_training
         self.global_step = None
-        self.input_data_accessor = InputDataAccessor(default_class_path)
+        self.input_data_accessor = InputDataAccessor(default_class_path, config=self.config)
 
         self.tags = self.input_data_accessor.tags
 
         oov = None
         tokenizers = [None, None]
         if isinstance(self.config, EnConfig):
+            print("english embedding")
             embedding_path = default_en_embedding_path
         else:
+            print("vietnamese embedding")
             embedding_path = default_vn_embedding_path
         self.embedding = OurWord2Vec([embedding_path, (KazumaCharEmbedding(), 100)],
                                      self.config.max_seq_l,
@@ -94,8 +96,15 @@ class GraphCnnModel(object):
                                                       config=self.config
                                                       )
 
-    def predict(self, json_input):
-        input_text, seq_l, adj, graph = self.input_data_accessor.preprocess(self.embedding, json_input)
+    def feed_data(self, json_input):
+        input_text, seq_l, adj, graph, num_unknown_words = self.input_data_accessor.preprocess(self.embedding,
+                                                                                              json_input)
+        input_data = (input_text, seq_l, adj, graph)
+
+        return input_data, num_unknown_words
+
+    def predict(self, input_data):
+        input_text, seq_l, adj, graph = input_data
         with self.g.as_default():
             with self.sess.as_default():
                 input_text = input_text

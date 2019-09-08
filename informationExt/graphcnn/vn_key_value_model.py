@@ -16,9 +16,9 @@ FLAGS = flags.FLAGS
 config = MdConfig({
     'output_dir': 'data/vn_output',
     "init_checkpoint": "data/vn_output",
-    "train_dataset": "data/en_dataset_train_sum.json",
-    "val_dataset": "data/en_dataset_test_sum.json",
-    "classes": "data/en_classes_sum.json",
+    "train_dataset": "data/vn_dataset_train_sum.json",
+    "val_dataset": "data/vn_dataset_test_sum.json",
+    "classes": "data/vn_classes_sum.json",
     'vn_embedding': 'embedding/baomoi.window2.vn.model.bin',
 })
 ## Required parameters

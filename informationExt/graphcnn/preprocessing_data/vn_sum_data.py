@@ -8,7 +8,6 @@ parser = argparse.ArgumentParser()
 from graphcnn.utility.md_config import MdConfig
 from graphcnn.preprocessing_data.textline_converter import *
 
-
 config = MdConfig({
     'json_path': '../../labeled/vietnamese',
     'root_path': './'
@@ -38,12 +37,12 @@ if __name__ == '__main__':
     dataset, key_value_classes, tag_classes = create_standard_data(json_folder)
 
     k_v_accepted = set(['key_value_name', 'key_value_dob', 'key_value_address',
-                    'key_tel', 'key_email', 'value_name', 'key_address',
-                    'value_email', 'value_tel', 'value_address', 'value_dob',
-                    'key_name', 'key_dob', 'key_value_tel',
-                    'key_value_email', 'key_skill', 'value_skill', 'key_edu'])
+                        'key_tel', 'key_email', 'value_name', 'key_address',
+                        'value_email', 'value_tel', 'value_address', 'value_dob',
+                        'key_name', 'key_dob', 'key_value_tel',
+                        'key_value_email', 'key_skill', 'value_skill', 'key_edu'])
 
-    tag_accepted = set(['tag_edu','tag_exp','tag_info','tag_skill'])
+    tag_accepted = set(['tag_edu', 'tag_exp', 'tag_info', 'tag_skill'])
 
     # more embedding
     # more embedding
@@ -108,7 +107,6 @@ if __name__ == '__main__':
                 if case[key]['label'] not in k_v_accepted:
                     case[key]['label'] = 'None'
 
-
             # relabeling tag
             keys = list(case.keys())
             for key in keys:
@@ -116,7 +114,7 @@ if __name__ == '__main__':
                     continue
                 if case[key]['tag'] not in tag_accepted:
                     case[key]['tag'] = 'None'
-            if len(case)<30:
+            if len(case) < 30:
                 print(case['name'])
             else:
                 adding_data_train.append(case)
@@ -169,7 +167,7 @@ if __name__ == '__main__':
                         generate_more_data(data_train, i=4, is_block_delete=True, is_fake_location=True) + \
                         generate_more_data(data_train, i=5, is_block_delete=True) + \
                         generate_more_data(data_train, i=6, is_block_delete=True, is_delete=True,
-                                           is_fake_location=True) +\
+                                           is_fake_location=True) + \
                         generate_more_data(data_train, i=7, is_delete=True, is_fake_location=True) + \
                         generate_more_data(data_train, i=8, is_block_delete=True, is_fake_location=True) + \
                         generate_more_data(data_train, i=10, is_block_delete=True) + \
@@ -182,17 +180,17 @@ if __name__ == '__main__':
     tag_classes = ['None'] + sorted(tag_accepted)
 
     adding_data_test = generate_more_data(data_test, i=3, is_delete=True, is_fake_location=True) + \
-                        generate_more_data(data_test, i=4, is_block_delete=True, is_fake_location=True) + \
-                        generate_more_data(data_test, i=5, is_block_delete=True) + \
-                        generate_more_data(data_test, i=6, is_block_delete=True, is_delete=True,
-                                           is_fake_location=True) +\
-                        generate_more_data(data_test, i=7, is_delete=True, is_fake_location=True) + \
-                        generate_more_data(data_test, i=8, is_block_delete=True, is_fake_location=True) + \
-                        generate_more_data(data_test, i=10, is_block_delete=True) + \
-                        generate_more_data(data_test, i=11, is_block_delete=True, is_delete=True,
-                                           is_fake_location=True)
+                       generate_more_data(data_test, i=4, is_block_delete=True, is_fake_location=True) + \
+                       generate_more_data(data_test, i=5, is_block_delete=True) + \
+                       generate_more_data(data_test, i=6, is_block_delete=True, is_delete=True,
+                                          is_fake_location=True) + \
+                       generate_more_data(data_test, i=7, is_delete=True, is_fake_location=True) + \
+                       generate_more_data(data_test, i=8, is_block_delete=True, is_fake_location=True) + \
+                       generate_more_data(data_test, i=10, is_block_delete=True) + \
+                       generate_more_data(data_test, i=11, is_block_delete=True, is_delete=True,
+                                          is_fake_location=True)
 
-    data_test= data_test + adding_data_test
+    data_test = data_test + adding_data_test
 
     print("data_train: ", len(data_train))
     print("data_test: ", len(data_test))

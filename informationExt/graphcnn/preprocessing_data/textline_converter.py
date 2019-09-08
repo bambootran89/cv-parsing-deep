@@ -121,3 +121,5 @@ def create_standard_data(json_dir):
                 l_result.append(result)
 
     return l_result, sorted(list(set(key_value_classes))), sorted(list(set(tag_classes)))
+
+

@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 from graphcnn.preprocessing_data.textline_converter import get_textline
 from graphcnn.inference import GraphCnnModel
 from rules import rules
+from graphcnn.config import VnConfig, EnConfig
 
 
 def charactor_level_parsing(tree):
@@ -98,7 +99,7 @@ def charactor_level_parsing(tree):
     return page
 
 
-def pdf2json(graph_model, inputfile):
+def pdf2json(en_graph_model, vn_graph_model ,inputfile):
     """
     :param inputfile:
     :return:
@@ -129,22 +130,34 @@ def pdf2json(graph_model, inputfile):
     if len(result)<=1:
         return []
 
-    for i in range(1):
-        tag = graph_model.predict(result)
+    en_input_data, en_num_unknown_words = en_graph_model.feed_data(result)
+    vn_input_data, vn_num_unknown_words = vn_graph_model.feed_data(result)
+    if vn_num_unknown_words<en_num_unknown_words:
+        print("select vietnamese model", vn_num_unknown_words, en_num_unknown_words)
+        vn_tag = vn_graph_model.predict(vn_input_data)
+        return rules(result, vn_tag)
+    else:
+        print("select english model", vn_num_unknown_words, en_num_unknown_words)
+        en_tag = en_graph_model.predict(en_input_data)
+        return rules(result, en_tag)
 
-    return rules(result, tag)
 
 
 if __name__ == '__main__':
 
-    graph_model = GraphCnnModel(default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin",\
+    en_graph_model = GraphCnnModel(default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin",\
                             default_vn_embedding_path = "embedding/baomoi.window2.vn.model.bin", \
-                            default_unknown_address = "embedding/unknown_address.npy", \
-                            default_unknown_exp = "embedding/unknown_exp.npy", \
-                            default_unknown_skill = "embedding/unknown_skill.npy",\
-                            default_model_path = "output/export/best_value_exporter",
-                            default_class_path = "informationExt/graphcnn/data/en_classes_sum.json"
+                            default_model_path = "en_output/export/best_value_exporter",
+                            default_class_path = "informationExt/graphcnn/data/en_classes_sum.json",
+                            config=EnConfig()
                            )
-    tag = pdf2json(graph_model,"./not_labeled/CV_1565054802.pdf")
+    vn_graph_model = GraphCnnModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin", \
+                                   default_vn_embedding_path="embedding/baomoi.window2.vn.model.bin", \
+                                   default_model_path="vn_output/export/best_value_exporter",
+                                   default_class_path="informationExt/graphcnn/data/vn_classes_sum.json",
+                                   config=VnConfig()
+                                   )
+
+    tag = pdf2json(en_graph_model, vn_graph_model ,"./not_labeled/A10.pdf")
     print("tag", tag)
     print("-" * 200)
