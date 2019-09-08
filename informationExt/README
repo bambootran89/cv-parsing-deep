@@ -4,10 +4,8 @@ python3 setup.py install
 
 train:
 
-1. collect label dataset
-2. run data_sum.py to generate train/dev/test dataset
-3. run sh graphcnn/train.sh
+1. collect label english cvs
+2. run en_data_sum.py to generate train/test dataset
+3. run sh hireme/en_train.sh
 
-Evaluate:
 
-run sh graphcnn/eval.sh
