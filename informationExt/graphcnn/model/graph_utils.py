@@ -1,12 +1,5 @@
 #!venv/bin/python
 # -*- coding: utf-8 -*-
-
-"""
-Filename: graph_utils.py
-ultilities for graph
-"""
-
-
 __author__ = 'Bamboo'
 
 

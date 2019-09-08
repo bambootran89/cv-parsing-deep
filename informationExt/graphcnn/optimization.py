@@ -22,7 +22,7 @@ import re
 import tensorflow as tf
 
 
-def create_optimizer(loss, init_lr, num_train_steps, num_warmup_steps, tvars):
+def create_optimizer(loss, init_lr, num_train_steps, num_warmup_steps, tvars, offset=0):
   """Creates an optimizer training op."""
   global_step = tf.train.get_or_create_global_step()
 
@@ -31,7 +31,7 @@ def create_optimizer(loss, init_lr, num_train_steps, num_warmup_steps, tvars):
   # Implements linear decay of the learning rate.
   learning_rate = tf.train.polynomial_decay(
       learning_rate,
-      global_step,
+      tf.maximum(tf.constant(0,dtype=tf.int64),global_step - offset),
       num_train_steps,
       end_learning_rate=0.0,
       power=1.0,

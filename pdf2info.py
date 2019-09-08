@@ -1,10 +1,12 @@
 #!/usr/bin/env python
 # coding: utf-8
-
+__author__ = 'bamboo'
 import os
 import xml.etree.ElementTree as ET
-from graphcnn.preprocessing_data.sum_data import get_textline
+from graphcnn.preprocessing_data.textline_converter import get_textline
 from graphcnn.inference import GraphCnnModel
+from rules import rules
+from graphcnn.config import VnConfig, EnConfig
 
 
 def charactor_level_parsing(tree):
@@ -30,15 +32,15 @@ def charactor_level_parsing(tree):
             pre_state = state
             state = 2
             if pre_state > state:
-                textline.append((line_location, "".join(text)))
+                textline.append([line_location, "".join(text)])
                 text = []
             line_location = elem.attrib['bbox']
         if elem.tag == 'textbox':
             pre_state = state
             state = 1
             if pre_state > state:
-                textline.append((line_location, "".join(text)))
-                textbox.append((box_location, textline))
+                textline.append([line_location, "".join(text)])
+                textbox.append([box_location, textline])
                 textline = []
                 text = []
             box_location = elem.attrib['bbox']
@@ -63,7 +65,7 @@ def charactor_level_parsing(tree):
                         firstbox = text_location[per_line_dict[key][0]].split(",")
                         lastbox = text_location[per_line_dict[key][-1]].split(",")
                         box_location = ",".join(firstbox[:2]+lastbox[-2:])
-                        textbox.append((box_location, textline))
+                        textbox.append([box_location, textline])
 
                     if len(textbox) > 0:
                         page.append(textbox)
@@ -90,14 +92,14 @@ def charactor_level_parsing(tree):
             firstbox = text_location[per_line_dict[key][0]].split(",")
             lastbox = text_location[per_line_dict[key][-1]].split(",")
             box_location = ",".join(firstbox[:2] + lastbox[-2:])
-            textbox.append((box_location, textline))
+            textbox.append([box_location, textline])
 
         if len(textbox) > 0:
             page.append(textbox)
     return page
 
 
-def pdf2json(graph_model, inputfile):
+def pdf2json(en_graph_model, vn_graph_model ,inputfile):
     """
     :param inputfile:
     :return:
@@ -122,20 +124,40 @@ def pdf2json(graph_model, inputfile):
     count = 0
     result = {}
     for p in output:
-        result, offset, count, _ = get_textline(output[p], result, offset, count)
+        result, offset, count, _, _ = get_textline(output[p], result, offset, count)
 
     result['name'] = inputfile.replace(".pdf",'.json').split("/")[-1]
+    if len(result)<=1:
+        return []
 
-    for i in range(1):
-        key, value = graph_model.predict(result)
+    en_input_data, en_num_unknown_words = en_graph_model.feed_data(result)
+    vn_input_data, vn_num_unknown_words = vn_graph_model.feed_data(result)
+    if vn_num_unknown_words<en_num_unknown_words:
+        print("select vietnamese model", vn_num_unknown_words, en_num_unknown_words)
+        vn_tag = vn_graph_model.predict(vn_input_data)
+        return rules(result, vn_tag)
+    else:
+        print("select english model", vn_num_unknown_words, en_num_unknown_words)
+        en_tag = en_graph_model.predict(en_input_data)
+        return rules(result, en_tag)
 
-    return key, value
 
 
 if __name__ == '__main__':
 
-    graph_model = GraphCnnModel()
-    key, value = pdf2json(graph_model,"./cv_sample/1904A666_AI.pdf")
-    print("key", key)
+    en_graph_model = GraphCnnModel(default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin",\
+                            default_vn_embedding_path = "embedding/baomoi.window2.vn.model.bin", \
+                            default_model_path = "en_output/export/best_value_exporter",
+                            default_class_path = "informationExt/graphcnn/data/en_classes_sum.json",
+                            config=EnConfig()
+                           )
+    vn_graph_model = GraphCnnModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin", \
+                                   default_vn_embedding_path="embedding/baomoi.window2.vn.model.bin", \
+                                   default_model_path="vn_output/export/best_value_exporter",
+                                   default_class_path="informationExt/graphcnn/data/vn_classes_sum.json",
+                                   config=VnConfig()
+                                   )
+
+    tag = pdf2json(en_graph_model, vn_graph_model ,"./not_labeled/A10.pdf")
+    print("tag", tag)
     print("-" * 200)
-    print("value", value)

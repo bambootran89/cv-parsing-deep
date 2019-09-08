@@ -1,5 +1,7 @@
+__author__ = 'bamboo'
 import re
 import dateutil.parser as dparser
+
 
 def is_name(name, vocabs):
     name = re.sub(r'[\(\):•]', '', name)
@@ -11,7 +13,7 @@ def is_name(name, vocabs):
         in_vocabs.append(n in vocabs)
     return [1.0 * sum(in_vocabs) / len(in_vocabs), \
             len(tockens) in [3, 4, 5, 6], \
-            sum([k[0].isupper() for k in name.split(" ") if len(k)>0]) / len(name.split(" "))]
+            sum([k[0].isupper() for k in name.split(" ") if len(k) > 0]) / len(name.split(" "))]
 
 
 def is_email(value):
@@ -61,11 +63,11 @@ def generate_ngrams(s, n):
     return [" ".join(ngram) for ngram in ngrams]
 
 
-def get_futures(s,list_vocabs):
+def get_futures(s, list_vocabs):
     fea = []
     for index in range(0, len(list_vocabs)):
-        check = [i in list_vocabs[index] for i in generate_ngrams(s, index+1)]
-        fea.append(1.0*sum(check)/(len(check)+1e-6))
+        check = [i in list_vocabs[index] for i in generate_ngrams(s, index + 1)]
+        fea.append(1.0 * sum(check) / (len(check) + 1e-6))
     return fea
 
 
@@ -76,12 +78,10 @@ def detect_numbers(text):
     else:
         return [0.0]
 
+
 def is_contain_date(text):
     try:
         dparser.parse(text, fuzzy=True)
         return [1.0]
     except:
         return [0.0]
-
-
-
