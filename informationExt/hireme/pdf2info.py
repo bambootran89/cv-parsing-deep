@@ -133,8 +133,22 @@ def pdf2json(en_graph_model, vn_graph_model ,inputfile):
     if vn_num_unknown_words<en_num_unknown_words:
         print("select vietnamese model", vn_num_unknown_words, en_num_unknown_words)
         vn_tag = vn_graph_model.predict(vn_input_data)
-        return rules(result, vn_tag)
+        vn =  rules(result, vn_tag)
+        if len(vn)<4:
+            print("select english model", vn_num_unknown_words, en_num_unknown_words)
+            en_tag = en_graph_model.predict(en_input_data)
+            en = rules(result, en_tag)
+            if len(en) > len(vn):
+                return en
+        return vn
     else:
         print("select english model", vn_num_unknown_words, en_num_unknown_words)
         en_tag = en_graph_model.predict(en_input_data)
-        return rules(result, en_tag)
+        en = rules(result, en_tag)
+        if len(en)<4:
+            print("select vietnamese model", vn_num_unknown_words, en_num_unknown_words)
+            vn_tag = vn_graph_model.predict(vn_input_data)
+            vn = rules(result, vn_tag)
+            if len(vn) > len(en):
+                return vn
+        return en

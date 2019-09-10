@@ -114,8 +114,10 @@ class HiremeModel(object):
                                     feed_dict={self.input_text: input_text,
                                                self.seq_l: seq_l,
                                                self.adj: adj})
-
-                return self.post_process(graph, self.tags, tag[0])
+                try:
+                    return self.post_process(graph, self.tags, tag[0])
+                except:
+                    return []
 
     def post_process(self, graph, name_class, pred):
         assigned_keys = []
