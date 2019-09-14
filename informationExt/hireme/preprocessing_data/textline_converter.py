@@ -37,9 +37,10 @@ def get_textline(a_l, pass_result={}, offset=0, count=0, drop_threshold=2, max_y
             else:
                 value = re.sub(" +", " ", a[1].strip())
                 try:
-                    check = value.split(",")
-                    [float(i) for i in check]
-                    continue
+                    check_loc = value.split(",")
+                    check_loc = [float(i) for i in check_loc]
+                    if len(check_loc)==4:
+                        continue
                 except:
                     pass
                 value = unicodedata.normalize("NFD", value)

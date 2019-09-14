@@ -7,8 +7,8 @@ import glob
 import json
 from hireme.pdf2info import charactor_level_parsing
 import re
-finputs = glob.glob("not_labeled/*pdf")
-done_inputs = set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("not_labeled/*json")])
+finputs = glob.glob("test_sample/*pdf")
+done_inputs = set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("test_sample/*json")])
 
 for inputfile in finputs:
     check = re.sub(".pdf","",inputfile.split("/")[-1])
