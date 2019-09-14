@@ -18,5 +18,7 @@ if __name__ == '__main__':
                                  )
 
     tag = pdf2json(en_graph_model, vn_graph_model ,"./test_sample/A10.pdf")
-    print("tag", tag)
-    print("-" * 200)
+    for t in tag:
+        print("+" * 10 + t + "+" * 10)
+        for v in tag[t]:
+            print(v[0])
