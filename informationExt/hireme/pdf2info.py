@@ -5,6 +5,10 @@ import os
 import xml.etree.ElementTree as ET
 from hireme.preprocessing_data.textline_converter import get_textline
 from hireme.rules import rules
+from gensim.parsing.preprocessing import strip_multiple_whitespaces
+import numpy as np
+import re
+import copy
 
 
 def charactor_level_parsing(tree):
@@ -30,14 +34,61 @@ def charactor_level_parsing(tree):
             pre_state = state
             state = 2
             if pre_state > state:
-                textline.append([line_location, "".join(text)])
+                join_text = strip_multiple_whitespaces("".join(text))
+                if np.mean([len(i) for i in join_text.split(" ")])<2:
+                    join_text = re.sub(" ","","".join(text))
+                else:
+                    join_text = "".join(text)
+
+                textline.append([line_location, join_text])
                 text = []
             line_location = elem.attrib['bbox']
         if elem.tag == 'textbox':
             pre_state = state
             state = 1
             if pre_state > state:
-                textline.append([line_location, "".join(text)])
+                join_text = strip_multiple_whitespaces("".join(text))
+                if np.mean([len(i) for i in join_text.split(" ")]) < 2:
+                    join_text = re.sub(" ", "", "".join(text))
+                else:
+                    join_text = "".join(text)
+
+                textline.append([line_location, join_text])
+                textl = copy.deepcopy(textline)
+                if len(textl)>100 and np.mean([len(i) for i in textl if isinstance(i, list) and isinstance(i[-1], str) ]) < 3:
+                    try:
+                        textline = []
+                        buf_textl = []
+                        for here in textl:
+                            if not isinstance(here, list) or not isinstance(here[-1], str):
+                                continue
+                            if len(buf_textl)==0:
+                                buf_textl.append(here)
+                            else:
+                                pre = buf_textl[-1]
+                                px1,py1, px2,py2 = [float(i) for i in pre[0].split(",")]
+                                x1, y1, x2, y2 = [float(i) for i in here[0].split(",")]
+                                if py1==y1 and y2 == py2:
+                                    buf_textl.append(here)
+                                else:
+                                    if len(buf_textl)==1:
+                                        textline.append(buf_textl[0])
+                                    else:
+                                        merge = "".join([t[1][0] for t in buf_textl])
+                                        last = buf_textl[-1]
+                                        first = buf_textl[0]
+                                        lx1, ly1, lx2, ly2 = [float(i) for i in last[0].split(",")]
+                                        fx1, fy1, fx2, fy2 = [float(i) for i in first[0].split(",")]
+                                        offset = 0
+                                        if fy1==ly2:
+                                            offset = 19
+                                        loc = ",".join([str(fx1), str(fy1), str(lx2), str(ly2+offset)])
+                                        textline.append([loc, re.sub("\n"," ",merge)])
+                                    buf_textl =[here]
+                    except:
+                        # revert to original textline
+                        textline = textl
+
                 textbox.append([box_location, textline])
                 textline = []
                 text = []
@@ -48,7 +99,6 @@ def charactor_level_parsing(tree):
             if pre_state > state:
                 if len(textbox)>0:
                     page.append(textbox)
-
                 if len(textbox) == 0 and len(text_location) > 0:
                     per_line_dict = {}
                     for i in range(len(text_location)):
@@ -130,9 +180,11 @@ def pdf2json(en_graph_model, vn_graph_model ,inputfile):
 
     en_input_data, en_num_unknown_words = en_graph_model.feed_data(result)
     vn_input_data, vn_num_unknown_words = vn_graph_model.feed_data(result)
+    print("result: ", result)
     if vn_num_unknown_words<en_num_unknown_words:
         print("select vietnamese model", vn_num_unknown_words, en_num_unknown_words)
         vn_tag = vn_graph_model.predict(vn_input_data)
+
         vn =  rules(result, vn_tag)
         if len(vn)<4:
             print("select english model", vn_num_unknown_words, en_num_unknown_words)

@@ -151,7 +151,7 @@ if __name__ == '__main__':
 
     unique_train, unique_test, _, _ = train_test_split(unique_files,
                                                        range(len(unique_files)),
-                                                       test_size=0.3,
+                                                       test_size=0.25,
                                                        random_state=4200,
                                                        shuffle=True)
     data_train = []
