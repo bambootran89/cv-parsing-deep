@@ -66,9 +66,10 @@ def get_limit_box(cv):
         if tag['name'] == 'tag_exp':
             x_mean = np.mean([i[1] for i in act_index_boxes])
             act_index_boxes = [i for i in act_index_boxes if abs(i[1] - x_mean) * 1.0 / x_mean < 0.3]
+
         if tag['name'] != 'tag_exp':
             y_mean = np.mean([i[0] for i in act_index_boxes])
-            act_index_boxes = [i for i in act_index_boxes if abs(i[0] - y_mean) * 1.0 / y_mean < 0.3]
+            act_index_boxes = [i for i in act_index_boxes if abs(i[0] - y_mean) * 1.0 / y_mean < 0.5]
 
         if len(act_index_boxes) > 0:
             y_max = max(act_index_boxes, key=lambda x: x[-2])[-2]
@@ -111,12 +112,13 @@ def rules(json_input, predicted):
 
     boxes = get_limit_box(cv)
     result = {}
+    ls = []
     for tag in boxes:
         rs = []
         vs = []
         cons = []
-        ls = []
         offset = 20
+        ls_inside = []
         if tag == 'tag_info':
             for item in cv:
                 if item['name'] == tag:
@@ -126,12 +128,16 @@ def rules(json_input, predicted):
                             vs += [item['value'][i]]
                             cons += [item['graphcnn_confidence'][i]]
                             ls += [item['line'][i]]
+                            ls_inside += [item['line'][i]]
 
         for i in range(len(values)):
-            if is_in_box(rects[i], boxes[tag], offset=offset) and lines[i] not in set(ls):
+            if is_in_box(rects[i], boxes[tag], offset=offset)\
+                    and (lines[i] not in set(ls_inside))\
+                    and not (lines[i] in set(ls) and tag == 'tag_exp'):
                 vs.append(values[i])
                 rs.append(rects[i])
                 ls.append(lines[i])
+                ls_inside.append(lines[i])
                 cons.append(graphcnn_confidences[i])
 
         sorted_index = sorted(range(len(rs)), key=lambda k: cmp_to_key(__cmp_func)(rs[k]))

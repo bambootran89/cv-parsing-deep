@@ -36,7 +36,14 @@ def charactor_level_parsing(tree):
             if pre_state > state:
                 join_text = strip_multiple_whitespaces("".join(text))
                 if np.mean([len(i) for i in join_text.split(" ")])<2:
-                    join_text = re.sub(" ","","".join(text))
+                    join_text = []
+                    b_text = list("".join(text).strip())
+                    if len(b_text)>0:
+                        for i in range(len(b_text)):
+                            if i+1 < len(b_text) and ((b_text[i+1]!=" " and b_text[i]!=" ") or (b_text[i+1]==" " and b_text[i]!=" ") or (b_text[i]==" " and b_text[i+1]==" ")):
+                                join_text.append(b_text[i])
+                        join_text.append(b_text[-1])
+                    join_text = "".join(join_text)+"\n"
                 else:
                     join_text = "".join(text)
 
@@ -49,7 +56,14 @@ def charactor_level_parsing(tree):
             if pre_state > state:
                 join_text = strip_multiple_whitespaces("".join(text))
                 if np.mean([len(i) for i in join_text.split(" ")]) < 2:
-                    join_text = re.sub(" ", "", "".join(text))
+                    join_text = []
+                    b_text = list("".join(text).strip())
+                    if len(b_text)>0:
+                        for i in range(len(b_text)):
+                            if i+1 < len(b_text) and ((b_text[i+1]!=" " and b_text[i]!=" ") or (b_text[i+1]==" " and b_text[i]!=" ") or (b_text[i]==" " and b_text[i+1]==" ")):
+                                join_text.append(b_text[i])
+                        join_text.append(b_text[-1])
+                    join_text = "".join(join_text)+"\n"
                 else:
                     join_text = "".join(text)
 
@@ -81,7 +95,7 @@ def charactor_level_parsing(tree):
                                         fx1, fy1, fx2, fy2 = [float(i) for i in first[0].split(",")]
                                         offset = 0
                                         if fy1==ly2:
-                                            offset = 19
+                                            offset = 17
                                         loc = ",".join([str(fx1), str(fy1), str(lx2), str(ly2+offset)])
                                         textline.append([loc, re.sub("\n"," ",merge)])
                                     buf_textl =[here]
@@ -177,14 +191,11 @@ def pdf2json(en_graph_model, vn_graph_model ,inputfile):
     result['name'] = inputfile.replace(".pdf",'.json').split("/")[-1]
     if len(result)<=1:
         return []
-
     en_input_data, en_num_unknown_words = en_graph_model.feed_data(result)
     vn_input_data, vn_num_unknown_words = vn_graph_model.feed_data(result)
-    print("result: ", result)
     if vn_num_unknown_words<en_num_unknown_words:
         print("select vietnamese model", vn_num_unknown_words, en_num_unknown_words)
         vn_tag = vn_graph_model.predict(vn_input_data)
-
         vn =  rules(result, vn_tag)
         if len(vn)<4:
             print("select english model", vn_num_unknown_words, en_num_unknown_words)

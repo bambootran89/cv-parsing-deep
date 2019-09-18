@@ -95,7 +95,7 @@ class CellNode(object):
         return self.get_aspect_ratio() < CellNode.threshold_really_vertical
 
     def get_bbox(self):
-        return (self.x, self.y, self.w, self.h)
+        return self.x, self.y, self.w, self.h
 
     def get_real_sub_lines(self):
         if len(self.sub_lines) == 0:
@@ -123,10 +123,9 @@ class CellNode(object):
         ):
             return False
         if get_intersect_range_horizontal_proj(
-            self.get_bbox(), other_cell.get_bbox()
-        ) > 0.9*min(self.h, other_cell.h):
-            if other_cell.x - self.x < 0.1*min(self.w, other_cell.w):
-                return True
+                self.get_bbox(), other_cell.get_bbox()
+        ) > 0.9 * min(self.h, other_cell.h) and other_cell.x - self.x < 0.1 * min(self.w, other_cell.w):
+            return True
 
         # => right now: other cell is on the right and intersect on projection
         # horizontal side
@@ -319,8 +318,8 @@ class Graph():
         'rl',
         'tb',
         'bt',
-#        'child',
-#        'parent'
+#       'child',
+#       'parent'
     ]
 
     def __init__(self, json_dict, doc_img):
