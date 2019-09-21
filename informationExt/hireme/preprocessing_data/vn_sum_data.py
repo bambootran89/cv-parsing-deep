@@ -34,7 +34,29 @@ if __name__ == '__main__':
     json_folder = config.json_path
     root = config.root_path
 
-    dataset, key_value_classes, tag_classes = create_standard_data(json_folder)
+    dataset_train, _, _ = create_standard_data("%s/train" % json_folder)
+    dataset_test, _, _ = create_standard_data("%s/test" % json_folder)
+
+    dict_label_value = {}
+    dict_label_tag = {}
+    unique_files = []
+    dataset = dataset_train + dataset_test
+    for case in dataset:
+        name = case['name'].split("/")[-1]
+        unique_files.append(name)
+        for key in case:
+            if key == 'name' or 'line' not in key:
+                continue
+            l = case[key]['label']
+            if l != 'None':
+                dict_label_value[l] = dict_label_value.get(l, []) + [case[key]['value']]
+
+            l = case[key]['tag']
+            if l != 'None':
+                dict_label_tag[l] = dict_label_tag.get(l, []) + [case[key]['tag']]
+
+    print(dict_label_value.keys())
+    print(dict_label_tag.keys())
 
     k_v_accepted = set(['key_value_name', 'key_value_dob', 'key_value_address',
                         'key_tel', 'key_email', 'value_name', 'key_address',
@@ -51,8 +73,6 @@ if __name__ == '__main__':
     can_not_be_swapped = {'value_sum', 'value_exp-year', 'value_exp-title', 'value_edu-major',
                           'value_achievement', 'value_exp-detail', 'value_edu-shool', 'value_career-objective'}
 
-    block_can_be_removed = {'career-objective', "_sum", "_lang", "_achievement", "_reference", "_strenght",
-                            "_publication", "_soft-skill", "_bod", "_gpa", "_sex", 'expected-salary'}
     block_can_be_removed = {"None", "tag_certificate", "tag_honor_award",
                             "tag_lang", "tag_objective", "tag_publication", "tag_summary"}
 
@@ -60,7 +80,7 @@ if __name__ == '__main__':
     def generate_more_data(org_data, i=0, is_delete=False, is_fake_location=False, is_block_delete=False):
         import copy
         import random
-        adding_data_train = []
+        add_d_train = []
         for item in org_data:
             case = copy.deepcopy(item)
             if (not is_delete) and (not is_fake_location) and (not is_block_delete):
@@ -73,7 +93,7 @@ if __name__ == '__main__':
                     continue
                 if is_delete and (case[key].get('label') is None or case[key].get('label') in can_be_removed):
                     rate = np.random.random()
-                    if rate < 0.15:
+                    if rate < 0.2:
                         del case[key]
                     continue
 
@@ -81,16 +101,16 @@ if __name__ == '__main__':
                     x1, y1, x2, y2 = case[key]['location']
                     length = x2 - x1
                     high = y2 - y1
-                    x1 += int(0.01 * np.random.rand() * length * (-1.0 if np.random.rand() < 0.5 else 1.0))
-                    x2 += int(0.01 * np.random.rand() * length * (-1.0 if np.random.rand() < 0.5 else 1.0))
-                    y1 += int(0.2 * np.random.rand() * high * (-1.0 if np.random.rand() < 0.5 else 1.0))
-                    y2 += int(0.2 * np.random.rand() * high * (-1.0 if np.random.rand() < 0.5 else 1.0))
+                    x1 += int(0.02 * np.random.rand() * length * (-1.0 if np.random.rand() < 0.5 else 1.0))
+                    x2 += int(0.02 * np.random.rand() * length * (-1.0 if np.random.rand() < 0.5 else 1.0))
+                    y1 += int(0.25 * np.random.rand() * high * (-1.0 if np.random.rand() < 0.5 else 1.0))
+                    y2 += int(0.25 * np.random.rand() * high * (-1.0 if np.random.rand() < 0.5 else 1.0))
 
             if is_block_delete:
                 keys = list(case.keys())
                 for block in block_can_be_removed:
                     rate = np.random.random()
-                    if rate > 0.15:
+                    if rate > 0.1:
                         continue
                     for key in keys:
                         if key == 'name' or 'line' not in key:
@@ -114,18 +134,20 @@ if __name__ == '__main__':
                     continue
                 if case[key]['tag'] not in tag_accepted:
                     case[key]['tag'] = 'None'
-            if len(case) < 30:
+            if len(case) < 45:
                 print(case['name'])
             else:
-                adding_data_train.append(case)
-        return adding_data_train
+                add_d_train.append(case)
+        return add_d_train
 
 
-    dataset = generate_more_data(dataset)
+    dataset_train = generate_more_data(dataset_train)
+    dataset_test = generate_more_data(dataset_test)
     unique_files = []
-
+    '''
     dict_label_value = {}
     dict_label_tag = {}
+    dataset = dataset_train + dataset_test
     for case in dataset:
         name = case['name'].split("/")[-1]
         unique_files.append(name)
@@ -143,13 +165,16 @@ if __name__ == '__main__':
     print(dict_label_value.keys())
     print(dict_label_tag.keys())
 
+
     unique_files = list(set(unique_files))
 
     unique_train, unique_test, _, _ = train_test_split(unique_files,
                                                        range(len(unique_files)),
-                                                       test_size=0.3,
+                                                       test_size=0.25,
                                                        random_state=4200,
                                                        shuffle=True)
+
+
     data_train = []
     data_test = []
     # data_validation = []
@@ -162,49 +187,54 @@ if __name__ == '__main__':
             data_test.append(case)
         # else:
         #    data_validation.append(case)
+    '''
 
-    adding_data_train = generate_more_data(data_train, i=2, is_delete=True, is_fake_location=True) + \
-                        generate_more_data(data_train, i=4, is_block_delete=True, is_fake_location=True) + \
-                        generate_more_data(data_train, i=5, is_block_delete=True) + \
-                        generate_more_data(data_train, i=6, is_block_delete=True, is_delete=True,
+    adding_data_train = generate_more_data(dataset_train, i=2, is_delete=True, is_fake_location=True) + \
+                        generate_more_data(dataset_train, i=4, is_block_delete=True, is_fake_location=True) + \
+                        generate_more_data(dataset_train, i=5, is_block_delete=True) + \
+                        generate_more_data(dataset_train, i=6, is_block_delete=True, is_delete=True,
                                            is_fake_location=True) + \
-                        generate_more_data(data_train, i=7, is_delete=True, is_fake_location=True) + \
-                        generate_more_data(data_train, i=8, is_block_delete=True, is_fake_location=True) + \
-                        generate_more_data(data_train, i=10, is_block_delete=True) + \
-                        generate_more_data(data_train, i=11, is_block_delete=True, is_delete=True,
-                                           is_fake_location=True)
+                        generate_more_data(dataset_train, i=7, is_delete=True, is_fake_location=True) + \
+                        generate_more_data(dataset_train, i=8, is_block_delete=True, is_fake_location=True) + \
+                        generate_more_data(dataset_train, i=10, is_block_delete=True) + \
+                        generate_more_data(dataset_train, i=11, is_block_delete=True, is_delete=True,
+                                           is_fake_location=True) + \
+                        generate_more_data(dataset_train, i=12, is_block_delete=True, is_delete=True,
+                                           is_fake_location=True) + \
+                        generate_more_data(dataset_train, i=13, is_block_delete=True, is_delete=True,
+                                            is_fake_location=True)
 
-    data_train = data_train + adding_data_train
+    dataset_train = dataset_train + adding_data_train
 
     accepted_classes = ["None"] + sorted(k_v_accepted)
     tag_classes = ['None'] + sorted(tag_accepted)
 
-    adding_data_test = generate_more_data(data_test, i=3, is_delete=True, is_fake_location=True) + \
-                       generate_more_data(data_test, i=4, is_block_delete=True, is_fake_location=True) + \
-                       generate_more_data(data_test, i=5, is_block_delete=True) + \
-                       generate_more_data(data_test, i=6, is_block_delete=True, is_delete=True,
+    adding_data_test = generate_more_data(dataset_test, i=3, is_delete=True, is_fake_location=True) + \
+                       generate_more_data(dataset_test, i=4, is_block_delete=True, is_fake_location=True) + \
+                       generate_more_data(dataset_test, i=5, is_block_delete=True) + \
+                       generate_more_data(dataset_test, i=6, is_block_delete=True, is_delete=True,
                                           is_fake_location=True) + \
-                       generate_more_data(data_test, i=7, is_delete=True, is_fake_location=True) + \
-                       generate_more_data(data_test, i=8, is_block_delete=True, is_fake_location=True) + \
-                       generate_more_data(data_test, i=10, is_block_delete=True) + \
-                       generate_more_data(data_test, i=11, is_block_delete=True, is_delete=True,
+                       generate_more_data(dataset_test, i=7, is_delete=True, is_fake_location=True) + \
+                       generate_more_data(dataset_test, i=8, is_block_delete=True, is_fake_location=True) + \
+                       generate_more_data(dataset_test, i=10, is_block_delete=True) + \
+                       generate_more_data(dataset_test, i=11, is_block_delete=True, is_delete=True,
                                           is_fake_location=True)
 
-    data_test = data_test + adding_data_test
+    dataset_test = dataset_test + adding_data_test
 
-    print("data_train: ", len(data_train))
-    print("data_test: ", len(data_test))
+    print("data_train: ", len(dataset_train))
+    print("data_test: ", len(dataset_test))
 
     classes = {"classes": accepted_classes, "tags": tag_classes}
     import json
 
     with open(root + 'data/vn_dataset_train_sum.json', 'w') as outfile:
-        json.dump(data_train, outfile, default=int)
+        json.dump(dataset_train, outfile, default=int)
     with open(root + 'data/vn_dataset_test_sum.json', 'w') as outfile:
-        json.dump(data_test, outfile, default=int)
+        json.dump(dataset_test, outfile, default=int)
     with open(root + 'data/vn_classes_sum.json', 'w') as outfile:
         json.dump(classes, outfile, default=str)
 
-    print(dict_label_value.keys())
+    # print(dict_label_value.keys())
 
     print("classes = ", classes)
