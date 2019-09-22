@@ -285,14 +285,3 @@ if __name__ == "__main__":
             if tok_embs.shape[0]!=20:
                 print("ERROR: ", tok_embs.shape)
                 # if sum(sum_tok_is_unknow_list)>0:
-
-
-
-
-
-
-
-
-
-
-
