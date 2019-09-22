@@ -3,6 +3,9 @@ from functools import cmp_to_key
 from sklearn.metrics.pairwise import manhattan_distances
 import numpy as np
 import re
+from gensim.parsing.preprocessing import strip_non_alphanum, strip_punctuation, \
+    strip_multiple_whitespaces, split_alphanum, strip_tags
+
 from hireme.keywords import *
 
 settings = {'tag_info': 0.8,
@@ -16,6 +19,19 @@ keywords = {'tag_info': key_info,
             'tag_edu': key_edu,
             'tag_other': key_award.union(key_cert).union(key_pub).union(key_ref).union(key_sum).union(key_obj)}
 
+
+def preprocess(self, text, funcs=[strip_tags, split_alphanum,
+                                  strip_multiple_whitespaces]):
+    '''
+    Clean the raw text
+    :param text: str: raw text
+    :param funcs: list: list of  cleaning function to use
+    :return: str: processed text
+    '''
+    for func in funcs:
+        text = func(text)
+    text = text.strip().lower()
+    return text
 
 def __cmp_func(a, b):
     x_a, y_a = a[1], a[0]
