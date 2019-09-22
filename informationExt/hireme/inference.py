@@ -24,7 +24,7 @@ class Singleton(type):
         return cls._instances[cls]
 
 
-class HiremeModel(metaclass=Singleton):
+class BaseHiremeModel(object):
     def __init__(self, default_en_embedding_path=None, \
                  default_vn_embedding_path=None, \
                  is_training=False,
@@ -201,3 +201,15 @@ class HiremeModel(metaclass=Singleton):
                 correct = [d]
                 result += correct
         return result
+
+
+class EnHiremeModel(BaseHiremeModel, metaclass=Singleton):
+    def __init__(self, *args, **kwargs):
+        BaseHiremeModel.__init__(self, *args, **kwargs)
+
+
+class VnHiremeModel(BaseHiremeModel, metaclass=Singleton):
+    def __init__(self, *args, **kwargs):
+        BaseHiremeModel.__init__(self, *args, **kwargs)
+
+
