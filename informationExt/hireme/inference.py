@@ -17,6 +17,7 @@ from embeddings import GloveEmbedding, KazumaCharEmbedding
 
 class Singleton(type):
     _instances = {}
+
     def __call__(cls, *args, **kwargs):
         if cls not in cls._instances:
             cls._instances[cls] = super(Singleton, cls).__call__(*args, **kwargs)
@@ -87,7 +88,8 @@ class HiremeModel(metaclass=Singleton):
             with self.sess.as_default():
                 self.adj = tf.placeholder(dtype=tf.float32, shape=[1, None, self.config.egde, None], name='input_adj')
 
-                self.input_text = tf.placeholder(dtype=tf.float32, shape=[None, self.config.max_seq_l, self.config.max_features],
+                self.input_text = tf.placeholder(dtype=tf.float32,
+                                                 shape=[None, self.config.max_seq_l, self.config.max_features],
                                                  name='input_emb_vertices')
 
                 self.seq_l = tf.placeholder(dtype=tf.int32, shape=[None], name='seq_l')
@@ -107,7 +109,7 @@ class HiremeModel(metaclass=Singleton):
 
     def feed_data(self, json_input):
         input_text, seq_l, adj, graph, num_unknown_words = self.input_data_accessor.preprocess(self.embedding,
-                                                                                              json_input)
+                                                                                               json_input)
         input_data = (input_text, seq_l, adj, graph)
 
         return input_data, num_unknown_words
