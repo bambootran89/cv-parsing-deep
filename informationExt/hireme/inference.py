@@ -15,7 +15,15 @@ parser = argparse.ArgumentParser()
 from embeddings import GloveEmbedding, KazumaCharEmbedding
 
 
-class HiremeModel(object):
+class Singleton(type):
+    _instances = {}
+    def __call__(cls, *args, **kwargs):
+        if cls not in cls._instances:
+            cls._instances[cls] = super(Singleton, cls).__call__(*args, **kwargs)
+        return cls._instances[cls]
+
+
+class HiremeModel(metaclass=Singleton):
     def __init__(self, default_en_embedding_path=None, \
                  default_vn_embedding_path=None, \
                  is_training=False,
