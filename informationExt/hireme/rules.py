@@ -13,25 +13,29 @@ settings = {'tag_info': 0.8,
             'tag_exp': 0.9,
             'tag_edu': 0.8}
 
-keywords = {'tag_info': key_info,
-            'tag_skill': key_skill,
-            'tag_exp': key_exp,
-            'tag_edu': key_edu,
-            'tag_other': key_award.union(key_cert).union(key_pub).union(key_ref).union(key_sum).union(key_obj)}
 
-
-def preprocess(self, text, funcs=[strip_tags, split_alphanum,
+def preprocess(text, funcs=[strip_non_alphanum,
                                   strip_multiple_whitespaces]):
     '''
     Clean the raw text
+    :type text: object
     :param text: str: raw text
     :param funcs: list: list of  cleaning function to use
     :return: str: processed text
     '''
     for func in funcs:
         text = func(text)
-    text = text.strip().lower()
+    text = text.strip()
     return text
+
+
+keywords = {'tag_info': set(preprocess(i) for i in key_info),
+            'tag_skill': set(preprocess(i) for i in key_skill),
+            'tag_exp': set(preprocess(i) for i in key_exp),
+            'tag_edu': set(preprocess(i) for i in key_edu),
+            'tag_other': set(preprocess(i) for i in key_award.union(key_cert).union(key_pub).union(key_ref).union(key_sum).union(key_obj))}
+
+
 
 def __cmp_func(a, b):
     x_a, y_a = a[1], a[0]
@@ -94,7 +98,7 @@ def get_limit_box(cv):
                 act_index_boxes.append(loc[l_i])
 
             set_of_lines.add(tag['line'][l_i])
-            if value[l_i] in keywords[tag['name']]:
+            if preprocess(value[l_i]) in keywords[tag['name']]:
                 find_a_hook = loc[l_i]
                 act_index_boxes.append(loc[l_i])
 
@@ -257,9 +261,9 @@ def rules(json_input, predicted):
 
         for i in range(len(buf)):
             text, rec, _ = buf[i]
-            if text.strip() in keywords[tag] and find_a_hook is None:
+            if preprocess(text) in keywords[tag] and find_a_hook is None:
                 find_a_hook=i
-            if find_a_hook is not None and text in other_set:
+            if find_a_hook is not None and preprocess(text) in other_set:
                 find_a_hook_other=i
 
         if find_a_hook is not None and find_a_hook_other:
