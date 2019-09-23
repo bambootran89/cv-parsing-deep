@@ -1,16 +1,16 @@
 from hireme.pdf2info import pdf2json
 
-from hireme.inference import HiremeModel
+from hireme.inference import EnHiremeModel, VnHiremeModel
 from hireme.config import VnConfig, EnConfig
 if __name__ == '__main__':
 
-    en_graph_model = HiremeModel(default_en_embedding_path ="embedding/GoogleNews-vectors-negative300.bin", \
+    en_graph_model = EnHiremeModel(default_en_embedding_path ="embedding/GoogleNews-vectors-negative300.bin", \
                                  default_vn_embedding_path = "embedding/baomoi.window2.vn.model.bin", \
                                  default_model_path = "informationExt/hireme/data/en_output/export/best_value_exporter",
                                  default_class_path = "informationExt/hireme/data/en_classes_sum.json",
                                  config=EnConfig()
                                  )
-    vn_graph_model = HiremeModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin", \
+    vn_graph_model = VnHiremeModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin", \
                                  default_vn_embedding_path="embedding/baomoi.window2.vn.model.bin", \
                                  default_model_path="informationExt/hireme/data/vn_output/export/best_value_exporter",
                                  default_class_path="informationExt/hireme/data/vn_classes_sum.json",
