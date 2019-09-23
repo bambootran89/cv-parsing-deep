@@ -1,2 +1,2 @@
-model_checkpoint_path: "model.ckpt-14101"
-all_model_checkpoint_paths: "model.ckpt-14101"
+model_checkpoint_path: "model.ckpt-22101"
+all_model_checkpoint_paths: "model.ckpt-22101"

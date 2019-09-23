@@ -104,7 +104,7 @@ def gendata(config):
                     x2 += int(0.02 * np.random.rand() * length * (-1.0 if np.random.rand() < 0.5 else 1.0))
                     y1 += int(0.25 * np.random.rand() * high * (-1.0 if np.random.rand() < 0.5 else 1.0))
                     y2 += int(0.25 * np.random.rand() * high * (-1.0 if np.random.rand() < 0.5 else 1.0))
-                    if np.random.random() < (1.0 / len(keys) * 0.4):
+                    if np.random.random() < (1.0 / len(keys) * 0.5):
                         is_fake = True
 
             if is_block_delete:
@@ -147,7 +147,7 @@ def gendata(config):
                         add_d_train.append(case)
                     else:
                         if 1.0 * change_count / len(keys) >= 0.1:
-                            if isinstance(move_to, list) and 1.0 * change_count / len(keys) >= 0.7:
+                            if isinstance(move_to, list) and 1.0 * change_count / len(keys) >= 0.5:
                                 move_to.append(case)
                             else:
                                 add_d_train.append(case)

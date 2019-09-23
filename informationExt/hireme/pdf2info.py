@@ -34,10 +34,10 @@ def charactor_level_parsing(tree):
             pre_state = state
             state = 2
             if pre_state > state:
-                join_text = strip_multiple_whitespaces("".join(text))
+                join_text = strip_multiple_whitespaces(re.sub("\t"," ","".join(text)))
                 if np.mean([len(i) for i in join_text.split(" ")])<2:
                     join_text = []
-                    b_text = list("".join(text).strip())
+                    b_text = list(re.sub("\t"," ","".join(text).strip()))
                     if len(b_text)>0:
                         for i in range(len(b_text)):
                             if i+1 < len(b_text) and ((b_text[i+1]!=" " and b_text[i]!=" ") or (b_text[i+1]==" " and b_text[i]!=" ") or (b_text[i]==" " and b_text[i+1]==" ")):
@@ -45,7 +45,7 @@ def charactor_level_parsing(tree):
                         join_text.append(b_text[-1])
                     join_text = "".join(join_text)+"\n"
                 else:
-                    join_text = "".join(text)
+                    join_text = re.sub("\t"," ","".join(text))
 
                 textline.append([line_location, join_text])
                 text = []
@@ -54,10 +54,10 @@ def charactor_level_parsing(tree):
             pre_state = state
             state = 1
             if pre_state > state:
-                join_text = strip_multiple_whitespaces("".join(text))
+                join_text = strip_multiple_whitespaces(re.sub("\t"," ","".join(text)))
                 if np.mean([len(i) for i in join_text.split(" ")]) < 2:
                     join_text = []
-                    b_text = list("".join(text).strip())
+                    b_text = list(re.sub("\t"," ","".join(text).strip()))
                     if len(b_text)>0:
                         for i in range(len(b_text)):
                             if i+1 < len(b_text) and ((b_text[i+1]!=" " and b_text[i]!=" ") or (b_text[i+1]==" " and b_text[i]!=" ") or (b_text[i]==" " and b_text[i+1]==" ")):
@@ -65,7 +65,7 @@ def charactor_level_parsing(tree):
                         join_text.append(b_text[-1])
                     join_text = "".join(join_text)+"\n"
                 else:
-                    join_text = "".join(text)
+                    join_text = re.sub("\t"," ", "".join(text))
 
                 textline.append([line_location, join_text])
                 textl = copy.deepcopy(textline)
@@ -97,7 +97,7 @@ def charactor_level_parsing(tree):
                                         if fy1==ly2:
                                             offset = 17
                                         loc = ",".join([str(fx1), str(fy1), str(lx2), str(ly2+offset)])
-                                        textline.append([loc, re.sub("\n"," ",merge)])
+                                        textline.append([loc, re.sub("\t|\n"," ",merge)])
                                     buf_textl =[here]
                     except:
                         # revert to original textline
@@ -127,7 +127,7 @@ def charactor_level_parsing(tree):
                         firstbox = text_location[per_line_dict[key][0]].split(",")
                         lastbox = text_location[per_line_dict[key][-1]].split(",")
                         box_location = ",".join(firstbox[:2]+lastbox[-2:])
-                        textbox.append([box_location, textline])
+                        textbox.append([box_location, re.sub("\t"," ",textline)])
 
                     if len(textbox) > 0:
                         page.append(textbox)
@@ -154,7 +154,7 @@ def charactor_level_parsing(tree):
             firstbox = text_location[per_line_dict[key][0]].split(",")
             lastbox = text_location[per_line_dict[key][-1]].split(",")
             box_location = ",".join(firstbox[:2] + lastbox[-2:])
-            textbox.append([box_location, textline])
+            textbox.append([box_location, re.sub("\t"," ",textline)])
 
         if len(textbox) > 0:
             page.append(textbox)
