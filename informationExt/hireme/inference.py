@@ -65,7 +65,8 @@ class BaseHiremeModel(object):
         tokenizers = [None, None]
         if isinstance(self.config, EnConfig):
             print("english embedding")
-            embedding_path = default_en_embedding_path
+            #embedding_path = default_en_embedding_path
+            embedding_path = (GloveEmbedding(), 300)
         else:
             print("vietnamese embedding")
             embedding_path = default_vn_embedding_path

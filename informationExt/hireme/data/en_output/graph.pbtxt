@@ -39783,6 +39783,4397 @@ node {
   }
 }
 node {
+  name: "checkpoint_initializer/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer"
+  op: "RestoreV2"
+  input: "checkpoint_initializer/prefix"
+  input: "checkpoint_initializer/tensor_names"
+  input: "checkpoint_initializer/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 128
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Identity"
+  op: "Identity"
+  input: "checkpoint_initializer"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          unknown_rank: true
+        }
+      }
+    }
+  }
+}
+node {
+  name: "AssignVariableOp"
+  op: "AssignVariableOp"
+  input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/bias"
+  input: "Identity"
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_1/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_1/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/kernel"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_1/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_1"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_1/prefix"
+  input: "checkpoint_initializer_1/tensor_names"
+  input: "checkpoint_initializer_1/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 528
+          }
+          dim {
+            size: 128
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Identity_1"
+  op: "Identity"
+  input: "checkpoint_initializer_1"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          unknown_rank: true
+        }
+      }
+    }
+  }
+}
+node {
+  name: "AssignVariableOp_1"
+  op: "AssignVariableOp"
+  input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/kernel"
+  input: "Identity_1"
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_2/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_2/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_2/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_2"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_2/prefix"
+  input: "checkpoint_initializer_2/tensor_names"
+  input: "checkpoint_initializer_2/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Identity_2"
+  op: "Identity"
+  input: "checkpoint_initializer_2"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          unknown_rank: true
+        }
+      }
+    }
+  }
+}
+node {
+  name: "AssignVariableOp_2"
+  op: "AssignVariableOp"
+  input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/bias"
+  input: "Identity_2"
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_3/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_3/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/kernel"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_3/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_3"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_3/prefix"
+  input: "checkpoint_initializer_3/tensor_names"
+  input: "checkpoint_initializer_3/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 528
+          }
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Identity_3"
+  op: "Identity"
+  input: "checkpoint_initializer_3"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          unknown_rank: true
+        }
+      }
+    }
+  }
+}
+node {
+  name: "AssignVariableOp_3"
+  op: "AssignVariableOp"
+  input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/kernel"
+  input: "Identity_3"
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_4/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_4/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_4/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_4"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_4/prefix"
+  input: "checkpoint_initializer_4/tensor_names"
+  input: "checkpoint_initializer_4/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 128
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Identity_4"
+  op: "Identity"
+  input: "checkpoint_initializer_4"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          unknown_rank: true
+        }
+      }
+    }
+  }
+}
+node {
+  name: "AssignVariableOp_4"
+  op: "AssignVariableOp"
+  input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/bias"
+  input: "Identity_4"
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_5/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_5/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/kernel"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_5/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_5"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_5/prefix"
+  input: "checkpoint_initializer_5/tensor_names"
+  input: "checkpoint_initializer_5/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 528
+          }
+          dim {
+            size: 128
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Identity_5"
+  op: "Identity"
+  input: "checkpoint_initializer_5"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          unknown_rank: true
+        }
+      }
+    }
+  }
+}
+node {
+  name: "AssignVariableOp_5"
+  op: "AssignVariableOp"
+  input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/kernel"
+  input: "Identity_5"
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_6/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_6/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_6/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_6"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_6/prefix"
+  input: "checkpoint_initializer_6/tensor_names"
+  input: "checkpoint_initializer_6/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Identity_6"
+  op: "Identity"
+  input: "checkpoint_initializer_6"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          unknown_rank: true
+        }
+      }
+    }
+  }
+}
+node {
+  name: "AssignVariableOp_6"
+  op: "AssignVariableOp"
+  input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/bias"
+  input: "Identity_6"
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_7/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_7/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/kernel"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_7/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_7"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_7/prefix"
+  input: "checkpoint_initializer_7/tensor_names"
+  input: "checkpoint_initializer_7/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 528
+          }
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Identity_7"
+  op: "Identity"
+  input: "checkpoint_initializer_7"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          unknown_rank: true
+        }
+      }
+    }
+  }
+}
+node {
+  name: "AssignVariableOp_7"
+  op: "AssignVariableOp"
+  input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/kernel"
+  input: "Identity_7"
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_8/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_8/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_concat_block/BatchNorm/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_8/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_8"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_8/prefix"
+  input: "checkpoint_initializer_8/tensor_names"
+  input: "checkpoint_initializer_8/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign"
+  op: "Assign"
+  input: "block_tag_concat_block/BatchNorm/bias"
+  input: "checkpoint_initializer_8"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_concat_block/BatchNorm/bias"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_9/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_9/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_concat_block/BatchNorm/gamma"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_9/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_9"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_9/prefix"
+  input: "checkpoint_initializer_9/tensor_names"
+  input: "checkpoint_initializer_9/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_1"
+  op: "Assign"
+  input: "block_tag_concat_block/BatchNorm/gamma"
+  input: "checkpoint_initializer_9"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_concat_block/BatchNorm/gamma"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_10/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_10/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_concat_block/Graph-CNN/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_10/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_10"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_10/prefix"
+  input: "checkpoint_initializer_10/tensor_names"
+  input: "checkpoint_initializer_10/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_2"
+  op: "Assign"
+  input: "block_tag_concat_block/Graph-CNN/bias"
+  input: "checkpoint_initializer_10"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_concat_block/Graph-CNN/bias"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_11/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_11/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_concat_block/Graph-CNN/weights"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_11/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_11"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_11/prefix"
+  input: "checkpoint_initializer_11/tensor_names"
+  input: "checkpoint_initializer_11/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1344
+          }
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_3"
+  op: "Assign"
+  input: "block_tag_concat_block/Graph-CNN/weights"
+  input: "checkpoint_initializer_11"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_concat_block/Graph-CNN/weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1344
+          }
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_12/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_12/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_concat_block/Graph-CNN/weights_I"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_12/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_12"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_12/prefix"
+  input: "checkpoint_initializer_12/tensor_names"
+  input: "checkpoint_initializer_12/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 336
+          }
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_4"
+  op: "Assign"
+  input: "block_tag_concat_block/Graph-CNN/weights_I"
+  input: "checkpoint_initializer_12"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_concat_block/Graph-CNN/weights_I"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 336
+          }
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_13/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_13/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer1_block/BatchNorm/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_13/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_13"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_13/prefix"
+  input: "checkpoint_initializer_13/tensor_names"
+  input: "checkpoint_initializer_13/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_5"
+  op: "Assign"
+  input: "block_tag_layer1_block/BatchNorm/bias"
+  input: "checkpoint_initializer_13"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer1_block/BatchNorm/bias"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_14/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_14/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer1_block/BatchNorm/gamma"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_14/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_14"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_14/prefix"
+  input: "checkpoint_initializer_14/tensor_names"
+  input: "checkpoint_initializer_14/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_6"
+  op: "Assign"
+  input: "block_tag_layer1_block/BatchNorm/gamma"
+  input: "checkpoint_initializer_14"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer1_block/BatchNorm/gamma"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_15/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_15/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer1_block/Graph-CNN/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_15/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_15"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_15/prefix"
+  input: "checkpoint_initializer_15/tensor_names"
+  input: "checkpoint_initializer_15/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_7"
+  op: "Assign"
+  input: "block_tag_layer1_block/Graph-CNN/bias"
+  input: "checkpoint_initializer_15"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer1_block/Graph-CNN/bias"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_16/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_16/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer1_block/Graph-CNN/weights"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_16/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_16"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_16/prefix"
+  input: "checkpoint_initializer_16/tensor_names"
+  input: "checkpoint_initializer_16/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1024
+          }
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_8"
+  op: "Assign"
+  input: "block_tag_layer1_block/Graph-CNN/weights"
+  input: "checkpoint_initializer_16"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer1_block/Graph-CNN/weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1024
+          }
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_17/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_17/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer1_block/Graph-CNN/weights_I"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_17/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_17"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_17/prefix"
+  input: "checkpoint_initializer_17/tensor_names"
+  input: "checkpoint_initializer_17/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_9"
+  op: "Assign"
+  input: "block_tag_layer1_block/Graph-CNN/weights_I"
+  input: "checkpoint_initializer_17"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer1_block/Graph-CNN/weights_I"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 40
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_18/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_18/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer4_block/BatchNorm/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_18/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_18"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_18/prefix"
+  input: "checkpoint_initializer_18/tensor_names"
+  input: "checkpoint_initializer_18/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_10"
+  op: "Assign"
+  input: "block_tag_layer4_block/BatchNorm/bias"
+  input: "checkpoint_initializer_18"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer4_block/BatchNorm/bias"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_19/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_19/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer4_block/BatchNorm/gamma"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_19/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_19"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_19/prefix"
+  input: "checkpoint_initializer_19/tensor_names"
+  input: "checkpoint_initializer_19/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_11"
+  op: "Assign"
+  input: "block_tag_layer4_block/BatchNorm/gamma"
+  input: "checkpoint_initializer_19"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer4_block/BatchNorm/gamma"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_20/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_20/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer4_block/Graph-CNN/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_20/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_20"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_20/prefix"
+  input: "checkpoint_initializer_20/tensor_names"
+  input: "checkpoint_initializer_20/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_12"
+  op: "Assign"
+  input: "block_tag_layer4_block/Graph-CNN/bias"
+  input: "checkpoint_initializer_20"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer4_block/Graph-CNN/bias"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_21/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_21/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer4_block/Graph-CNN/weights"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_21/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_21"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_21/prefix"
+  input: "checkpoint_initializer_21/tensor_names"
+  input: "checkpoint_initializer_21/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 160
+          }
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_13"
+  op: "Assign"
+  input: "block_tag_layer4_block/Graph-CNN/weights"
+  input: "checkpoint_initializer_21"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer4_block/Graph-CNN/weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 160
+          }
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_22/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_22/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "block_tag_layer4_block/Graph-CNN/weights_I"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_22/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_22"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_22/prefix"
+  input: "checkpoint_initializer_22/tensor_names"
+  input: "checkpoint_initializer_22/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 40
+          }
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_14"
+  op: "Assign"
+  input: "block_tag_layer4_block/Graph-CNN/weights_I"
+  input: "checkpoint_initializer_22"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@block_tag_layer4_block/Graph-CNN/weights_I"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 40
+          }
+          dim {
+            size: 80
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_23/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_23/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "final_tag/Embed/bias"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_23/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_23"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_23/prefix"
+  input: "checkpoint_initializer_23/tensor_names"
+  input: "checkpoint_initializer_23/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 5
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_15"
+  op: "Assign"
+  input: "final_tag/Embed/bias"
+  input: "checkpoint_initializer_23"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@final_tag/Embed/bias"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 5
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_24/prefix"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+        }
+        string_val: "/data/cuongth/cv-parsing/informationExt/hireme/data/en_output/model.ckpt-53701"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_24/tensor_names"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: "final_tag/Embed/weights"
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_24/shape_and_slices"
+  op: "Const"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 1
+          }
+        }
+        string_val: ""
+      }
+    }
+  }
+}
+node {
+  name: "checkpoint_initializer_24"
+  op: "RestoreV2"
+  input: "checkpoint_initializer_24/prefix"
+  input: "checkpoint_initializer_24/tensor_names"
+  input: "checkpoint_initializer_24/shape_and_slices"
+  device: "/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+          dim {
+            size: 5
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "Assign_16"
+  op: "Assign"
+  input: "final_tag/Embed/weights"
+  input: "checkpoint_initializer_24"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@final_tag/Embed/weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 80
+          }
+          dim {
+            size: 5
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
   name: "Cast_2"
   op: "Cast"
   input: "IteratorGetNext:2"
@@ -90192,7 +94583,7 @@ node {
   }
 }
 node {
-  name: "AssignVariableOp"
+  name: "AssignVariableOp_8"
   op: "AssignVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/kernel"
   input: "sub_2"
@@ -90207,7 +94598,7 @@ node {
   name: "ReadVariableOp"
   op: "ReadVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/kernel"
-  input: "^AssignVariableOp"
+  input: "^AssignVariableOp_8"
   attr {
     key: "_output_shapes"
     value {
@@ -90231,7 +94622,7 @@ node {
   }
 }
 node {
-  name: "Assign"
+  name: "Assign_17"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/kernel/adam_m"
   input: "add_2"
@@ -90278,7 +94669,7 @@ node {
   }
 }
 node {
-  name: "Assign_1"
+  name: "Assign_18"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/kernel/adam_v"
   input: "add_3"
@@ -91103,7 +95494,7 @@ node {
   }
 }
 node {
-  name: "AssignVariableOp_1"
+  name: "AssignVariableOp_9"
   op: "AssignVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/bias"
   input: "sub_3"
@@ -91118,7 +95509,7 @@ node {
   name: "ReadVariableOp_1"
   op: "ReadVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/bias"
-  input: "^AssignVariableOp_1"
+  input: "^AssignVariableOp_9"
   attr {
     key: "_output_shapes"
     value {
@@ -91139,7 +95530,7 @@ node {
   }
 }
 node {
-  name: "Assign_2"
+  name: "Assign_19"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/bias/adam_m"
   input: "add_6"
@@ -91183,7 +95574,7 @@ node {
   }
 }
 node {
-  name: "Assign_3"
+  name: "Assign_20"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/bias/adam_v"
   input: "add_7"
@@ -92307,7 +96698,7 @@ node {
   }
 }
 node {
-  name: "AssignVariableOp_2"
+  name: "AssignVariableOp_10"
   op: "AssignVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/kernel"
   input: "sub_4"
@@ -92322,7 +96713,7 @@ node {
   name: "ReadVariableOp_2"
   op: "ReadVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/kernel"
-  input: "^AssignVariableOp_2"
+  input: "^AssignVariableOp_10"
   attr {
     key: "_output_shapes"
     value {
@@ -92346,7 +96737,7 @@ node {
   }
 }
 node {
-  name: "Assign_4"
+  name: "Assign_21"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/kernel/adam_m"
   input: "add_9"
@@ -92393,7 +96784,7 @@ node {
   }
 }
 node {
-  name: "Assign_5"
+  name: "Assign_22"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/kernel/adam_v"
   input: "add_10"
@@ -93218,7 +97609,7 @@ node {
   }
 }
 node {
-  name: "AssignVariableOp_3"
+  name: "AssignVariableOp_11"
   op: "AssignVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/bias"
   input: "sub_5"
@@ -93233,7 +97624,7 @@ node {
   name: "ReadVariableOp_3"
   op: "ReadVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/bias"
-  input: "^AssignVariableOp_3"
+  input: "^AssignVariableOp_11"
   attr {
     key: "_output_shapes"
     value {
@@ -93254,7 +97645,7 @@ node {
   }
 }
 node {
-  name: "Assign_6"
+  name: "Assign_23"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/bias/adam_m"
   input: "add_13"
@@ -93298,7 +97689,7 @@ node {
   }
 }
 node {
-  name: "Assign_7"
+  name: "Assign_24"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/bias/adam_v"
   input: "add_14"
@@ -94422,7 +98813,7 @@ node {
   }
 }
 node {
-  name: "AssignVariableOp_4"
+  name: "AssignVariableOp_12"
   op: "AssignVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/kernel"
   input: "sub_6"
@@ -94437,7 +98828,7 @@ node {
   name: "ReadVariableOp_4"
   op: "ReadVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/kernel"
-  input: "^AssignVariableOp_4"
+  input: "^AssignVariableOp_12"
   attr {
     key: "_output_shapes"
     value {
@@ -94461,7 +98852,7 @@ node {
   }
 }
 node {
-  name: "Assign_8"
+  name: "Assign_25"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/kernel/adam_m"
   input: "add_16"
@@ -94508,7 +98899,7 @@ node {
   }
 }
 node {
-  name: "Assign_9"
+  name: "Assign_26"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/kernel/adam_v"
   input: "add_17"
@@ -95333,7 +99724,7 @@ node {
   }
 }
 node {
-  name: "AssignVariableOp_5"
+  name: "AssignVariableOp_13"
   op: "AssignVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/bias"
   input: "sub_7"
@@ -95348,7 +99739,7 @@ node {
   name: "ReadVariableOp_5"
   op: "ReadVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/bias"
-  input: "^AssignVariableOp_5"
+  input: "^AssignVariableOp_13"
   attr {
     key: "_output_shapes"
     value {
@@ -95369,7 +99760,7 @@ node {
   }
 }
 node {
-  name: "Assign_10"
+  name: "Assign_27"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/bias/adam_m"
   input: "add_20"
@@ -95413,7 +99804,7 @@ node {
   }
 }
 node {
-  name: "Assign_11"
+  name: "Assign_28"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/bias/adam_v"
   input: "add_21"
@@ -96537,7 +100928,7 @@ node {
   }
 }
 node {
-  name: "AssignVariableOp_6"
+  name: "AssignVariableOp_14"
   op: "AssignVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/kernel"
   input: "sub_8"
@@ -96552,7 +100943,7 @@ node {
   name: "ReadVariableOp_6"
   op: "ReadVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/kernel"
-  input: "^AssignVariableOp_6"
+  input: "^AssignVariableOp_14"
   attr {
     key: "_output_shapes"
     value {
@@ -96576,7 +100967,7 @@ node {
   }
 }
 node {
-  name: "Assign_12"
+  name: "Assign_29"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/kernel/adam_m"
   input: "add_23"
@@ -96623,7 +101014,7 @@ node {
   }
 }
 node {
-  name: "Assign_13"
+  name: "Assign_30"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/kernel/adam_v"
   input: "add_24"
@@ -97448,7 +101839,7 @@ node {
   }
 }
 node {
-  name: "AssignVariableOp_7"
+  name: "AssignVariableOp_15"
   op: "AssignVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/bias"
   input: "sub_9"
@@ -97463,7 +101854,7 @@ node {
   name: "ReadVariableOp_7"
   op: "ReadVariableOp"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/bias"
-  input: "^AssignVariableOp_7"
+  input: "^AssignVariableOp_15"
   attr {
     key: "_output_shapes"
     value {
@@ -97484,7 +101875,7 @@ node {
   }
 }
 node {
-  name: "Assign_14"
+  name: "Assign_31"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/bias/adam_m"
   input: "add_27"
@@ -97528,7 +101919,7 @@ node {
   }
 }
 node {
-  name: "Assign_15"
+  name: "Assign_32"
   op: "Assign"
   input: "bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/bias/adam_v"
   input: "add_28"
@@ -98652,7 +103043,7 @@ node {
   }
 }
 node {
-  name: "Assign_16"
+  name: "Assign_33"
   op: "Assign"
   input: "block_tag_layer1_block/Graph-CNN/weights"
   input: "sub_10"
@@ -98699,7 +103090,7 @@ node {
   }
 }
 node {
-  name: "Assign_17"
+  name: "Assign_34"
   op: "Assign"
   input: "block_tag_layer1_block/Graph-CNN/weights/adam_m"
   input: "add_30"
@@ -98746,7 +103137,7 @@ node {
   }
 }
 node {
-  name: "Assign_18"
+  name: "Assign_35"
   op: "Assign"
   input: "block_tag_layer1_block/Graph-CNN/weights/adam_v"
   input: "add_31"
@@ -99873,7 +104264,7 @@ node {
   }
 }
 node {
-  name: "Assign_19"
+  name: "Assign_36"
   op: "Assign"
   input: "block_tag_layer1_block/Graph-CNN/weights_I"
   input: "sub_11"
@@ -99920,7 +104311,7 @@ node {
   }
 }
 node {
-  name: "Assign_20"
+  name: "Assign_37"
   op: "Assign"
   input: "block_tag_layer1_block/Graph-CNN/weights_I/adam_m"
   input: "add_34"
@@ -99967,7 +104358,7 @@ node {
   }
 }
 node {
-  name: "Assign_21"
+  name: "Assign_38"
   op: "Assign"
   input: "block_tag_layer1_block/Graph-CNN/weights_I/adam_v"
   input: "add_35"
@@ -100792,7 +105183,7 @@ node {
   }
 }
 node {
-  name: "Assign_22"
+  name: "Assign_39"
   op: "Assign"
   input: "block_tag_layer1_block/Graph-CNN/bias"
   input: "sub_12"
@@ -100836,7 +105227,7 @@ node {
   }
 }
 node {
-  name: "Assign_23"
+  name: "Assign_40"
   op: "Assign"
   input: "block_tag_layer1_block/Graph-CNN/bias/adam_m"
   input: "add_38"
@@ -100880,7 +105271,7 @@ node {
   }
 }
 node {
-  name: "Assign_24"
+  name: "Assign_41"
   op: "Assign"
   input: "block_tag_layer1_block/Graph-CNN/bias/adam_v"
   input: "add_39"
@@ -101780,7 +106171,7 @@ node {
   }
 }
 node {
-  name: "Assign_25"
+  name: "Assign_42"
   op: "Assign"
   input: "block_tag_layer1_block/BatchNorm/gamma"
   input: "sub_13"
@@ -101824,7 +106215,7 @@ node {
   }
 }
 node {
-  name: "Assign_26"
+  name: "Assign_43"
   op: "Assign"
   input: "block_tag_layer1_block/BatchNorm/gamma/adam_m"
   input: "add_41"
@@ -101868,7 +106259,7 @@ node {
   }
 }
 node {
-  name: "Assign_27"
+  name: "Assign_44"
   op: "Assign"
   input: "block_tag_layer1_block/BatchNorm/gamma/adam_v"
   input: "add_42"
@@ -102690,7 +107081,7 @@ node {
   }
 }
 node {
-  name: "Assign_28"
+  name: "Assign_45"
   op: "Assign"
   input: "block_tag_layer1_block/BatchNorm/bias"
   input: "sub_14"
@@ -102734,7 +107125,7 @@ node {
   }
 }
 node {
-  name: "Assign_29"
+  name: "Assign_46"
   op: "Assign"
   input: "block_tag_layer1_block/BatchNorm/bias/adam_m"
   input: "add_45"
@@ -102778,7 +107169,7 @@ node {
   }
 }
 node {
-  name: "Assign_30"
+  name: "Assign_47"
   op: "Assign"
   input: "block_tag_layer1_block/BatchNorm/bias/adam_v"
   input: "add_46"
@@ -103902,7 +108293,7 @@ node {
   }
 }
 node {
-  name: "Assign_31"
+  name: "Assign_48"
   op: "Assign"
   input: "block_tag_layer4_block/Graph-CNN/weights"
   input: "sub_15"
@@ -103949,7 +108340,7 @@ node {
   }
 }
 node {
-  name: "Assign_32"
+  name: "Assign_49"
   op: "Assign"
   input: "block_tag_layer4_block/Graph-CNN/weights/adam_m"
   input: "add_48"
@@ -103996,7 +108387,7 @@ node {
   }
 }
 node {
-  name: "Assign_33"
+  name: "Assign_50"
   op: "Assign"
   input: "block_tag_layer4_block/Graph-CNN/weights/adam_v"
   input: "add_49"
@@ -105123,7 +109514,7 @@ node {
   }
 }
 node {
-  name: "Assign_34"
+  name: "Assign_51"
   op: "Assign"
   input: "block_tag_layer4_block/Graph-CNN/weights_I"
   input: "sub_16"
@@ -105170,7 +109561,7 @@ node {
   }
 }
 node {
-  name: "Assign_35"
+  name: "Assign_52"
   op: "Assign"
   input: "block_tag_layer4_block/Graph-CNN/weights_I/adam_m"
   input: "add_52"
@@ -105217,7 +109608,7 @@ node {
   }
 }
 node {
-  name: "Assign_36"
+  name: "Assign_53"
   op: "Assign"
   input: "block_tag_layer4_block/Graph-CNN/weights_I/adam_v"
   input: "add_53"
@@ -106042,7 +110433,7 @@ node {
   }
 }
 node {
-  name: "Assign_37"
+  name: "Assign_54"
   op: "Assign"
   input: "block_tag_layer4_block/Graph-CNN/bias"
   input: "sub_17"
@@ -106086,7 +110477,7 @@ node {
   }
 }
 node {
-  name: "Assign_38"
+  name: "Assign_55"
   op: "Assign"
   input: "block_tag_layer4_block/Graph-CNN/bias/adam_m"
   input: "add_56"
@@ -106130,7 +110521,7 @@ node {
   }
 }
 node {
-  name: "Assign_39"
+  name: "Assign_56"
   op: "Assign"
   input: "block_tag_layer4_block/Graph-CNN/bias/adam_v"
   input: "add_57"
@@ -107030,7 +111421,7 @@ node {
   }
 }
 node {
-  name: "Assign_40"
+  name: "Assign_57"
   op: "Assign"
   input: "block_tag_layer4_block/BatchNorm/gamma"
   input: "sub_18"
@@ -107074,7 +111465,7 @@ node {
   }
 }
 node {
-  name: "Assign_41"
+  name: "Assign_58"
   op: "Assign"
   input: "block_tag_layer4_block/BatchNorm/gamma/adam_m"
   input: "add_59"
@@ -107118,7 +111509,7 @@ node {
   }
 }
 node {
-  name: "Assign_42"
+  name: "Assign_59"
   op: "Assign"
   input: "block_tag_layer4_block/BatchNorm/gamma/adam_v"
   input: "add_60"
@@ -107940,7 +112331,7 @@ node {
   }
 }
 node {
-  name: "Assign_43"
+  name: "Assign_60"
   op: "Assign"
   input: "block_tag_layer4_block/BatchNorm/bias"
   input: "sub_19"
@@ -107984,7 +112375,7 @@ node {
   }
 }
 node {
-  name: "Assign_44"
+  name: "Assign_61"
   op: "Assign"
   input: "block_tag_layer4_block/BatchNorm/bias/adam_m"
   input: "add_63"
@@ -108028,7 +112419,7 @@ node {
   }
 }
 node {
-  name: "Assign_45"
+  name: "Assign_62"
   op: "Assign"
   input: "block_tag_layer4_block/BatchNorm/bias/adam_v"
   input: "add_64"
@@ -109152,7 +113543,7 @@ node {
   }
 }
 node {
-  name: "Assign_46"
+  name: "Assign_63"
   op: "Assign"
   input: "block_tag_concat_block/Graph-CNN/weights"
   input: "sub_20"
@@ -109199,7 +113590,7 @@ node {
   }
 }
 node {
-  name: "Assign_47"
+  name: "Assign_64"
   op: "Assign"
   input: "block_tag_concat_block/Graph-CNN/weights/adam_m"
   input: "add_66"
@@ -109246,7 +113637,7 @@ node {
   }
 }
 node {
-  name: "Assign_48"
+  name: "Assign_65"
   op: "Assign"
   input: "block_tag_concat_block/Graph-CNN/weights/adam_v"
   input: "add_67"
@@ -110373,7 +114764,7 @@ node {
   }
 }
 node {
-  name: "Assign_49"
+  name: "Assign_66"
   op: "Assign"
   input: "block_tag_concat_block/Graph-CNN/weights_I"
   input: "sub_21"
@@ -110420,7 +114811,7 @@ node {
   }
 }
 node {
-  name: "Assign_50"
+  name: "Assign_67"
   op: "Assign"
   input: "block_tag_concat_block/Graph-CNN/weights_I/adam_m"
   input: "add_70"
@@ -110467,7 +114858,7 @@ node {
   }
 }
 node {
-  name: "Assign_51"
+  name: "Assign_68"
   op: "Assign"
   input: "block_tag_concat_block/Graph-CNN/weights_I/adam_v"
   input: "add_71"
@@ -111292,7 +115683,7 @@ node {
   }
 }
 node {
-  name: "Assign_52"
+  name: "Assign_69"
   op: "Assign"
   input: "block_tag_concat_block/Graph-CNN/bias"
   input: "sub_22"
@@ -111336,7 +115727,7 @@ node {
   }
 }
 node {
-  name: "Assign_53"
+  name: "Assign_70"
   op: "Assign"
   input: "block_tag_concat_block/Graph-CNN/bias/adam_m"
   input: "add_74"
@@ -111380,7 +115771,7 @@ node {
   }
 }
 node {
-  name: "Assign_54"
+  name: "Assign_71"
   op: "Assign"
   input: "block_tag_concat_block/Graph-CNN/bias/adam_v"
   input: "add_75"
@@ -112280,7 +116671,7 @@ node {
   }
 }
 node {
-  name: "Assign_55"
+  name: "Assign_72"
   op: "Assign"
   input: "block_tag_concat_block/BatchNorm/gamma"
   input: "sub_23"
@@ -112324,7 +116715,7 @@ node {
   }
 }
 node {
-  name: "Assign_56"
+  name: "Assign_73"
   op: "Assign"
   input: "block_tag_concat_block/BatchNorm/gamma/adam_m"
   input: "add_77"
@@ -112368,7 +116759,7 @@ node {
   }
 }
 node {
-  name: "Assign_57"
+  name: "Assign_74"
   op: "Assign"
   input: "block_tag_concat_block/BatchNorm/gamma/adam_v"
   input: "add_78"
@@ -113190,7 +117581,7 @@ node {
   }
 }
 node {
-  name: "Assign_58"
+  name: "Assign_75"
   op: "Assign"
   input: "block_tag_concat_block/BatchNorm/bias"
   input: "sub_24"
@@ -113234,7 +117625,7 @@ node {
   }
 }
 node {
-  name: "Assign_59"
+  name: "Assign_76"
   op: "Assign"
   input: "block_tag_concat_block/BatchNorm/bias/adam_m"
   input: "add_81"
@@ -113278,7 +117669,7 @@ node {
   }
 }
 node {
-  name: "Assign_60"
+  name: "Assign_77"
   op: "Assign"
   input: "block_tag_concat_block/BatchNorm/bias/adam_v"
   input: "add_82"
@@ -114256,7 +118647,7 @@ node {
   }
 }
 node {
-  name: "Assign_61"
+  name: "Assign_78"
   op: "Assign"
   input: "final_tag/Embed/weights"
   input: "sub_25"
@@ -114303,7 +118694,7 @@ node {
   }
 }
 node {
-  name: "Assign_62"
+  name: "Assign_79"
   op: "Assign"
   input: "final_tag/Embed/weights/adam_m"
   input: "add_84"
@@ -114350,7 +118741,7 @@ node {
   }
 }
 node {
-  name: "Assign_63"
+  name: "Assign_80"
   op: "Assign"
   input: "final_tag/Embed/weights/adam_v"
   input: "add_85"
@@ -115175,7 +119566,7 @@ node {
   }
 }
 node {
-  name: "Assign_64"
+  name: "Assign_81"
   op: "Assign"
   input: "final_tag/Embed/bias"
   input: "sub_26"
@@ -115219,7 +119610,7 @@ node {
   }
 }
 node {
-  name: "Assign_65"
+  name: "Assign_82"
   op: "Assign"
   input: "final_tag/Embed/bias/adam_m"
   input: "add_88"
@@ -115263,7 +119654,7 @@ node {
   }
 }
 node {
-  name: "Assign_66"
+  name: "Assign_83"
   op: "Assign"
   input: "final_tag/Embed/bias/adam_v"
   input: "add_89"
@@ -115309,19 +119700,9 @@ node {
 node {
   name: "group_deps"
   op: "NoOp"
-  input: "^Assign"
-  input: "^Assign_1"
-  input: "^Assign_10"
-  input: "^Assign_11"
-  input: "^Assign_12"
-  input: "^Assign_13"
-  input: "^Assign_14"
-  input: "^Assign_15"
-  input: "^Assign_16"
   input: "^Assign_17"
   input: "^Assign_18"
   input: "^Assign_19"
-  input: "^Assign_2"
   input: "^Assign_20"
   input: "^Assign_21"
   input: "^Assign_22"
@@ -115332,7 +119713,6 @@ node {
   input: "^Assign_27"
   input: "^Assign_28"
   input: "^Assign_29"
-  input: "^Assign_3"
   input: "^Assign_30"
   input: "^Assign_31"
   input: "^Assign_32"
@@ -115343,7 +119723,6 @@ node {
   input: "^Assign_37"
   input: "^Assign_38"
   input: "^Assign_39"
-  input: "^Assign_4"
   input: "^Assign_40"
   input: "^Assign_41"
   input: "^Assign_42"
@@ -115354,7 +119733,6 @@ node {
   input: "^Assign_47"
   input: "^Assign_48"
   input: "^Assign_49"
-  input: "^Assign_5"
   input: "^Assign_50"
   input: "^Assign_51"
   input: "^Assign_52"
@@ -115365,7 +119743,6 @@ node {
   input: "^Assign_57"
   input: "^Assign_58"
   input: "^Assign_59"
-  input: "^Assign_6"
   input: "^Assign_60"
   input: "^Assign_61"
   input: "^Assign_62"
@@ -115373,9 +119750,23 @@ node {
   input: "^Assign_64"
   input: "^Assign_65"
   input: "^Assign_66"
-  input: "^Assign_7"
-  input: "^Assign_8"
-  input: "^Assign_9"
+  input: "^Assign_67"
+  input: "^Assign_68"
+  input: "^Assign_69"
+  input: "^Assign_70"
+  input: "^Assign_71"
+  input: "^Assign_72"
+  input: "^Assign_73"
+  input: "^Assign_74"
+  input: "^Assign_75"
+  input: "^Assign_76"
+  input: "^Assign_77"
+  input: "^Assign_78"
+  input: "^Assign_79"
+  input: "^Assign_80"
+  input: "^Assign_81"
+  input: "^Assign_82"
+  input: "^Assign_83"
   input: "^ReadVariableOp"
   input: "^ReadVariableOp_1"
   input: "^ReadVariableOp_2"
@@ -115437,7 +119828,7 @@ node {
   }
 }
 node {
-  name: "Assign_67"
+  name: "Assign_84"
   op: "Assign"
   input: "global_step"
   input: "add_91"
@@ -115480,7 +119871,7 @@ node {
 node {
   name: "group_deps_1"
   op: "NoOp"
-  input: "^Assign_67"
+  input: "^Assign_84"
   input: "^group_deps"
 }
 node {
@@ -115537,85 +119928,85 @@ node {
 node {
   name: "init"
   op: "NoOp"
-  input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/bias/Assign"
+  input: "^Assign"
+  input: "^AssignVariableOp"
+  input: "^AssignVariableOp_1"
+  input: "^AssignVariableOp_2"
+  input: "^AssignVariableOp_3"
+  input: "^AssignVariableOp_4"
+  input: "^AssignVariableOp_5"
+  input: "^AssignVariableOp_6"
+  input: "^AssignVariableOp_7"
+  input: "^Assign_1"
+  input: "^Assign_10"
+  input: "^Assign_11"
+  input: "^Assign_12"
+  input: "^Assign_13"
+  input: "^Assign_14"
+  input: "^Assign_15"
+  input: "^Assign_16"
+  input: "^Assign_2"
+  input: "^Assign_3"
+  input: "^Assign_4"
+  input: "^Assign_5"
+  input: "^Assign_6"
+  input: "^Assign_7"
+  input: "^Assign_8"
+  input: "^Assign_9"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/bias/adam_m/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/bias/adam_v/Assign"
-  input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/kernel/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/kernel/adam_m/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/candidate/kernel/adam_v/Assign"
-  input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/bias/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/bias/adam_m/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/bias/adam_v/Assign"
-  input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/kernel/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/kernel/adam_m/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/bw/gru_cell/gates/kernel/adam_v/Assign"
-  input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/bias/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/bias/adam_m/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/bias/adam_v/Assign"
-  input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/kernel/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/kernel/adam_m/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/candidate/kernel/adam_v/Assign"
-  input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/bias/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/bias/adam_m/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/bias/adam_v/Assign"
-  input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/kernel/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/kernel/adam_m/Assign"
   input: "^bi-gru_encoder_tag_0/bidirectional_rnn/fw/gru_cell/gates/kernel/adam_v/Assign"
-  input: "^block_tag_concat_block/BatchNorm/bias/Assign"
   input: "^block_tag_concat_block/BatchNorm/bias/adam_m/Assign"
   input: "^block_tag_concat_block/BatchNorm/bias/adam_v/Assign"
   input: "^block_tag_concat_block/BatchNorm/block_tag_concat_block/BatchNorm/moments/Squeeze/ExponentialMovingAverage/Assign"
   input: "^block_tag_concat_block/BatchNorm/block_tag_concat_block/BatchNorm/moments/Squeeze_1/ExponentialMovingAverage/Assign"
-  input: "^block_tag_concat_block/BatchNorm/gamma/Assign"
   input: "^block_tag_concat_block/BatchNorm/gamma/adam_m/Assign"
   input: "^block_tag_concat_block/BatchNorm/gamma/adam_v/Assign"
-  input: "^block_tag_concat_block/Graph-CNN/bias/Assign"
   input: "^block_tag_concat_block/Graph-CNN/bias/adam_m/Assign"
   input: "^block_tag_concat_block/Graph-CNN/bias/adam_v/Assign"
-  input: "^block_tag_concat_block/Graph-CNN/weights/Assign"
   input: "^block_tag_concat_block/Graph-CNN/weights/adam_m/Assign"
   input: "^block_tag_concat_block/Graph-CNN/weights/adam_v/Assign"
-  input: "^block_tag_concat_block/Graph-CNN/weights_I/Assign"
   input: "^block_tag_concat_block/Graph-CNN/weights_I/adam_m/Assign"
   input: "^block_tag_concat_block/Graph-CNN/weights_I/adam_v/Assign"
-  input: "^block_tag_layer1_block/BatchNorm/bias/Assign"
   input: "^block_tag_layer1_block/BatchNorm/bias/adam_m/Assign"
   input: "^block_tag_layer1_block/BatchNorm/bias/adam_v/Assign"
   input: "^block_tag_layer1_block/BatchNorm/block_tag_layer1_block/BatchNorm/moments/Squeeze/ExponentialMovingAverage/Assign"
   input: "^block_tag_layer1_block/BatchNorm/block_tag_layer1_block/BatchNorm/moments/Squeeze_1/ExponentialMovingAverage/Assign"
-  input: "^block_tag_layer1_block/BatchNorm/gamma/Assign"
   input: "^block_tag_layer1_block/BatchNorm/gamma/adam_m/Assign"
   input: "^block_tag_layer1_block/BatchNorm/gamma/adam_v/Assign"
-  input: "^block_tag_layer1_block/Graph-CNN/bias/Assign"
   input: "^block_tag_layer1_block/Graph-CNN/bias/adam_m/Assign"
   input: "^block_tag_layer1_block/Graph-CNN/bias/adam_v/Assign"
-  input: "^block_tag_layer1_block/Graph-CNN/weights/Assign"
   input: "^block_tag_layer1_block/Graph-CNN/weights/adam_m/Assign"
   input: "^block_tag_layer1_block/Graph-CNN/weights/adam_v/Assign"
-  input: "^block_tag_layer1_block/Graph-CNN/weights_I/Assign"
   input: "^block_tag_layer1_block/Graph-CNN/weights_I/adam_m/Assign"
   input: "^block_tag_layer1_block/Graph-CNN/weights_I/adam_v/Assign"
-  input: "^block_tag_layer4_block/BatchNorm/bias/Assign"
   input: "^block_tag_layer4_block/BatchNorm/bias/adam_m/Assign"
   input: "^block_tag_layer4_block/BatchNorm/bias/adam_v/Assign"
   input: "^block_tag_layer4_block/BatchNorm/block_tag_layer4_block/BatchNorm/moments/Squeeze/ExponentialMovingAverage/Assign"
   input: "^block_tag_layer4_block/BatchNorm/block_tag_layer4_block/BatchNorm/moments/Squeeze_1/ExponentialMovingAverage/Assign"
-  input: "^block_tag_layer4_block/BatchNorm/gamma/Assign"
   input: "^block_tag_layer4_block/BatchNorm/gamma/adam_m/Assign"
   input: "^block_tag_layer4_block/BatchNorm/gamma/adam_v/Assign"
-  input: "^block_tag_layer4_block/Graph-CNN/bias/Assign"
   input: "^block_tag_layer4_block/Graph-CNN/bias/adam_m/Assign"
   input: "^block_tag_layer4_block/Graph-CNN/bias/adam_v/Assign"
-  input: "^block_tag_layer4_block/Graph-CNN/weights/Assign"
   input: "^block_tag_layer4_block/Graph-CNN/weights/adam_m/Assign"
   input: "^block_tag_layer4_block/Graph-CNN/weights/adam_v/Assign"
-  input: "^block_tag_layer4_block/Graph-CNN/weights_I/Assign"
   input: "^block_tag_layer4_block/Graph-CNN/weights_I/adam_m/Assign"
   input: "^block_tag_layer4_block/Graph-CNN/weights_I/adam_v/Assign"
-  input: "^final_tag/Embed/bias/Assign"
   input: "^final_tag/Embed/bias/adam_m/Assign"
   input: "^final_tag/Embed/bias/adam_v/Assign"
-  input: "^final_tag/Embed/weights/Assign"
   input: "^final_tag/Embed/weights/adam_m/Assign"
   input: "^final_tag/Embed/weights/adam_v/Assign"
   input: "^global_step/Assign"
@@ -122985,7 +127376,7 @@ node {
         dtype: DT_STRING
         tensor_shape {
         }
-        string_val: "_temp_450129f78f4049a38e9a9c2f99a46796/part"
+        string_val: "_temp_e80f7adccdd04089bfc8f48649d8cf53/part"
       }
     }
   }

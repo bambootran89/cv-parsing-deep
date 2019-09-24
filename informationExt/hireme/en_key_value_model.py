@@ -103,7 +103,8 @@ if __name__ == "__main__":
 
     tokenizers = [None, None]
 
-    embedding = OurWord2Vec([config.get_path('en_embedding'), (KazumaCharEmbedding(), 100)],
+    # embedding = OurWord2Vec([config.get_path('en_embedding'), (KazumaCharEmbedding(), 100)],
+    embedding = OurWord2Vec([(GloveEmbedding(), 300), (KazumaCharEmbedding(), 100)],
                             EnConfig().max_seq_l,
                             method='concat',
                             oov=oov,
