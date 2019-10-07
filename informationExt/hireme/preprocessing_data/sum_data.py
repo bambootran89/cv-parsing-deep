@@ -104,7 +104,7 @@ def gendata(config):
                     x2 += int(0.02 * np.random.rand() * length * (-1.0 if np.random.rand() < 0.5 else 1.0))
                     y1 += int(0.25 * np.random.rand() * high * (-1.0 if np.random.rand() < 0.5 else 1.0))
                     y2 += int(0.25 * np.random.rand() * high * (-1.0 if np.random.rand() < 0.5 else 1.0))
-                    if np.random.random() < (1.0 / len(keys) * 0.5):
+                    if np.random.random() < (1.0 / len(keys) * 0.6):
                         is_fake = True
 
             if is_block_delete:

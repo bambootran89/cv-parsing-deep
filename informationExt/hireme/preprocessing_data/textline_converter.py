@@ -5,7 +5,7 @@ import json, re
 import glob
 
 
-def get_textline(a_l, pass_result={}, offset=0, count=0, drop_threshold=2, max_y_page=850, name=None):
+def get_textline(a_l, pass_result={}, offset=0, count=0, drop_threshold=2, max_y_page=2200, name=None):
     off = 0
     key_value_classes = []
     tag_classes = []
@@ -122,5 +122,3 @@ def create_standard_data(json_dir):
                 l_result.append(result)
 
     return l_result, sorted(list(set(key_value_classes))), sorted(list(set(tag_classes)))
-
-

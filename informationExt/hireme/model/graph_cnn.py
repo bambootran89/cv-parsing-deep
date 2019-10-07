@@ -47,9 +47,13 @@ def get_key_value_model(adj, input_text, seq_l, is_training, num_tag, init_check
     adj = make_dropout_layer(adj, is_training, keep_prob=0.75, name="adj_dropout")
 
     r_block_0 = residual_block(layer1, adj, config.graphcnn_tag_layer, is_training, global_step,
-                               name="block_tag")
+                               name="block_tag_0")
+    adj = make_dropout_layer(adj, is_training, keep_prob=0.75, name="adj_dropout")
 
-    output_tag = make_embedding_layer(r_block_0,
+    r_block_1 = residual_block(r_block_0, adj, config.graphcnn_tag_layer, is_training, global_step,
+                               name="block_tag_1")
+
+    output_tag = make_embedding_layer(r_block_1,
                                       num_tag,
                                       is_training,
                                       global_step,
