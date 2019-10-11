@@ -3,9 +3,12 @@ __author__ = 'Bamboo'
 import unicodedata
 import json, re
 import glob
+from pdfrw import PdfReader
+normal_x = 650
+normal_y = 850
 
 
-def get_textline(a_l, pass_result={}, offset=0, count=0, drop_threshold=2, max_y_page=2200, name=None):
+def get_textline(a_l, page_size, pass_result={}, offset=0, count=0, drop_threshold=2, name=None):
     off = 0
     key_value_classes = []
     tag_classes = []
@@ -52,10 +55,17 @@ def get_textline(a_l, pass_result={}, offset=0, count=0, drop_threshold=2, max_y
                 if len(value[1::2].strip()) == 0:
                     value = value[0::2]
 
-                x1, y1, x2, y2 = [int(float(n)) for n in a[0].split(",")]
-                loc = [max_y_page - y2 + offset, x1, max_y_page - y1 + offset, x2]
+                x_ratio = 1.0*float(page_size[-2])/normal_x
+                y_ratio = 1.0*float(page_size[-1])/normal_y
 
-                off = max([(max_y_page - y2 + offset), off])
+                x1, y1, x2, y2 = [float(n) for n in a[0].split(",")]
+                #print("from: ", x1, y1, x2, y2)
+                x1, x2 = int(x1/x_ratio), int(x2/x_ratio)
+                y1, y2 = int(y1/y_ratio) ,int(y2/y_ratio)
+                #print("to: ", x1, y1, x2, y2)
+                loc = [normal_y - y2 + offset, x1, normal_y - y1 + offset, x2]
+
+                off = max([(normal_y - y2 + offset), off])
                 if len(a) <= 2:
                     label = 'None'
                     tag = 'None'
@@ -87,18 +97,23 @@ def get_textline(a_l, pass_result={}, offset=0, count=0, drop_threshold=2, max_y
     return pass_result, off, count, key_value_classes, tag_classes
 
 
-def create_standard_data(json_dir):
+def create_standard_data(source_dir):
     l_result = []
     key_value_classes = []
     tag_classes = []
-    fs = glob.glob(json_dir + "/*json")
-    for f in fs:
+    json_fs = glob.glob(source_dir + "/*json")
+    for f in json_fs:
         with open(f) as data_file:
             try:
                 data = json.load(data_file)
             except:
                 print(f)
                 continue
+            pdf = PdfReader(re.sub("json","pdf", f))
+            page_size = {}
+            for i in range(len(pdf.pages)):
+                page_size["page_%d" % i] = pdf.pages[i].MediaBox
+
             offset = 0
             count = 0
             result = {}
@@ -112,7 +127,7 @@ def create_standard_data(json_dir):
                     del data['page_ignore']
 
             for p in sorted(data.keys()):
-                p_result = get_textline(data[p], result, offset, count, name=f)
+                p_result = get_textline(data[p], page_size[p], result, offset, count, name=f)
                 result, offset, count, kv_classes, t_classes = p_result
                 key_value_classes += kv_classes
                 tag_classes += t_classes

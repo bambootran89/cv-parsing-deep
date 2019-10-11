@@ -9,6 +9,7 @@ from gensim.parsing.preprocessing import strip_multiple_whitespaces
 import numpy as np
 import re
 import copy
+from pdfrw import PdfReader
 
 
 def charactor_level_parsing(tree):
@@ -166,6 +167,7 @@ def pdf2json(en_graph_model, vn_graph_model ,inputfile):
     :param inputfile:
     :return:
     """
+    pdf = PdfReader(inputfile)
     cmd = "pdf2txt.py -S -o '%s' '%s'" % (inputfile.replace(".pdf", '.xml'), inputfile)
 
     os.system(cmd)
@@ -179,14 +181,16 @@ def pdf2json(en_graph_model, vn_graph_model ,inputfile):
     pages = charactor_level_parsing(tree)
 
     output = {}
+    page_size = {}
     for i in range(len(pages)):
         output["page_%d" % i] = pages[i]
+        page_size["page_%d" % i] = pdf.pages[i].MediaBox
 
     offset = 0
     count = 0
     result = {}
     for p in output:
-        result, offset, count, _, _ = get_textline(output[p], result, offset, count)
+        result, offset, count, _, _ = get_textline(output[p],page_size[p] ,result, offset, count)
 
     result['name'] = inputfile.replace(".pdf",'.json').split("/")[-1]
     if len(result)<=1:
