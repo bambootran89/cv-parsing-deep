@@ -6,37 +6,38 @@ parser = argparse.ArgumentParser()
 from hireme.utility.md_config import MdConfig
 from hireme.preprocessing_data.sum_data import gendata
 
-config = MdConfig({
-    'json_path': '../../labeled/vietnamese',
-    'root_path': './'
-})
-
-
-def get_config():
-    config, unparsed = parser.parse_known_args()
-    return config
-
-
-data_arg = parser.add_argument_group('Data')
-data_arg.add_argument('--json_path', type=str, default=config.get_path('json_path'),
-                      help="json label dataset directory")
-data_arg.add_argument('--root_path', type=str, default=config.get_path('root_path'),
-                      help="json label dataset directory")
-
 
 if __name__ == '__main__':
     """
     it is main function
     """
-    config = get_config()
-    dataset_train, dataset_test, classes, move_to = gendata(config)
+    config = MdConfig({
+        'json_path': '../../labeled/vietnamese',
+        'root_path': './'
+    })
+
+    print(config)
+
+    dataset_train_labeled, dataset_test_labeled, classes, move_to_labeled = gendata(config)
+
+    config = MdConfig({
+        'json_path': '../../new_cvs/vietnamese',
+        'root_path': './'
+    })
+    print(config)
+
+    dataset_train_new, dataset_test_new, _, move_to_new = gendata(config)
+
+    dataset_train = dataset_train_labeled + dataset_train_new
+    dataset_test = dataset_test_labeled + dataset_test_new
+    move_to = move_to_labeled + move_to_new
 
     print("data_train: ", len(dataset_train))
     print("data_test: ", len(dataset_test))
     print("move_to: ", len(move_to))
 
     import json
-    root = config.root_path
+    root = config.get_path('root_path')
     with open(root + 'data/vn_dataset_train_sum.json', 'w') as outfile:
         json.dump(dataset_train, outfile, default=int)
     with open(root + 'data/vn_dataset_test_sum.json', 'w') as outfile:

@@ -8,28 +8,9 @@ parser = argparse.ArgumentParser()
 from hireme.utility.md_config import MdConfig
 from hireme.preprocessing_data.textline_converter import *
 
-config = MdConfig({
-    'json_path': '../../labeled/english',
-    'root_path': './'
-})
-
-
-def get_config():
-    config, unparsed = parser.parse_known_args()
-    return config
-
-
-data_arg = parser.add_argument_group('Data')
-data_arg.add_argument('--json_path', type=str, default=config.get_path('json_path'),
-                      help="json label dataset directory")
-data_arg.add_argument('--root_path', type=str, default=config.get_path('root_path'),
-                      help="json label dataset directory")
-config = get_config()
-
 
 def gendata(config):
-    json_folder = config.json_path
-
+    json_folder = config.get_path('json_path')
     dataset_train, _, _ = create_standard_data("%s/train" % json_folder)
     dataset_test, _, _ = create_standard_data("%s/test" % json_folder)
 
