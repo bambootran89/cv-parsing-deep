@@ -5,12 +5,13 @@ dict_map = {'info':'tag_info',
             'edu':'tag_edu',
             'skill':'tag_skill',
             'sum':'tag_summary',
-            'cert':'tag_certificate',
+            'cert':'tag_edu',
             'obj':'tag_objective',
             'award':'tag_honor_award',
             'lang':'tag_lang',
             'public':'tag_publication',
-            'project':'tag_project',
+            'project':'tag_exp',
+            'course':'tag_edu',
             }
 
 
