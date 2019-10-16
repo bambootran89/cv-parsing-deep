@@ -28,9 +28,17 @@ if __name__ == '__main__':
 
     dataset_train_new, dataset_test_new, _, move_to_new = gendata(config)
 
-    dataset_train = dataset_train_labeled + dataset_train_new
-    dataset_test = dataset_test_labeled + dataset_test_new
-    move_to = move_to_labeled + move_to_new
+    config = MdConfig({
+        'json_path': '../../cvs_need_check/english',
+        'root_path': './'
+    })
+    print(config)
+
+    dataset_train_need, dataset_test_need, _, move_to_need = gendata(config)
+
+    dataset_train = dataset_train_labeled + dataset_train_new + dataset_train_need
+    dataset_test = dataset_test_labeled + dataset_test_new + dataset_test_need
+    move_to = move_to_labeled + move_to_new + move_to_need
 
     print("data_train: ", len(dataset_train))
     print("data_test: ", len(dataset_test))

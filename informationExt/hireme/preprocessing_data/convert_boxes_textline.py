@@ -32,6 +32,7 @@ def find_boxes(f):
     try:
         with open(f) as fd:
             doc = xmltodict.parse(fd.read())
+            objects = doc['annotation']['object']
     except:
         print("no file to read" , f )
         return []
@@ -39,7 +40,7 @@ def find_boxes(f):
     width = int(size['width'])
     height = int(size['height'])
     objs = []
-    objects = doc['annotation']['object']
+
     if isinstance(objects, dict):
         objects = [objects]
 
