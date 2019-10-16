@@ -8,7 +8,7 @@ import json
 from hireme.pdf2info import charactor_level_parsing
 import re
 finputs = glob.glob("cvs_need_check/*/*/*pdf")
-done_inputs = []#set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("not_labeled/error/*json")])
+done_inputs = [] #set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("not_labeled/error/*json")])
 
 for inputfile in finputs:
     check = re.sub(".pdf","",inputfile.split("/")[-1])

@@ -1,3 +1,5 @@
+from typing import Dict
+
 __author__ = 'bamboo'
 from functools import cmp_to_key
 from sklearn.metrics.pairwise import manhattan_distances
@@ -13,6 +15,7 @@ settings = {'tag_info': 0.5,
             'tag_exp': 0.5,
             'tag_edu': 0.5}
 
+ENALBE_RULE_THRESHOLD = dict(tag_info=5, tag_skill=5, tag_exp=5, tag_edu=5)
 
 def preprocess(text, funcs=[strip_non_alphanum,
                                   strip_multiple_whitespaces]):
@@ -214,19 +217,23 @@ def rules(json_input, predicted):
         rs = []
         vs = []
         cons = []
-        offset = 20
         ls_inside = []
-        if tag == 'tag_info':
-            for item in cv:
-                if item['name'] == tag:
-                    for i in range(len(item['rect'])):
-                        if item['rect'][i][0] < 2000 and item['graphcnn_confidence'][i] > settings[tag]:
-                            rs += [item['rect'][i]]
-                            vs += [item['value'][i]]
-                            cons += [item['graphcnn_confidence'][i]]
-                            ls += [item['line'][i]]
-                            ls_inside += [item['line'][i]]
-        else:
+        for item in cv:
+            if item['name'] == tag:
+                for i in range(len(item['rect'])):
+                    if item['rect'][i][0] < 2000 and item['graphcnn_confidence'][i] > settings[tag]:
+                        rs += [item['rect'][i]]
+                        vs += [item['value'][i]]
+                        cons += [item['graphcnn_confidence'][i]]
+                        ls += [item['line'][i]]
+                        ls_inside += [item['line'][i]]
+
+        if len(cons) <= ENALBE_RULE_THRESHOLD[tag]:
+            rs = []
+            vs = []
+            cons = []
+            offset = 20
+            ls_inside = []
             for i in range(len(values)):
                 if is_in_box(rects[i], boxes[tag], offset=offset) \
                         and (lines[i] not in set(ls_inside)) \

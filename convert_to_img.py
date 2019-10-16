@@ -4,7 +4,7 @@ from pdf2image import convert_from_path
 import re
 if __name__ == '__main__':
 
-    for f in glob.glob("cvs_need_check/*/*/*pdf"):
+    for f in glob.glob("bugs/*pdf"):
         try:
             pdf = PdfReader(f)
             for i in range(len(pdf.pages)):

@@ -8,6 +8,7 @@ from hireme.preprocessing_data.convert_boxes_textline import find_boxes, get_tag
 
 normal_x = 650
 normal_y = 850
+OFFSET_SIZE = 17
 
 
 def get_textline(a_l, page_size, pass_result={}, offset=0, count=0, drop_threshold=2, boxes =[], name=None):
@@ -57,14 +58,18 @@ def get_textline(a_l, page_size, pass_result={}, offset=0, count=0, drop_thresho
                 if len(value[1::2].strip()) == 0:
                     value = value[0::2]
 
-                x_ratio = 1.0*float(page_size[-2])/normal_x
-                y_ratio = 1.0*float(page_size[-1])/normal_y
-
                 x1, y1, x2, y2 = [float(n) for n in a[0].split(",")]
+                if y1 == y2:
+                    y2 += OFFSET_SIZE
                 img_tag = get_tag((x1, y1, x2, y2), boxes)
-                #print("from: ", x1, y1, x2, y2)
-                x1, x2 = int(x1/x_ratio), int(x2/x_ratio)
-                y1, y2 = int(y1/y_ratio) ,int(y2/y_ratio)
+
+                if page_size:
+                    x_ratio = 1.0*float(page_size[-2])/normal_x
+                    y_ratio = 1.0*float(page_size[-1])/normal_y
+                    #print("from: ", x1, y1, x2, y2)
+                    x1, x2 = int(x1/x_ratio), int(x2/x_ratio)
+                    y1, y2 = int(y1/y_ratio) ,int(y2/y_ratio)
+
                 #print("to: ", x1, y1, x2, y2)
                 loc = [normal_y - y2 + offset, x1, normal_y - y1 + offset, x2]
 
