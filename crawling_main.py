@@ -24,4 +24,4 @@ for i in range(11, 1000, 1):
     except:
         print("can not do for %d" % i)
         pass
-    #time.sleep(0.1)
+    time.sleep(1)

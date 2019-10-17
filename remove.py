@@ -5,7 +5,7 @@ import re
 
 if __name__ == '__main__':
 
-    done = set([f.split("/")[-1] for f in glob.glob("labeled/*/*/*pdf") + glob.glob("new_cvs/*/*pdf")])
+    done = set([f.split("/")[-1] for f in glob.glob("labeled/*/*/*pdf") + glob.glob("new_cvs/*/*/*pdf")])
 
     f_check_list = glob.glob("cvs_need_check/*/*/*pdf")
 
@@ -26,11 +26,11 @@ if __name__ == '__main__':
             except:
                 pass
 
-    done = glob.glob("labeled/*/*/*pdf") + glob.glob("new_cvs/*/*pdf") + glob.glob("cvs_need_check/*pdf")
+    done = glob.glob("labeled/*/*/*pdf") + glob.glob("new_cvs/*/*/*pdf") + glob.glob("cvs_need_check/*/*/*pdf")
 
     keep_set = set([re.sub(".pdf", "", i.split("/")[-1]) for i in done])
 
-    done = glob.glob("labeled/*/*/*pdf") + glob.glob("new_cvs/*/*pdf") + glob.glob("cvs_need_check/*pdf")
+    done = glob.glob("labeled/*/*/*pdf") + glob.glob("new_cvs/*/*/*pdf") + glob.glob("cvs_need_check/*/*/*pdf")
 
     check_dict = dict([(re.sub(".json|page.+", "", i.split("/")[-1]), i) for i in done if '.pdf' not in i])
     for f in done:
@@ -40,11 +40,11 @@ if __name__ == '__main__':
             except:
                 print(f)
 
-    done = glob.glob("labeled/*/*/*xml") + glob.glob("new_cvs/*/*xml") + glob.glob("cvs_need_check/*xml")
+    done = glob.glob("labeled/*/*/*xml") + glob.glob("new_cvs/*/*/*xml") + glob.glob("cvs_need_check/*/*/*xml")
 
     keep_set = set([re.sub("page.+", "", i.split("/")[-1]) for i in done])
 
-    done = glob.glob("labeled/*/*/*") + glob.glob("new_cvs/*/*") + glob.glob("cvs_need_check/*")
+    done = glob.glob("labeled/*/*/*") + glob.glob("new_cvs/*/*/*") + glob.glob("cvs_need_check/*/*/*")
 
     for f in done:
         check = re.sub(".pdf|.json|page.+", "", f.split("/")[-1])
