@@ -3,6 +3,7 @@ from bs4 import BeautifulSoup
 import time
 import wget
 
+
 def make_soup(url):
     html = requests.get(url)
     return BeautifulSoup(html.content, "html.parser")

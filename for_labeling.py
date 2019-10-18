@@ -7,8 +7,8 @@ import glob
 import json
 from hireme.pdf2info import charactor_level_parsing
 import re
-finputs = glob.glob("cvs_need_check/*/*/*pdf")
-done_inputs = set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("cvs_need_check/*/*/*json")])
+finputs = glob.glob("bugs/english/*pdf")
+done_inputs = set() #set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("cvs_need_check/*/*/*json")])
 
 for inputfile in finputs:
     check = re.sub(".pdf","",inputfile.split("/")[-1])
@@ -16,14 +16,14 @@ for inputfile in finputs:
         print("skip! ",inputfile)
         continue
 
-    cmd = "pdf2txt.py -S -o '%s' '%s'" % (inputfile.replace(".pdf", '.xml'), inputfile)
+    cmd = "pdf2txt.py  -m 10 -S -o '%s' '%s'" % (inputfile.replace(".pdf", '.xml'), inputfile)
     print(cmd)
 
     os.system(cmd)
 
     with open(inputfile.replace(".pdf", '.xml')) as f:
         original_response = f.read()
-    os.remove(inputfile.replace(".pdf", '.xml'))
+    #os.remove(inputfile.replace(".pdf", '.xml'))
 
     fixed = original_response.replace('', '')
     try:
