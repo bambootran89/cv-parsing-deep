@@ -2,9 +2,15 @@ import glob
 from pdfrw import PdfReader
 from pdf2image import convert_from_path
 import re
+import sys
 if __name__ == '__main__':
 
-    for f in glob.glob("news/*pdf"):
+    if len(sys.argv)==1:
+        folder = glob.glob("news/*pdf")
+    else:
+        folder = glob.glob(sys.argv[1])
+
+    for f in folder:
         try:
             pdf = PdfReader(f)
             for i in range(len(pdf.pages)):

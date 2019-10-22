@@ -1,38 +1,129 @@
-install: pdfminer at pdfminer
-python3 setup.py install
+# Welcome to hireme 👋
+![Version](https://img.shields.io/badge/version-1.0-blue.svg?cacheSeconds=2592000)
+[![Documentation](https://img.shields.io/badge/documentation-yes-brightgreen.svg)](https://github.com/kefranabg/readme-md-generator#readme)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/kefranabg/readme-md-generator/graphs/commit-activity)
 
-install: hireme at informationExt
-python3 setup.py install
-
-To test run main.py
-python3 main.py
+- parsing unstructured cv/resume to structured data
+- enalbe AI in HR system
+- support variable cv/resume forms
 
 
-how to use my model  
+### 🏠 [Homepage](https://gitlab.com/bambootran89/cv-parsing-deep)
 
--------------------------------------------------------------------------------------------------------------
+## Prerequisites
 
-from pdf2info import pdf2json
+- python >=3.6
+- gensim==3.6.0
+- scipy==1.2.0
+- matplotlib==3.1.1
+- xmltodict==0.11.0
+- Cython==0.28.4
+- typing==3.6.6
+- embeddings==0.0.4
+- numpy==1.16.0
+- tensorflow==1.13.1
+- requests==2.22.0
+- pdfrw==0.4
+- setuptools==40.4.3
+- wget==3.2
+- opencv_python==3.4.2.17
+- pdf2image==1.9.0
+- six==1.11.0
+- lxml==4.2.5
+- nltk==3.3
+- PyQt4==4.11.4
+- PyQt5==5.13.1
+- beautifulsoup4==4.8.1
+- python_dateutil==2.8.0
+- sip==5.0.0
+- scikit_learn==0.21.3
+- visualization==0.0.6
 
-from hireme.inference import HiremeModel
+## Embedding
+- [English](http://nlp.stanford.edu/data/glove.840B.300d.zip)
+- [Vietnamese](https://drive.google.com/open?id=1LV9z1RXkEg0niuC15jcW2JeeYDilXiiC) (https://github.com/sonvx/word2vecVN)
 
-from hireme.config import VnConfig, EnConfig
+## Preparing CVs and construct them similar to the flowing example
+    new_cvs/
+    ├── english
+    │   ├── test
+    │   └── train
+    │       ├── ASP_NET_NET_1570356450.pdf
+    │       ├── Account_Executive_1568448960.pdf
+    └── vietnamese
+        ├── test
+        └── train
+            ├── Assistant_Manager_Leasing_FnB_1569744591.pdf
+            ├── CV_B_C_S_TH_Y_TR_N_NG_C_B_O_TR_NG_1568811790.pdf
+- english CVs have to be placed at english subfolder and vietnamese have to be in vietnamese subfolder
+- we have to separate train and test set for each english or vietnamese version
 
-if __name__ == '__main__':
+## Labeling
+- We should label area on cv, for example, 'info' is label tag for area of 'basic infomation'
+ the following are area infor and label tag respectively:
+  + basic infomation (info)
+  + education (edu)
+  + certificates (cert)
+  + training and course (course)
+  + experience (exp)
+  + project (project)
+  + skill (skill)
+  + publication (pub)
+  + reference (ref)
 
-    en_graph_model = HiremeModel(default_en_embedding_path ="embedding/GoogleNews-vectors-negative300.bin", \
-                                 default_vn_embedding_path = "embedding/baomoi.window2.vn.model.bin", \
-                                 default_model_path = "en_output/export/best_value_exporter",
-                                 default_class_path = "informationExt/hireme/data/en_classes_sum.json",
-                                 config=EnConfig()
-                                 )
-    vn_graph_model = HiremeModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin", \
-                                 default_vn_embedding_path="embedding/baomoi.window2.vn.model.bin", \
-                                 default_model_path="vn_output/export/best_value_exporter",
-                                 default_class_path="informationExt/hireme/data/vn_classes_sum.json",
-                                 config=VnConfig()
-                                 )
+- Download [labelImg](https://github.com/tzutalin/labelImg.git) tool
+  + git clone https://github.com/tzutalin/labelImg.git
+  + [Installation](https://github.com/tzutalin/labelImg/blob/master/README.rst)
+- Converting pdf-type CVs to image
+  + python convert_to_img.py new_cvs/\*/\*/\*pdf
+- Start Labeling: 
+  + python3 labelImg/labelImg.py
+  + ![example](git_data/labeling_tool_example.jpg)
 
-    tag = pdf2json(en_graph_model, vn_graph_model ,"./test_sample/A10.pdf")
-    print("tag", tag)
-    print("-" * 200)
+
+## PDF OCR
+This version only focuses on core part (information extraction). On next version, we may be add OCR to not only support pdf but also image.
+We use 2 tools to do OCR that are pdftotext(os default tool) and [pdf2text](https://github.com/euske/pdfminer)
+
+- [Download](https://github.com/euske/pdfminer): git clone https://github.com/euske/pdfminer.git
+- [Installation](https://github.com/euske/pdfminer/blob/master/README.md)
+- an ocr json output contains information of font, line location, text of a original parsing pdf file.
+  + python for_labeling.py new_cvs/\*/\*/\*pdf
+
+## Make Training/Testing data
+We have to combine all of OCR output and labled-image output to make training/val/testing data for next step
+- Add new labeled folder to [english preprocessing](informationExt/hireme/preprocessing_data/en_sum_data.py) and [vietnamese proprocessing](informationExt/hireme/preprocessing_data/vn_sum_data.py)
+- cd informationExt/hireme/preprocessing_data
+- run: 
+  + python en_sum_data.py
+  + python vn_sum_data.py
+- [output](informationExt/hireme/data) *json files
+
+## training
+
+## testing
+
+## Install
+
+```sh
+npm install
+```
+
+## Usage
+
+```sh
+npm run start
+```
+
+## Run tests
+
+```sh
+npm run test
+```
+
+## Author
+
+👤 **bambootran89**
+
+* Website: https://gitlab.com/bambootran89
+* Github: [@https://gitlab.com/bambootran89/cv-parsing-deep](https://github.com/https://gitlab.com/bambootran89/cv-parsing-deep)
