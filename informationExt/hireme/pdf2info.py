@@ -243,7 +243,6 @@ def pdf2json(en_graph_model, vn_graph_model, inputfile):
             page_size["page_%d" % i] = pdf.pages[i].MediaBox
         else:
             page_size["page_%d" % i] = None
-    print(output)
 
     offset = 0
     count = 0

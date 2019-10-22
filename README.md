@@ -43,7 +43,7 @@
 - [English](http://nlp.stanford.edu/data/glove.840B.300d.zip)
 - [Vietnamese](https://drive.google.com/open?id=1LV9z1RXkEg0niuC15jcW2JeeYDilXiiC) (https://github.com/sonvx/word2vecVN)
 
-## Preparing CVs and construct them similar to the flowing example
+## Preparing CVs and constructing them similar to the flowing example
     new_cvs/
     ├── english
     │   ├── test
@@ -73,7 +73,7 @@
 
 - Download [labelImg](https://github.com/tzutalin/labelImg.git) tool
   + git clone https://github.com/tzutalin/labelImg.git
-  + [Installation](https://github.com/tzutalin/labelImg/blob/master/README.rst)
+  + Following [Installation](https://github.com/tzutalin/labelImg/blob/master/README.rst)
 - Converting pdf-type CVs to image
   + python convert_to_img.py new_cvs/\*/\*/\*pdf
 - Start Labeling: 
@@ -86,7 +86,7 @@ This version only focuses on core part (information extraction). On next version
 We use 2 tools to do OCR that are pdftotext(os default tool) and [pdf2text](https://github.com/euske/pdfminer)
 
 - [Download](https://github.com/euske/pdfminer): git clone https://github.com/euske/pdfminer.git
-- [Installation](https://github.com/euske/pdfminer/blob/master/README.md)
+- Following [Installation](https://github.com/euske/pdfminer/blob/master/README.md)
 - an ocr json output contains information of font, line location, text of a original parsing pdf file.
   + python for_labeling.py new_cvs/\*/\*/\*pdf
 
@@ -100,26 +100,30 @@ We have to combine all of OCR output and labled-image output to make training/va
 - [output](informationExt/hireme/data) *json files
 
 ## training
-
-## testing
+- Create Environment: export PYTHONPATH=**/cv-parsing-deep/informationExt/
+- If we change dataset we should remove cache first by: rm -rf vn_cache en_cache. And if we just tune model by change graph we don't need remove cache to speed up tuning progress
+- Train english model: CUDA_VISIBLE_DEVICES=0 sh hireme/vn_train.sh
+- Train vietnamese model: CUDA_VISIBLE_DEVICES=0 hireme/vn_train.sh
 
 ## Install
 
-```sh
-npm install
-```
+- OCR: 
+  + [Download](https://github.com/euske/pdfminer): git clone https://github.com/euske/pdfminer.git
+  + Following [Installation](https://github.com/euske/pdfminer/blob/master/README.md)
+- hireme:
+  + [Download](https://gitlab.com/bambootran89/cv-parsing-deep): git clone git@gitlab.com:bambootran89/cv-parsing-deep.git
+  + cd cv-parsing-deep
+  + pip install -r requirements.txt
+  + (if we want to install) python3 setup.py install
+  + (Make environment) export PYTHONPATH=**/cv-parsing-deep/informationExt/
 
-## Usage
 
-```sh
-npm run start
-```
+## Run Inference
 
-## Run tests
-
-```sh
-npm run test
-```
+- open terminal and cd to project
+- export PYTHONPATH=**/cv-parsing-deep/informationExt/
+- python3 main.py - ![result](git_data/python_example.jpg)
+- OR jupyter notebook ![jupyter](git_data/result_example.jpg)
 
 ## Author
 

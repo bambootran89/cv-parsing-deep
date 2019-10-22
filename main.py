@@ -17,7 +17,7 @@ if __name__ == '__main__':
                                  config=VnConfig()
                                  )
 
-    tag = pdf2json(en_graph_model, vn_graph_model ,"test/Laingockien_CV_UI_UX_designer_1571062980.pdf")
+    tag = pdf2json(en_graph_model, vn_graph_model ,"test/CV_1568448752.pdf")
     for t in tag:
         print("+" * 10 + t + "+" * 10)
         for v in tag[t]:
