@@ -82,7 +82,7 @@
 
 
 ## PDF OCR
-This version only focuses on core part (information extraction). On next version, we may be add OCR to not only support pdf but also image.
+This version only focuses on core part (information extraction). On next version, we may add OCR model to not only support pdf but also image.
 We use 2 tools to do OCR that are pdftotext(os default tool) and [pdf2text](https://github.com/euske/pdfminer)
 
 - [Download](https://github.com/euske/pdfminer): git clone https://github.com/euske/pdfminer.git
