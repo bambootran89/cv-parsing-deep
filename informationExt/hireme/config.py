@@ -5,7 +5,7 @@ class EnConfig:
     max_features = 400
     max_seq_l = 25
     egde = 4
-    graphcnn_tag_layer = 80
+    graphcnn_tag_layer = 70
     name_cache = 'en_cache/'
     default_model_path = "en_weights"
     default_class_path = "en_weights/en_classes_sum.json"
@@ -19,7 +19,7 @@ class VnConfig:
     max_features = 400
     max_seq_l = 25
     egde = 4
-    graphcnn_tag_layer = 80
+    graphcnn_tag_layer = 70
     name_cache = 'vn_cache/'
     default_model_path = "vn_weights"
     default_class_path = "vn_weights/vn_classes_sum.json"
