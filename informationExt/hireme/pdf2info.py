@@ -10,6 +10,8 @@ import numpy as np
 import re
 import copy
 from pdfrw import PdfReader
+import subprocess
+from bs4 import BeautifulSoup
 
 OFFSET_SIZE = 17
 
@@ -169,6 +171,64 @@ def charactor_level_parsing(tree):
     return page
 
 
+def pdfconvertor(inputfile):
+
+    def check_version(pdf):
+        subpro = subprocess.Popen(['pdfinfo', pdf],
+                                 stdout=subprocess.PIPE,
+                                 stderr=subprocess.STDOUT)
+        stdout, stderr = subpro.communicate()
+        ver = 1.5
+
+        for line in stdout.splitlines():
+            if 'version' in str(line):
+                rever = re.findall("[-+]?[0-9]+\.?[0-9]*", str(line))
+                if len(rever)>0:
+                    ver=float(rever[-1])
+        return ver
+
+    ver = check_version(inputfile)
+    if ver>=1.7:
+
+        cmd = "pdf2txt.py -S -o '%s' '%s'" % (inputfile.replace(".pdf", '.xml'), inputfile)
+
+        os.system(cmd)
+
+        with open(inputfile.replace(".pdf", '.xml')) as f:
+            original_response = f.read()
+        os.remove(inputfile.replace(".pdf", '.xml'))
+
+        fixed = original_response.replace('', '')
+        tree = ET.fromstring(fixed, ET.XMLParser(encoding='utf-8'))
+        pages = charactor_level_parsing(tree)
+        return pages
+    else:
+        print("pdf2info doesn't support pdf version < 1.7 so it should be separeted!",ver)
+        subpro = subprocess.Popen(['pdftotext', '-bbox-layout', inputfile],
+                                  stdout=subprocess.PIPE,
+                                  stderr=subprocess.STDOUT)
+        stdout, stderr = subpro.communicate()
+
+        with open(inputfile.replace(".pdf", '.html'), "r") as f:
+            soup = BeautifulSoup(f.read(), 'html.parser')
+            pages = []
+            for p in soup.find_all('page'):
+                height = float(p.get('height'))
+                width = float(p.get('width'))
+                r = []
+                for line in p.find_all('line'):
+                    xmax = float(line.get('xmax'))
+                    xmin = float(line.get('xmin'))
+                    ymax = float(line.get('ymax'))
+                    ymin = float(line.get('ymin'))
+                    text = " ".join([t.text for t in line.find_all('word')])
+                    loc = [xmin, height - ymax, xmax, height - ymin]
+                    r.append([",".join([str(l) for l in loc]), text])
+                pages.append(r)
+            os.remove(inputfile.replace(".pdf", '.html'))
+            return pages
+
+
 def pdf2json(en_graph_model, vn_graph_model, inputfile):
     """
     :param inputfile:
@@ -179,17 +239,8 @@ def pdf2json(en_graph_model, vn_graph_model, inputfile):
     except Exception as e:
         pdf = None
         print(e)
-    cmd = "pdf2txt.py -S -o '%s' '%s'" % (inputfile.replace(".pdf", '.xml'), inputfile)
 
-    os.system(cmd)
-
-    with open(inputfile.replace(".pdf", '.xml')) as f:
-        original_response = f.read()
-    os.remove(inputfile.replace(".pdf", '.xml'))
-
-    fixed = original_response.replace('', '')
-    tree = ET.fromstring(fixed, ET.XMLParser(encoding='utf-8'))
-    pages = charactor_level_parsing(tree)
+    pages = pdfconvertor(inputfile)
 
     output = {}
     page_size = {}
@@ -199,6 +250,7 @@ def pdf2json(en_graph_model, vn_graph_model, inputfile):
             page_size["page_%d" % i] = pdf.pages[i].MediaBox
         else:
             page_size["page_%d" % i] = None
+    print(output)
 
     offset = 0
     count = 0

@@ -34,7 +34,7 @@ def get_textline(a_l, page_size, pass_result={}, offset=0, count=0, drop_thresho
             return
 
         for a in a_l_inside:
-            if isinstance(a, str):
+            if isinstance(a, str) or len(a)==0:
                 continue
             elif len(a) > 1 and type(a[1]) == list:
                 per_page(a)
