@@ -99,7 +99,7 @@ We have to combine all of OCR output and labled-image output to make training/va
   + python vn_sum_data.py
 - [output](informationExt/hireme/data) *json files
 
-## training
+## Training
 - Create Environment: export PYTHONPATH=**/cv-parsing-deep/informationExt/
 - If we change dataset we should remove cache first by: rm -rf vn_cache en_cache. And if we just tune model by change graph we don't need remove cache to speed up tuning progress
 - Train english model: CUDA_VISIBLE_DEVICES=0 sh hireme/vn_train.sh
@@ -124,6 +124,16 @@ We have to combine all of OCR output and labled-image output to make training/va
 - export PYTHONPATH=**/cv-parsing-deep/informationExt/
 - python3 main.py - ![result](git_data/python_example.jpg)
 - OR jupyter notebook ![jupyter](git_data/result_example.jpg)
+
+## Key Idea
+to be continue
+
+## Deep Network
+to be contine
+
+## Next Plan
+to be contine
+
 
 ## Author
 
