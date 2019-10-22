@@ -10,12 +10,12 @@ from gensim.parsing.preprocessing import strip_non_alphanum, strip_punctuation, 
 
 from hireme.keywords import *
 
-settings = {'tag_info': 0.5,
-            'tag_skill': 0.5,
-            'tag_exp': 0.5,
-            'tag_edu': 0.5}
+settings = {'tag_info': 0.7,
+            'tag_skill': 0.7,
+            'tag_exp': 0.7,
+            'tag_edu': 0.7}
 
-ENALBE_RULE_THRESHOLD = dict(tag_info=5, tag_skill=5, tag_exp=5, tag_edu=5)
+ENALBE_RULE_THRESHOLD = dict(tag_info=5, tag_skill=5, tag_exp=0, tag_edu=5)
 
 def preprocess(text, funcs=[strip_non_alphanum,
                                   strip_multiple_whitespaces]):
