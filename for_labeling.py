@@ -1,11 +1,9 @@
 #!/usr/bin/env python
 # coding: utf-8
 __author__ = 'bamboo'
-import os
-import xml.etree.ElementTree as ET
 import glob
 import json
-from hireme.pdf2info import charactor_level_parsing, pdfconvertor
+from hireme.pdf2info import pdf_converter
 import re
 finputs = glob.glob("bugs/english/*pdf")
 done_inputs = set() #set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("cvs_need_check/*/*/*json")])
@@ -16,7 +14,7 @@ for inputfile in finputs:
         print("skip! ",inputfile)
         continue
 
-    pages = pdfconvertor(inputfile)
+    pages = pdf_converter(inputfile)
     output = {}
     for i in range(len(pages)):
         output["page_%d" % i] = pages[i]

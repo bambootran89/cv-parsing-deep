@@ -5,7 +5,6 @@ import json, re
 import glob
 from pdfrw import PdfReader
 from hireme.preprocessing_data.convert_boxes_textline import find_boxes, get_tag
-
 normal_x = 650
 normal_y = 850
 OFFSET_SIZE = 17

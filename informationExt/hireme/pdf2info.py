@@ -171,28 +171,17 @@ def charactor_level_parsing(tree):
     return page
 
 
-def pdfconvertor(inputfile):
+def pdf_converter(inputfile):
 
-    def check_version(pdf):
-        subpro = subprocess.Popen(['pdfinfo', pdf],
-                                 stdout=subprocess.PIPE,
-                                 stderr=subprocess.STDOUT)
+    try:
+        subpro = subprocess.Popen(['pdf2txt.py','-S','-o' ,inputfile.replace(".pdf", '.xml'), inputfile],
+                                  stdout=subprocess.PIPE,
+                                  stderr=subprocess.STDOUT)
         stdout, stderr = subpro.communicate()
-        ver = 1.5
 
-        for line in stdout.splitlines():
-            if 'version' in str(line):
-                rever = re.findall("[-+]?[0-9]+\.?[0-9]*", str(line))
-                if len(rever)>0:
-                    ver=float(rever[-1])
-        return ver
+        #cmd = "pdf2txt.py -S -o '%s' '%s'" % (inputfile.replace(".pdf", '.xml'), inputfile)
 
-    ver = check_version(inputfile)
-    if ver>=1.7:
-
-        cmd = "pdf2txt.py -S -o '%s' '%s'" % (inputfile.replace(".pdf", '.xml'), inputfile)
-
-        os.system(cmd)
+        #os.system(cmd)
 
         with open(inputfile.replace(".pdf", '.xml')) as f:
             original_response = f.read()
@@ -201,9 +190,13 @@ def pdfconvertor(inputfile):
         fixed = original_response.replace('', '')
         tree = ET.fromstring(fixed, ET.XMLParser(encoding='utf-8'))
         pages = charactor_level_parsing(tree)
+        if len(pages)==0:
+            raise Exception("try with basic version")
+        if len(pages)==1 and len(pages[0])<5:
+            raise Exception("try with basic version")
         return pages
-    else:
-        print("pdf2info doesn't support pdf version < 1.7 so it should be separeted!",ver)
+    except:
+        print("can't use pdf2txt.py ")
         subpro = subprocess.Popen(['pdftotext', '-bbox-layout', inputfile],
                                   stdout=subprocess.PIPE,
                                   stderr=subprocess.STDOUT)
@@ -240,7 +233,7 @@ def pdf2json(en_graph_model, vn_graph_model, inputfile):
         pdf = None
         print(e)
 
-    pages = pdfconvertor(inputfile)
+    pages = pdf_converter(inputfile)
 
     output = {}
     page_size = {}
