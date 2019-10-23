@@ -157,7 +157,7 @@ We have to combine all of OCR output and labled-image output to make training/va
   + Do agmentation data to make our solution more general can get acceptable result for new cv form.
 
 ## Deep Network
-to be contine
+![Architecture](git_data/Slide1.png)
 
 ## Next Plan
 + I will build knowledge graph for job matching task.
