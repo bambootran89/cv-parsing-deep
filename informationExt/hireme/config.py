@@ -12,7 +12,7 @@ class EnConfig:
     default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin"
     default_num_feature_path = "en_weights/num_feature.npy"
     threshold_confidence_score = 0.0
-    mode_debug = True
+    mode_debug = False
 
 
 class VnConfig:
@@ -26,4 +26,4 @@ class VnConfig:
     default_vn_embedding_path = 'embedding/baomoi.window2.vn.model.bin'
     default_num_feature_path = "vn_weights/num_feature.npy"
     threshold_confidence_score = 0.0
-    mode_debug = True
+    mode_debug = False
