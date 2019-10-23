@@ -104,7 +104,7 @@ class DataAccessor(object):
 
                 if n in g.text_lines:
                     tag = data[n.name]['tag']
-                    if not self.config.mode_debug and tag != 'None':
+                    if self.config.mode_debug:
                         # print row and column to debug
                         cell = n.parent
                         print(n.get_text(), tag, cell)
