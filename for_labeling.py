@@ -9,11 +9,11 @@ import re
 import sys
 if __name__ == '__main__':
     if len(sys.argv)==1:
-        finputs = glob.glob("bugs/english/*pdf")
-        done_inputs = set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("bugs/english/*pdf")])
+        finputs = glob.glob("labeled/*/*/*pdf")
+        done_inputs = set() #set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("bugs/english/*pdf")])
     else:
         finputs = glob.glob(sys.argv[1])
-        done_inputs = set([re.sub(".json", "", f.split("/")[-1]) for f in glob.glob(sys.argv[1])])
+        done_inputs = set() #set([re.sub(".json", "", f.split("/")[-1]) for f in glob.glob(sys.argv[1])])
 
     for inputfile in finputs:
         check = re.sub(".pdf","",inputfile.split("/")[-1])
