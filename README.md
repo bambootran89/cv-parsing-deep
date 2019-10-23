@@ -3,6 +3,17 @@
 [![Documentation](https://img.shields.io/badge/documentation-yes-brightgreen.svg)](https://github.com/kefranabg/readme-md-generator#readme)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/kefranabg/readme-md-generator/graphs/commit-activity)
 
+![Problem Statement](git_data/problem_statement.png)
+
+HR Departments or headhunters read manually applicant's resumes to seek the matched candidate.
+Recruiters must read all information what applicant lists in CV and then input them to HR system even thought they will reject the applicant. 
+Another HR system can read structured data to process applicant, for example job matching system can give recruiter a score to help recruiter make decision if reject or accept this applicant so the quality of input takes crucial important role. 
+the applicants want to make the recruiter impressed by beautiful CVs so the cv form is so diverse then 
+the all processes couldn't be done automatically in several seconds because of reading manually. 
+Reading manually is bottleneck because there are enough intelligent, accuracy tool for this task. We can see some issues I listed in the above figure if we use the current tools for example pdftotext, pdfminer.
+We applied AI to solve this challenge to become a game changer for HR system. 
+Well, These are some features we bring thi this tool: 
+
 - parsing unstructured cv/resume to structured data
 - enalbe AI in HR system
 - support variable cv/resume forms
@@ -85,8 +96,6 @@
 This version only focuses on core part (information extraction). On next version, we may add OCR model to not only support pdf but also image.
 We use 2 tools to do OCR that are pdftotext(os default tool) and [pdf2text](https://github.com/euske/pdfminer)
 
-- [Download](https://github.com/euske/pdfminer): git clone https://github.com/euske/pdfminer.git
-- Following [Installation](https://github.com/euske/pdfminer/blob/master/README.md)
 - an ocr json output contains information of font, line location, text of a original parsing pdf file.
   + python for_labeling.py new_cvs/\*/\*/\*pdf
 
@@ -108,8 +117,7 @@ We have to combine all of OCR output and labled-image output to make training/va
 ## Install
 
 - OCR: 
-  + [Download](https://github.com/euske/pdfminer): git clone https://github.com/euske/pdfminer.git
-  + Following [Installation](https://github.com/euske/pdfminer/blob/master/README.md)
+  + just use default in linux (pdftotext)
 - hireme:
   + [Download](https://gitlab.com/bambootran89/cv-parsing-deep): git clone https://gitlab.com/bambootran89/cv-parsing-deep.git
   + cd cv-parsing-deep
@@ -119,20 +127,41 @@ We have to combine all of OCR output and labled-image output to make training/va
 
 
 ## Inference
-
 - open terminal and cd to project
 - export PYTHONPATH=**/cv-parsing-deep/informationExt/
 - python3 main.py - ![result](git_data/python_example.jpg)
 - OR jupyter notebook ![jupyter](git_data/result_example.jpg)
 
 ## Key Idea
-to be continue
+- Why don't we apply rule base?
+  + The form is so diverse, It must be take many years to write rules without conflict for just current form.
+  + It's so difficult to maintain rules
+  + CV-form is changing day by day. 
+  + we did and got a live pain lesson because we tried this solution and then it failed. 
+- why do we use deep learning?
+  + Even though form is so variable but the information in CV is ussually constructed into blocks. if people can recognize the block information, we can train AI like that way.
+  + Deep neural network can observe thousand cv forms through training phase and then reading similar to recruiters do.
+  + easily maitaining up-new comming form
+  + can scale up thise solution to anather task, for example reading job description.
+- The simple deep learning approach is textline classification. But it remains the flowwing issues:
+  + it removes an important information when we write cv is location
+  + if we tried to add location by simple form (x,y), it's really hard to show the relation among textline. For example if 9/8 1997 is nextto Name or telephone number, it should be classify into basic infomation but if  9/8 1997 is nextto company name, it should be working history.
+  + OCR tool and Layout analysis can be wrong so it will be a challenge for clasify mistake or ambiguous textline. However, It can be classified more accuracy if the textline is placed nextto  its meaningfull neighborhood.
+  + Event though we add more features like textline font, font size and so on. the accuracy is still low because the applicant's form so diverse 
+- what is our solution?
+  + We design our network to embedding both language contextual meaning and the location reflected by the relation among textline's neighborhood.
+  + RNN network (for example Bi-GRU, Bi-LSTM) is used to embedding language contextual meaning.
+  + Graph network (For example graphcnn, Graph Attention) is applied to embedding the relation among textline's neighborhood.
+  + Using U-Net to make info flow is transfered efectively in segmentation task.
+  + To get high accuracy we apply many training techniques
+  + Do agmentation data to make our solution more general can get acceptable result for new cv form.
 
 ## Deep Network
 to be contine
 
 ## Next Plan
-to be contine
++ I will build knowledge graph for job matching task.
++ Apply ranking deep network to make job matching perfect.
 
 
 ## Author
