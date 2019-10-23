@@ -111,14 +111,14 @@ We have to combine all of OCR output and labled-image output to make training/va
   + [Download](https://github.com/euske/pdfminer): git clone https://github.com/euske/pdfminer.git
   + Following [Installation](https://github.com/euske/pdfminer/blob/master/README.md)
 - hireme:
-  + [Download](https://gitlab.com/bambootran89/cv-parsing-deep): git clone git@gitlab.com:bambootran89/cv-parsing-deep.git
+  + [Download](https://gitlab.com/bambootran89/cv-parsing-deep): git clone https://gitlab.com/bambootran89/cv-parsing-deep.git
   + cd cv-parsing-deep
   + pip install -r requirements.txt
   + (if we want to install) python3 setup.py install
   + (Make environment) export PYTHONPATH=**/cv-parsing-deep/informationExt/
 
 
-## Run Inference
+## Inference
 
 - open terminal and cd to project
 - export PYTHONPATH=**/cv-parsing-deep/informationExt/
@@ -137,7 +137,7 @@ to be contine
 
 ## Author
 
-👤 **bambootran89**
+👤 **bambootran89/vimentor**
 
-* Website: https://gitlab.com/bambootran89
+* Website: https://gitlab.com/bambootran89 https://vimentor.com/vi
 * Github: [@https://gitlab.com/bambootran89/cv-parsing-deep](https://github.com/https://gitlab.com/bambootran89/cv-parsing-deep)
