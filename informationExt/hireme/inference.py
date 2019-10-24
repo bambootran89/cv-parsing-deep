@@ -218,5 +218,3 @@ class EnHiremeModel(BaseHiremeModel, metaclass=Singleton):
 class VnHiremeModel(BaseHiremeModel, metaclass=Singleton):
     def __init__(self, *args, **kwargs):
         BaseHiremeModel.__init__(self, *args, **kwargs)
-
-
