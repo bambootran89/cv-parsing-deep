@@ -3,7 +3,7 @@
 __author__ = 'bamboo'
 import glob
 import json
-from hireme.pdf2info import pdf_converter
+from hireme.ocr_layout import pdftotext_converter
 import re
 
 import sys
@@ -21,12 +21,10 @@ if __name__ == '__main__':
             print("skip! ",inputfile)
             continue
 
-        pages = pdf_converter(inputfile)
+        pages,_ = pdftotext_converter(inputfile)
         output = {}
         for i in range(len(pages)):
             output["page_%d" % i] = pages[i]
 
         with open(inputfile.replace(".pdf", '.json'), 'w', encoding='utf8') as outfile:
             json.dump(output, outfile, ensure_ascii=True, sort_keys=True, indent=4)
-
-

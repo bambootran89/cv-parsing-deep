@@ -33,8 +33,8 @@ def get_textline(a_l, page_size, pass_result={}, offset=0, count=0, drop_thresho
             img_tag = get_tag((x1, y1, x2, y2), boxes)
 
             if page_size:
-                x_ratio = 1.0 * float(page_size[-2]) / normal_x
-                y_ratio = 1.0 * float(page_size[-1]) / normal_y
+                x_ratio = 1.0 * float(page_size[0]) / normal_x
+                y_ratio = 1.0 * float(page_size[1]) / normal_y
                 # print("from: ", x1, y1, x2, y2)
                 x1, x2 = int(x1 / x_ratio), int(x2 / x_ratio)
                 y1, y2 = int(y1 / y_ratio), int(y2 / y_ratio)
