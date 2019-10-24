@@ -103,12 +103,11 @@ class DataAccessor(object):
             for n in g.nodes:
 
                 if n in g.text_lines:
-                    lb = data[n.name]['label']
                     tag = data[n.name]['tag']
-                    if not self.config.mode_debug and lb != 'None':
+                    if self.config.mode_debug:
                         # print row and column to debug
                         cell = n.parent
-                        print(n.get_text(), lb, cell)
+                        print(n.get_text(), tag, cell)
                         print('left: ', [l.get_text() for l in n.lefts])
                         print('right: ', [l.get_text() for l in n.rights])
                         print('top: ', [l.get_text() for l in n.tops])

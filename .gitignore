@@ -13,3 +13,8 @@ cache/*
 *ipynb_checkpoints
 *idea
 *labeled
+*variables.index
+*variables.data-00000-of-00001
+*saved_model.pb
+*.fastest
+*.pbtxt
