@@ -255,7 +255,7 @@ def get_vertex_word2vec(vertex, embedding):
 def hex_to_rgb(hex):
     hex = hex.lstrip('#')
     hlen = len(hex)
-    return [float(hex[i:i + hlen // 3], 16)/255.0 for i in range(0, hlen, hlen // 3)]
+    return [int(hex[i:i + hlen // 3], 16)/255.0 for i in range(0, hlen, hlen // 3)]
 
 
 def get_vertex_visual(font, color, box, max_visual_size, max_size=30):
@@ -277,3 +277,4 @@ def get_vertex_visual(font, color, box, max_visual_size, max_size=30):
     v = v_c+v_f+v_s
     v = v[:max_visual_size] + [0.0] * max(max_visual_size - len(v), 0)
     return v
+
