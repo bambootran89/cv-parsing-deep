@@ -3,7 +3,7 @@
 __author__ = 'bamboo'
 from hireme.preprocessing_data.textline_converter import get_textline
 from hireme.rules import rules
-from hireme.ocr_layout import pdftotext_converter
+from hireme.ocr_layout import pdftotext_converter, pdftohtml_converter
 OFFSET_SIZE = 17
 
 
@@ -12,7 +12,7 @@ def pdf2json(en_graph_model, vn_graph_model, inputfile):
     :param inputfile:
     :return:
     """
-    pages, p_size = pdftotext_converter(inputfile)
+    pages, p_size = pdftohtml_converter(inputfile)
 
     output = {}
     page_size = {}

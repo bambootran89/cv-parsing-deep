@@ -53,7 +53,7 @@ def pdftohtml_converter(inputfile):
         pdf = None
         print(e)
 
-    subpro = subprocess.Popen(['pdftohtml', '-xml', "-fontfullname", inputfile],
+    subpro = subprocess.Popen(['pdftohtml', '-xml', "-fontfullname","-i", inputfile],
                                   stdout=subprocess.PIPE,
                                   stderr=subprocess.STDOUT)
     stdout, stderr = subpro.communicate()
@@ -84,7 +84,7 @@ def pdftohtml_converter(inputfile):
                 r.append([",".join([str(l) for l in loc]), text] + font[:2])
             pages.append(r)
             page_size.append([ptw, pth])
-
+    os.remove(inputfile.replace(".pdf", '.xml'))
     return pages, page_size
 
 
@@ -94,4 +94,3 @@ if __name__ == '__main__':
     for inputfile in finputs:
         pages,_ = pdftohtml_converter(inputfile)
         print(pages)
-
