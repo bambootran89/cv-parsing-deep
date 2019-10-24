@@ -3,13 +3,13 @@
 __author__ = 'bamboo'
 import glob
 import json
-from hireme.ocr_layout import pdftotext_converter
+from hireme.ocr_layout import pdftotext_converter, pdftohtml_converter
 import re
 
 import sys
 if __name__ == '__main__':
     if len(sys.argv)==1:
-        finputs = glob.glob("labeled/*/*/*pdf")
+        finputs = glob.glob("new_cvs/*/*/*pdf")
         done_inputs = set() #set([re.sub(".json","",f.split("/")[-1]) for f in glob.glob("bugs/english/*pdf")])
     else:
         finputs = glob.glob(sys.argv[1])
@@ -21,7 +21,7 @@ if __name__ == '__main__':
             print("skip! ",inputfile)
             continue
 
-        pages,_ = pdftotext_converter(inputfile)
+        pages,_ = pdftohtml_converter(inputfile)
         output = {}
         for i in range(len(pages)):
             output["page_%d" % i] = pages[i]

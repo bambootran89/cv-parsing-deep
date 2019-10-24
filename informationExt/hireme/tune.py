@@ -13,6 +13,9 @@ def serving_input_receiver_fn(system_config):
 
         'input_text': tf.placeholder(dtype=tf.float32, shape=[None, None, system_config.max_features],
                                      name='input_emb_vertices'),
+        'vis_v': tf.placeholder(dtype=tf.float32, shape=[None, system_config.max_visual_size],
+                                     name='visual_vertices'),
+
         'seq_l': tf.placeholder(dtype=tf.int32, shape=[None, None],
                                 name='seq_l'),
         'lb_tag': tf.placeholder(dtype=tf.float32, shape=[None, None], name='lb_tag'),

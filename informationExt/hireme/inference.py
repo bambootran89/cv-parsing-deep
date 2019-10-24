@@ -38,6 +38,7 @@ class BaseHiremeModel(object):
         self.v = None
         self.adj = None
         self.input_text = None
+        self.vis_v = None
         self.config = config
         self.model_path = default_model_path
 
@@ -92,6 +93,9 @@ class BaseHiremeModel(object):
                 self.input_text = tf.placeholder(dtype=tf.float32,
                                                  shape=[None, self.config.max_seq_l, self.config.max_features],
                                                  name='input_emb_vertices')
+                self.vis_v = tf.placeholder(dtype=tf.float32,
+                                                 shape=[None, self.config.max_visual_size],
+                                                 name='visual_vertices')
 
                 self.seq_l = tf.placeholder(dtype=tf.int32, shape=[None], name='seq_l')
 
@@ -99,6 +103,7 @@ class BaseHiremeModel(object):
 
                 self.output_tag = get_key_value_model(self.adj,
                                                       self.input_text,
+                                                      self.vis_v,
                                                       self.seq_l,
                                                       tf.constant(self.is_training, tf.bool),
                                                       len(self.tags),
@@ -109,20 +114,21 @@ class BaseHiremeModel(object):
                                                       )
 
     def feed_data(self, json_input):
-        input_text, seq_l, adj, graph, num_unknown_words = self.input_data_accessor.preprocess(self.embedding,
+        input_text, vis_v, seq_l, adj, graph, num_unknown_words = self.input_data_accessor.preprocess(self.embedding,
                                                                                                json_input)
-        input_data = (input_text, seq_l, adj, graph)
+        input_data = (input_text, vis_v, seq_l, adj, graph)
 
         return input_data, num_unknown_words
 
     def predict(self, input_data):
-        input_text, seq_l, adj, graph = input_data
+        input_text, vis_v, seq_l, adj, graph = input_data
         with self.g.as_default():
             with self.sess.as_default():
                 input_text = input_text
                 adj = np.expand_dims(adj, 0)
                 tag = self.sess.run([self.output_tag],
                                     feed_dict={self.input_text: input_text,
+                                               self.vis_v: vis_v,
                                                self.seq_l: seq_l,
                                                self.adj: adj})
                 try:
