@@ -6,7 +6,7 @@ import sys
 if __name__ == '__main__':
 
     if len(sys.argv)==1:
-        folder = glob.glob("news/*pdf")
+        folder = glob.glob("bugs/*/*pdf")
     else:
         folder = glob.glob(sys.argv[1])
 
