@@ -35,14 +35,14 @@ def residual_block(input, adj, hidden_state, is_training, global_step, name):
     return layer5
 
 
-def get_key_value_model(adj, input_text, seq_l, is_training, num_tag, init_checkpoint,
+def get_key_value_model(adj, input_text, vis_v, seq_l, is_training, num_tag, init_checkpoint,
                         global_step, sess=None, config=EnConfig()):
     biGRU_model = BiGRU(units=128, dropout=0.35, num_layers=1, name='bi-gru_encoder_tag')
 
     v_embedding, v_states = biGRU_model(input_text, seq_l, initial_state_fw=None, initial_state_bw=None,
                                         is_training=is_training)
 
-    layer1 = tf.expand_dims(v_states, axis=0)
+    layer1 = tf.concat([tf.expand_dims(v_states, axis=0), vis_v], axis=-1)
 
     adj = make_dropout_layer(adj, is_training, keep_prob=0.75, name="adj_dropout")
 
@@ -103,6 +103,8 @@ def model_fn_builder(num_tag, init_checkpoint, learning_rate,
 
         input_text = tf.reshape(features['input_text'], (-1, config.max_seq_l, config.max_features))
         seq_l = tf.reshape(features['seq_l'], (-1,))
+        vis_v = tf.reshape(features['vis_v'], (-1, config.max_visual_size))
+
         adj = features['adj']
         lb_tag = features['lb_tag']
 
@@ -112,7 +114,7 @@ def model_fn_builder(num_tag, init_checkpoint, learning_rate,
         is_training = tf.constant(mode == tf.estimator.ModeKeys.TRAIN, tf.bool)
         global_step = tf.Variable(0, name='global_step', trainable=False)
 
-        output_tag = get_key_value_model(adj, input_text, seq_l,
+        output_tag = get_key_value_model(adj, input_text, vis_v, seq_l,
                                          is_training, num_tag,
                                          init_checkpoint, global_step,config=config)
 
@@ -231,6 +233,8 @@ def input_fn_builder(input_files,
         keys_to_features = {
             'emb_v': tf.VarLenFeature(tf.float32),
             'emb_v_s': tf.VarLenFeature(tf.int64),
+            'vis_v': tf.VarLenFeature(tf.float32),
+            'vis_v_s': tf.VarLenFeature(tf.int64),
             'seq_l': tf.VarLenFeature(tf.float32),
             'seq_l_s': tf.VarLenFeature(tf.int64),
             'adj': tf.VarLenFeature(tf.float32),
@@ -284,6 +288,9 @@ def _decode_record(data, keys_to_features):
     emb_v = tf.sparse_tensor_to_dense(tf.cast(data_parsed['emb_v'], tf.float32))
     emb_v_shape = tf.sparse_tensor_to_dense(tf.cast(data_parsed['emb_v_s'], tf.int64))
 
+    vis_v = tf.sparse_tensor_to_dense(tf.cast(data_parsed['vis_v'], tf.float32))
+    vis_v_shape = tf.sparse_tensor_to_dense(tf.cast(data_parsed['vis_v_s'], tf.int64))
+
     seq_l = tf.sparse_tensor_to_dense(tf.cast(data_parsed['seq_l'], tf.float32))
     seq_l_shape = tf.sparse_tensor_to_dense(tf.cast(data_parsed['seq_l_s'], tf.int64))
 
@@ -294,6 +301,7 @@ def _decode_record(data, keys_to_features):
     label_tag_shape = tf.sparse_tensor_to_dense(tf.cast(data_parsed['lb_tag_s'], tf.int64))
 
     features = {'input_text': tf.cast(tf.reshape(emb_v, emb_v_shape), tf.float32),
+                'vis_v': tf.cast(tf.reshape(vis_v, vis_v_shape), tf.float32),
                 'seq_l': tf.cast(tf.reshape(seq_l, seq_l_shape), tf.int32),
                 'adj': tf.cast(tf.reshape(adj, adj_shape), tf.float32),
                 'lb_tag': tf.cast(tf.reshape(label_tag, label_tag_shape), tf.int32), 'shape': adj_shape}

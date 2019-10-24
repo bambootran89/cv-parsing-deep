@@ -49,8 +49,14 @@ def get_textline(a_l, page_size, pass_result={}, offset=0, count=0, drop_thresho
             else:
                 tag = 'None'
             tag_classes.append(tag)
+            if len(a)<=2:
+                color = ""
+                font = ""
+            else:
+                color = a[2]
+                font = a[3]
 
-            result["text_line%d" % count] = {"value": value, "location": loc, 'tag': tag}
+            result["text_line%d" % count] = {"value": value, "location": loc,"font":font,"color":color,'tag': tag}
             count += 1
 
     per_page(a_l)
@@ -74,7 +80,8 @@ def create_standard_data(source_dir):
 
             page_size = {}
             for i in range(len(pdf.pages)):
-                page_size["page_%d" % i] = pdf.pages[i].MediaBox
+                _,_,w,h = pdf.pages[i].MediaBox
+                page_size["page_%d" % i] = [w,h]
 
             offset = 0
             count = 0

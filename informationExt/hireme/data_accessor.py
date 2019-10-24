@@ -7,7 +7,7 @@ from hireme.config import EnConfig
 import unicodedata
 
 
-def save_to_tfrecord(emb_v, seq_l, adj, lb_tag, output_filename):
+def save_to_tfrecord(emb_v, vis_v, seq_l, adj, lb_tag, output_filename):
     def float_feature(value):
         return tf.train.Feature(float_list=tf.train.FloatList(value=value))
 
@@ -18,6 +18,8 @@ def save_to_tfrecord(emb_v, seq_l, adj, lb_tag, output_filename):
         feature_dict = {
             'emb_v': float_feature(emb_v.flatten()),
             'emb_v_s': int64_feature(np.array(emb_v).shape),
+            'vis_v': float_feature(vis_v.flatten()),
+            'vis_v_s': int64_feature(np.array(vis_v).shape),
             'seq_l': float_feature(seq_l.flatten()),
             'seq_l_s': int64_feature(np.array(seq_l).shape),
             'adj': float_feature(adj.flatten()),
@@ -93,6 +95,7 @@ class DataAccessor(object):
             label_tag = []
             embedding_vec = []
             seq_l = []
+            visual_vec = []
 
             if os.path.exists(tfrecord_file):
                 print("cached! continue next file")
@@ -130,7 +133,9 @@ class DataAccessor(object):
                     tag = 'None'
 
                 emb_v, length, _ = get_vertex_word2vec(n, embedding)
-
+                vis_vec = get_vertex_visual(data[n.name]['font'],data[n.name]['color'], n.get_bbox(),
+                                            self.config.max_visual_size)
+                visual_vec.append(vis_vec)
                 embedding_vec.append(emb_v)
                 seq_l.append(length)
 
@@ -143,10 +148,11 @@ class DataAccessor(object):
                 label_tag.append(index_tag)
 
             label_tag = np.array(label_tag, dtype=np.float)
-
+            visual_vec = np.array(visual_vec)
             embedding_vec = np.array(embedding_vec)
             seq_l = np.array(seq_l)
             save_to_tfrecord(embedding_vec,
+                             visual_vec,
                              seq_l,
                              g.adj,
                              label_tag,
@@ -198,7 +204,7 @@ class InputDataAccessor(object):
         embedding_vec = []
         seq_l = []
         sum_tok_is_unknown_list = []
-
+        visual_vec = []
         g = Graph(data, None)
 
         for n in g.nodes:
@@ -223,14 +229,18 @@ class InputDataAccessor(object):
                     print('-----------------------------------------')
 
             emb_v, length, tok_is_unknown_list = get_vertex_word2vec(n, embedding)
+            vis_vec = get_vertex_visual(data[n.name]['font'], data[n.name]['color'], n.get_bbox(),
+                                        self.config.max_visual_size)
+            visual_vec.append(vis_vec)
             seq_l.append(length)
             embedding_vec.append(emb_v)
             sum_tok_is_unknown_list+=tok_is_unknown_list
 
         embedding_vec = np.array(embedding_vec)
+        visual_vec = np.array(visual_vec)
         seq_l = np.array(seq_l)
 
-        return embedding_vec, seq_l, np.array(g.adj), g, sum(sum_tok_is_unknown_list)
+        return embedding_vec, visual_vec, seq_l, np.array(g.adj), g, sum(sum_tok_is_unknown_list)
 
 
 def get_vertex_word2vec(vertex, embedding):
@@ -240,3 +250,30 @@ def get_vertex_word2vec(vertex, embedding):
         text = "FUCK"
     vec, length, (_, _, tok_is_unknown_list) = embedding.encode(text)
     return vec, length, tok_is_unknown_list
+
+
+def hex_to_rgb(hex):
+    hex = hex.lstrip('#')
+    hlen = len(hex)
+    return [float(hex[i:i + hlen // 3], 16)/255.0 for i in range(0, hlen, hlen // 3)]
+
+
+def get_vertex_visual(font, color, box, max_visual_size, max_size=30):
+    # Bold,Italic, Normal
+    v_c = hex_to_rgb(color)
+    v_f = [0.0]*3
+    is_normal = True
+    i = 0
+    for f in ['Bold', 'Italic']:
+        if f in font:
+            v_f[i] = 1.0
+            is_normal = False
+        i+=1
+    if is_normal:
+        v_f[-1] = 1.0
+
+    _,_, w,h = box
+    v_s = [min(float(h)/max_size, 1.0)]
+    v = v_c+v_f+v_s
+    v = v[:max_visual_size] + [0.0] * max(max_visual_size - len(v), 0)
+    return v

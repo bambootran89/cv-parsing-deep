@@ -13,6 +13,7 @@ class EnConfig:
     default_num_feature_path = "en_weights/num_feature.npy"
     threshold_confidence_score = 0.0
     mode_debug = False
+    max_visual_size = 7
 
 
 class VnConfig:
@@ -27,3 +28,4 @@ class VnConfig:
     default_num_feature_path = "vn_weights/num_feature.npy"
     threshold_confidence_score = 0.0
     mode_debug = False
+    max_visual_size = 7

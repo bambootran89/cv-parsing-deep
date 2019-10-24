@@ -33,18 +33,18 @@ def gendata(config):
     # more embedding
     # more embedding
     can_be_removed = {'tag_info',
-                    'tag_exp',
-                    'tag_edu',
-                    'tag_skill',
-                    'tag_summary',
-                    'tag_edu',
-                    'tag_objective',
-                    'tag_honor_award',
-                    'tag_lang',
-                    'tag_publication',
-                    'tag_exp',
-                    'tag_edu',
-                    }
+                      'tag_exp',
+                      'tag_edu',
+                      'tag_skill',
+                      'tag_summary',
+                      'tag_edu',
+                      'tag_objective',
+                      'tag_honor_award',
+                      'tag_lang',
+                      'tag_publication',
+                      'tag_exp',
+                      'tag_edu',
+                      }
 
     block_can_be_removed = {"None", "tag_certificate", "tag_honor_award",
                             "tag_lang", "tag_objective", "tag_publication", "tag_summary"}
@@ -181,6 +181,6 @@ def gendata(config):
                                           is_fake_location=True)
 
     dataset_test = dataset_test + adding_data_test + move_to
-    classes = { "tags": tag_classes}
+    classes = {"tags": tag_classes}
 
     return dataset_train, dataset_test, classes, move_to
