@@ -42,7 +42,7 @@ def get_key_value_model(adj, input_text, vis_v, seq_l, is_training, num_tag, ini
     v_embedding, v_states = biGRU_model(input_text, seq_l, initial_state_fw=None, initial_state_bw=None,
                                         is_training=is_training)
 
-    layer1 = tf.concat([tf.expand_dims(v_states, axis=0), vis_v], axis=-1)
+    layer1 = tf.expand_dims(tf.concat([v_states, vis_v], axis=-1), axis=0)
 
     adj = make_dropout_layer(adj, is_training, keep_prob=0.75, name="adj_dropout")
 
