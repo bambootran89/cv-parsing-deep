@@ -1,5 +1,4 @@
 *.pyc
-*/data/output/*
 *.json
 */labeled/*
 *png
