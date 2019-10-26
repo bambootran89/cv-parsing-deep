@@ -74,7 +74,8 @@ def create_standard_data(source_dir):
 
             page_size = {}
             for i in range(len(pdf.pages)):
-                page_size["page_%d" % i] = pdf.pages[i].MediaBox
+                _, _, ptw, pth = pdf.pages[i].MediaBox
+                page_size["page_%d" % i] = [ptw, pth]
 
             offset = 0
             count = 0
