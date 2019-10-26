@@ -51,7 +51,7 @@ def pdftohtml_converter(inputfile):
         pdf = PdfReader(inputfile)
     except Exception as e:
         pdf = None
-        print(e)
+        print(inputfile)
 
     subpro = subprocess.Popen(['pdftohtml', '-xml', "-fontfullname","-i", inputfile],
                                   stdout=subprocess.PIPE,
