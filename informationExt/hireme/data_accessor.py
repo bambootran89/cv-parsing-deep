@@ -170,7 +170,7 @@ class InputDataAccessor(object):
         """
         with open(class_path) as f:
             data = json.load(f)
-            self.tags = data['info']
+            self.tags = data['tags']
 
     def preprocess(self, embedding, json_input):
         """ Function to preprocess dataset/input into a standard that algorithm can process

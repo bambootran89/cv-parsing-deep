@@ -11,5 +11,5 @@ if __name__ == '__main__':
     })
 
     model = TaggerModel(params)
-    sentence = ['PERSONAL INFORMATION$Full name$\u200b\u200bLe Nhat Dinh$Date of birth : July 28$\u200b, 1989$Place of birth : Thai Binh$Email lenhatdinh@gmail.com$Mobile phone : 0973 372 353$Skype : nhatdinhitk9$Permanent : My Dinh 2 - Tu Liem District - Ha$Address Noi$Github https://github.com/dinhln89$']
+    sentence = [{'entities':[],'text':'Le Nhat Dinh$\u200b, 1989$Email lenhatdinh@gmail.com$Mobile phone : 0973 372 353'}]
     print(model.predict(sentence, params))

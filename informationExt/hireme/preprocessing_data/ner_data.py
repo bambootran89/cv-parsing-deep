@@ -2,7 +2,7 @@ import json
 import re
 
 
-def read_raw_data(txt_file, seq_len_max=80):
+def read_raw_data(txt_file, seq_len_max=60):
     with open(txt_file) as fp:
         blocks = []
         block = []
@@ -38,7 +38,8 @@ def read_raw_data(txt_file, seq_len_max=80):
                 text = b['text']
                 if end + len(text) + 1 > seq_len_max:
                     end = 0
-                    samples.append({"text": sam, "entities": labels})
+                    if len(labels) > 0:
+                        samples.append({"text": sam, "entities": labels})
                     sam = ""
                     labels = []
                 sam += text + "$"
