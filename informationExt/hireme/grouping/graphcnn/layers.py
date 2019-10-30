@@ -1,7 +1,7 @@
 import tensorflow as tf
 
 import math
-from hireme.model.graphcnn import ops
+from hireme.grouping.graphcnn import ops
 
 
 def make_variable(name, shape, initializer=tf.truncated_normal_initializer(), regularizer=None):

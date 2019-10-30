@@ -3,12 +3,12 @@
 
 """
 Filename: hireme.py
-Implementation of graph-cnn model
+Implementation of graph-cnn grouping
 """
 __author__ = 'bamboo'
 
-from hireme.model.bi_network import BiGRU
-from hireme.model.graphcnn import layers
+from hireme.grouping.bi_network import BiGRU
+from hireme.grouping.graphcnn import layers
 from hireme.config import EnConfig
 from hireme import modeling as modeling, optimization as optimization
 import tensorflow as tf
@@ -147,7 +147,7 @@ def model_fn_builder(num_tag, init_checkpoint, learning_rate,
 
             def metric_fn(out_tag, labels_tag):
 
-                """Computes the loss and accuracy of the model."""
+                """Computes the loss and accuracy of the grouping."""
                 # Tag
                 tag_predictions = tf.argmax(out_tag, axis=-1, output_type=tf.int32)
 

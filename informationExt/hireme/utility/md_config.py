@@ -63,7 +63,7 @@ class MdConfig(MdPath):
                 'O': original,
                 'R': root path,
                 'C': config path,
-                'M': model path,
+                'M': grouping path,
                 'D': embedding path
         :return:
         """

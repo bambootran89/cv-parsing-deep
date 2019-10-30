@@ -1,6 +1,6 @@
 __author__ = 'Bamboo'
 from hireme.data_accessor import DataAccessor
-from hireme.model.graph_cnn import model_fn_builder, input_fn_builder
+from hireme.grouping.graph_cnn import model_fn_builder, input_fn_builder
 import tensorflow as tf
 from hireme.config import EnConfig
 from hireme.embedding import OurWord2Vec
@@ -13,8 +13,8 @@ flags = tf.flags
 FLAGS = flags.FLAGS
 
 config = MdConfig({
-    'output_dir': 'data/en_output',
-    "init_checkpoint": "data/en_output",
+    'output_dir': 'data/en_grouping_output',
+    "init_checkpoint": "data/en_grouping_output",
     "train_dataset": "data/en_dataset_train_sum.json",
     "val_dataset": "data/en_dataset_test_sum.json",
     "classes": "data/en_classes_sum.json",
@@ -28,12 +28,12 @@ flags.DEFINE_string(
 
 flags.DEFINE_string(
     "output_dir", config.get_path('output_dir'),
-    "The output directory where the model checkpoints will be written.")
+    "The output directory where the grouping checkpoints will be written.")
 
 ## Other parameters
 flags.DEFINE_string(
     "init_checkpoint", config.get_path('init_checkpoint'),
-    "Initial checkpoint (usually from a pre-trained BERT model).")
+    "Initial checkpoint (usually from a pre-trained BERT grouping).")
 
 ## Other parameters
 flags.DEFINE_string(

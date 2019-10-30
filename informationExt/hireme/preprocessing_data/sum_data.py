@@ -181,6 +181,6 @@ def gendata(config):
                                           is_fake_location=True)
 
     dataset_test = dataset_test + adding_data_test + move_to
-    classes = { "tags": tag_classes}
+    classes = { "info": tag_classes}
 
     return dataset_train, dataset_test, classes, move_to

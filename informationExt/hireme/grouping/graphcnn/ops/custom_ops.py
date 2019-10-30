@@ -1,6 +1,6 @@
 import tensorflow as tf
 import os
-from hireme.model.graphcnn.sparse_helper import GraphCNNSparseAdjacency
+from hireme.grouping.graphcnn.sparse_helper import GraphCNNSparseAdjacency
 from tensorflow.python.framework import ops
 
 here = os.path.dirname(__file__)

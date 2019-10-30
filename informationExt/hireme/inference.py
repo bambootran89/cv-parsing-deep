@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 __author__ = 'bamboo'
 import tensorflow as tf
-from hireme.model.graph_cnn import get_key_value_model
+from hireme.grouping.graph_cnn import get_key_value_model
 from hireme.data_accessor import InputDataAccessor
 import os
 import numpy as np
@@ -80,7 +80,7 @@ class BaseHiremeModel(object):
 
     def load_model(self):
         """
-        Load model
+        Load grouping
         :return: None
         """
 
