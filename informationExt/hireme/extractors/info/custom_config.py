@@ -38,7 +38,7 @@ def get_params():
         'beta2': 0.99,
         'model_num': -1,
         'sequence_lengths': 60,
-        'emb_dim': 41,
+        'emb_dim': 44,
     })
 
     return params

@@ -112,7 +112,6 @@ class TaggerModel():
                                                               trans,
                                                               tokens,
                                                               params)
-
                 return slot_frame_predict
 
     def evaluate(self, params, inputs, dropout):
@@ -161,7 +160,8 @@ class TaggerModel():
             }
         )
         is_training = True
-
+        ner_limit = set(
+            [re.sub("B-|I-|O", "", s) for s in params['id_to_iob'].values() if len(re.sub("B-|I-|O", "", s)) > 0])
         with self.g.as_default():
             trainable_vars = tf.trainable_variables()
 
@@ -220,8 +220,8 @@ class TaggerModel():
                                                                                    self.p_is_training: is_training})
 
                     p, t = self.evaluate(params, inputs_test, 0.0)
-                    print("acc_f1: ", acc_f1(p,t))
-                    print("levenshtein_acc_f1: ", levenshtein_acc_f1(p, t))
+                    print("acc_f1: ", acc_f1(p,t, keys=ner_limit))
+                    print("levenshtein_acc_f1: ", levenshtein_acc_f1(p, t, keys=ner_limit))
 
                     print("avg loss test: ", np.mean(_loss_test))
 

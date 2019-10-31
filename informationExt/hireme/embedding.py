@@ -260,7 +260,7 @@ class char2Vec():
         self.number = '0123456789'
         self.alphabet_lower = string.ascii_lowercase
         self.alphabet_upper = (string.ascii_lowercase).upper()
-        self.specials = '$@ |'
+        self.specials = '$@ |.-/'
         self.emb_dim = len(self.number ) + len(self.alphabet_lower) + 1 + len(self.specials)
         np.random.seed(0)
         self.EOS = np.random.rand(self.emb_dim, ) * 0.01
@@ -270,18 +270,18 @@ class char2Vec():
         return list(text)
 
     def encode(self, strng, drop_text=0.1):
-            strng = unicodedata.normalize("NFD", strng)
-            vectors = []
-            seq = self.tokenize(strng)
-            for char in seq:
-                num_vec = [0 if c != char else 1 for c in self.number]
-                alph_vec = [0 if c != char else 1 for c in self.alphabet_lower]
-                upper_vec = [1.0 if char in self.alphabet_upper else 0.0]
-                spec_vec = [0 if c != char else 1 for c in self.specials]
-                vectors.append(upper_vec+num_vec+alph_vec+spec_vec)
-            vectors = vectors[:self.maxlen-1] + [self.EOS]
-            vectors = vectors + [self.PAD]*(max(0, self.maxlen - len(vectors)))
-            return np.array(vectors), seq[:self.maxlen-1]+['#']
+        strng = unicodedata.normalize("NFD", strng)
+        vectors = []
+        seq = self.tokenize(strng)
+        for char in seq:
+            num_vec = [0 if c != char else 1 for c in self.number]
+            alph_vec = [0 if c != char else 1 for c in self.alphabet_lower]
+            upper_vec = [1.0 if char in self.alphabet_upper else 0.0]
+            spec_vec = [0 if c != char else 1 for c in self.specials]
+            vectors.append(upper_vec+num_vec+alph_vec+spec_vec)
+        vectors = vectors[:self.maxlen-1] + [self.EOS]
+        vectors = vectors + [self.PAD]*(max(0, self.maxlen - len(vectors)))
+        return np.array(vectors), seq[:self.maxlen-1]+['#']
 
     def tagger_label_convertor(self, input_slots):  # done
         """
@@ -310,4 +310,4 @@ class char2Vec():
 
 if __name__ == "__main__":
     emb = char2Vec({'sequence_lengths':300})
-    print(emb.embed("Tran Huu Cuong"))
+    print(emb.encode("Tran Huu Cuong"))

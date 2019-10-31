@@ -148,7 +148,7 @@ def create_train_op(params, loss, trainable_vars):
         return train_op
 
 
-def acc_f1(predicts, trues, keys=['name','email','phone','dob','sex','address','title']):
+def acc_f1(predicts, trues, keys=[]):
     """
 
     :param predicts: is a list of set, None should be removed
@@ -162,7 +162,7 @@ def acc_f1(predicts, trues, keys=['name','email','phone','dob','sex','address','
         precision_list = []
         recall_list = []
         for i in range(len(ts)):
-            if ps[i] is None or ts[i] is None:
+            if len(ps[i])==len(ts[i])==0:
                 continue
             acc_list.append(ps[i] == ts[i])
             precision_list.append(len(ps[i] & ts[i]) / (len(ps[i]) + 1e-6))
@@ -174,9 +174,9 @@ def acc_f1(predicts, trues, keys=['name','email','phone','dob','sex','address','
                 "precision": precision,
                 "recal": recal,
                 "f1": 2 * precision * recal / (precision + recal)}
-
-    print("predicts", predicts)
-    print("trues", trues)
+    for i in range(len(predicts)):
+        print("predicts", predicts[i])
+        print("trues", trues[i])
     result['overal'] = make_eval(predicts, trues)
     for k in keys:
         result[k] = make_eval([set(item for item in s if item[0] == k) for s in predicts],
@@ -185,7 +185,7 @@ def acc_f1(predicts, trues, keys=['name','email','phone','dob','sex','address','
     return result
 
 
-def levenshtein_acc_f1(predicts, trues, keys=['name','email','phone','dob','sex','address','title'], threshold=0.75):
+def levenshtein_acc_f1(predicts, trues, keys=[], threshold=0.75):
     """
 
     :param threshold:
@@ -230,9 +230,8 @@ def levenshtein_acc_f1(predicts, trues, keys=['name','email','phone','dob','sex'
         acc_list = []
         precision_list = []
         recall_list = []
-
         for i in range(len(ts)):
-            if ps[i] is None or ts[i] is None:
+            if len(ps[i])==len(ts[i])==0:
                 continue
             acc_list.append(is_equal(ps[i], ts[i]))
             u_set = union(ps[i], ts[i])

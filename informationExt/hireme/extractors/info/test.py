@@ -3,7 +3,7 @@ from hireme.extractors.info.preprocessing import create_data
 import os
 from hireme.extractors.info.tag_model import TaggerModel
 from hireme.extractors.tagger_utils import acc_f1, levenshtein_acc_f1
-
+import re
 if __name__ == '__main__':
     params = get_params()
     print(os.path.join(params['root_dir']))
@@ -13,11 +13,12 @@ if __name__ == '__main__':
                                    os.path.join('data', os.path.join('model', os.path.join('info', 'models')))),
         'data_file': "../../../../ner_data/info_ner.txt"
     })
-
+    ner_limit = set(
+        [re.sub("B-|I-|O", "", s) for s in params['id_to_iob'].values() if len(re.sub("B-|I-|O", "", s)) > 0])
     data_inputs_test, data_inputs = create_data(params)
     model = TaggerModel(params)
     for d in [0.0]:
         print("drop: ", d)
         p, t= model.evaluate(params, data_inputs_test, d)
-        print("acc_f1: ", acc_f1(p,t))
-        print("levenshtein_acc_f1: ", levenshtein_acc_f1(p, t))
+        print("acc_f1: ", acc_f1(p,t, keys=ner_limit))
+        print("levenshtein_acc_f1: ", levenshtein_acc_f1(p, t, keys=ner_limit))
