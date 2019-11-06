@@ -1,7 +1,6 @@
 from hireme.extractors.optimization import optim
 from hireme.extractors.model import *
 import numpy as np
-from gensim.parsing.preprocessing import strip_non_alphanum, strip_tags
 import Levenshtein as lev
 
 
@@ -20,7 +19,8 @@ def make_feed_data(inputs, preprocessor, dropout, is_training=False):
     tokens = []
     data_labels = []
     for item in inputs:
-        vec, seq = preprocessor.encode(item['text'], drop_text=dropout)
+        vec, _ , (_, seq, _) = preprocessor.encode(item['text'], drop_text=dropout)
+        seq = ['SOS'] + seq[0] + ["EOS"]
         data_inputs.append(vec)
         data_seqs.append(len(seq))
         tokens.append(seq)
@@ -62,7 +62,7 @@ def tagger_to_pair_slot_value(tagger, org_tokens, params):
 
         if "B-" in tag:
             if len(cur_tag) > 0:
-                r[cur_tag] = r.get(cur_tag, []) + ["".join(tokens[index_start:index_to + 1])]
+                r[cur_tag] = r.get(cur_tag, []) + [" ".join(tokens[index_start:index_to + 1])]
 
             index_start = i
             index_to = i
@@ -77,13 +77,13 @@ def tagger_to_pair_slot_value(tagger, org_tokens, params):
                 index_to = i
         else:
             if len(cur_tag) > 0:
-                r[cur_tag] = r.get(cur_tag, []) + ["".join(tokens[index_start:index_to + 1])]
+                r[cur_tag] = r.get(cur_tag, []) + [" ".join(tokens[index_start:index_to + 1])]
             cur_tag = ""
             index_start = -1
             index_to = -1
 
     if len(cur_tag) > 0:
-        r[cur_tag] = r.get(cur_tag, []) + ["".join(tokens[index_start:index_to + 1])]
+        r[cur_tag] = r.get(cur_tag, []) + [" ".join(tokens[index_start:index_to + 1])]
 
     result = set()
     for key in r:

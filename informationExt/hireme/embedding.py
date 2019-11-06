@@ -11,12 +11,13 @@ set_stop_words = set(stopwords.words('english'))
 
 
 class OurWord2Vec():
-    def __init__(self, embeddings, maxlen, method='concat', oov=None, tokenizers=None):
+    def __init__(self, embeddings, maxlen, method='concat', oov=None, tokenizers=None, params=None):
         '''
         Preprocessor class to do cleaning, tokenization, embeddings of a sentence
         :param wv_path: str: path to keyvectors file
         :param maxlen: int: max length of a sentence
         '''
+        self.params= params
         np.random.seed(0)
         self.maxlen = maxlen
         self.tokenizers = tokenizers
@@ -205,7 +206,7 @@ class OurWord2Vec():
                     tok_emb = self.UNK[self.wvs[at][1] * at: self.wvs[at][1] * (at + 1)]
         return tok_emb, is_unknown
 
-    def encode(self, text):
+    def encode(self, text, drop_text=0.0):
         '''
         Encode a raw sentence into its embedded representation
         :param text: str: raw text
@@ -250,6 +251,30 @@ class OurWord2Vec():
             tok_embs = [self.SOS] + list(tok_embs) + [self.EOS] + [self.PAD] * pad_length
             tok_embs = np.array(tok_embs)
             return tok_embs, max_len_token + 2, (None, tokens_list, sum_tok_is_unknow_list)
+
+    def tagger_label_convertor(self, input_slots):  # done
+        """
+        :param params:
+        :param input_slots: input_slots
+        :return: return iob tagger
+        """
+        import numpy as np
+        params = self.params
+        assert ('sequence_lengths' in params and 'iob_to_id' in params)
+        labels = np.ones(params['sequence_lengths']) * params['iob_to_id']["O"]
+
+        for slot in input_slots:
+            start = slot['start']
+            if start >= params['sequence_lengths']:
+                continue
+            end = min([slot['exclusive_end'], params['sequence_lengths']])
+            s = slot['slot']
+            labels[start] = params['iob_to_id']["B-%s" % s]
+            for inside in range(start + 1, end, 1):
+                labels[inside] = params['iob_to_id']["I-%s" % s]
+
+        r = np.array(labels)
+        return r
 
 
 import unicodedata
