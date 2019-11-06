@@ -2025,3 +2025,787 @@
 {"id": 2054, "text": "www.linkedin.com/in/sonu-", "meta": {}, "annotation_approver": null, "labels": []}
 {"id": 2055, "text": "kumar1996", "meta": {}, "annotation_approver": null, "labels": []}
 {"id": 2056, "text": "skra7", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 1, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 2, "text": "THANG", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "name"]]}
+{"id": 3, "text": "NGUYEN VAN", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "name"]]}
+{"id": 4, "text": "Mobile: +84 77 2409 930", "meta": {}, "annotation_approver": null, "labels": [[8, 23, "phone"]]}
+{"id": 5, "text": "Email: thangng48@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 26, "email"]]}
+{"id": 6, "text": "SO: stackoverflow.com/users/4706843/nabongs", "meta": {}, "annotation_approver": null, "labels": [[4, 43, "link"]]}
+{"id": 7, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8, "text": "PERSONAL INFORMATION", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9, "text": "khanhdinhduy.github.io KhanhDinhDuy", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "link"], [23, 35, "name"]]}
+{"id": 10, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11, "text": "Ho Hoang Hai", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "name"]]}
+{"id": 12, "text": "1994", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "dob"]]}
+{"id": 13, "text": "Male", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 14, "text": "0868603494", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 15, "text": "hhhai0304@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 16, "text": "Nguyen Trai street, Ward 2,", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "address"]]}
+{"id": 17, "text": "District 5, Ho Chi Minh city", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "address"]]}
+{"id": 18, "text": "gitlab.com/hhhai0304", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "link"]]}
+{"id": 19, "text": "linkedin.com/in/hhhai0304/", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "link"]]}
+{"id": 20, "text": "Skype: live:hhhai0304", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "info"]]}
+{"id": 21, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 22, "text": "TRAN THANH DAT", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 23, "text": "Address: Ward 16 district 8, HCMC", "meta": {}, "annotation_approver": null, "labels": [[9, 33, "address"]]}
+{"id": 24, "text": "Email: r3curx@icloud.com", "meta": {}, "annotation_approver": null, "labels": [[7, 24, "email"]]}
+{"id": 25, "text": "Phone: (+84)35 265 2625", "meta": {}, "annotation_approver": null, "labels": [[7, 23, "phone"]]}
+{"id": 26, "text": "BASIC INFORMATION:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 27, "text": "Date of birth: July 1991", "meta": {}, "annotation_approver": null, "labels": [[15, 24, "dob"]]}
+{"id": 28, "text": "Gender: Male", "meta": {}, "annotation_approver": null, "labels": [[8, 12, "sex"]]}
+{"id": 29, "text": "Position: Games Developer", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "title"]]}
+{"id": 30, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 31, "text": "DUNG, VU DUY", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "name"]]}
+{"id": 32, "text": "+84 367767889", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"]]}
+{"id": 33, "text": "vuduydung3990@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 34, "text": "Vietnam I Hanoi", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "address"]]}
+{"id": 35, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 36, "text": "Luong, Nguyen Thi Luong, Nguyen Thi", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "name"]]}
+{"id": 37, "text": "Oct 31, 1995", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "dob"]]}
+{"id": 38, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 39, "text": "0372183084", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 40, "text": "luongnt95@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 41, "text": "Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "address"]]}
+{"id": 42, "text": "fb.com/luongnt95", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "link"]]}
+{"id": 43, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 44, "text": "ê ữu oàn", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "name"]]}
+{"id": 45, "text": "Hạ mỗ-Đan Phượng-Hà Nội", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 46, "text": "0397970132", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 47, "text": "lehuudoan95@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 48, "text": "www.facebook.com/doan.le.5648", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "link"]]}
+{"id": 49, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 50, "text": "Province – Viet Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "address"]]}
+{"id": 51, "text": "Date of Birth (Day/Month/Year) Identity Card No.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 52, "text": "06/01/1990 031090005404", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 53, "text": "Nationality Religion Sex: Ethnicity Group/Race", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 54, "text": "VIETNAM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 55, "text": "Male", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 56, "text": "Kinh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 57, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 58, "text": "Marital Status :", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 59, "text": "Date of Marriage (Day/Month/Year)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 60, "text": "P Married/ Single/£Widowed/£Divorced 07/11/2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 61, "text": "Passport:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 62, "text": "No : C2852140", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 63, "text": "Place of Issue: Vietnamese Immigration", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 64, "text": "Expiry Date : 17/02/2027", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 65, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 66, "text": "PERSONAL DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 67, "text": "• Name LE XUAN LINH", "meta": {}, "annotation_approver": null, "labels": [[7, 19, "name"]]}
+{"id": 68, "text": "• Nationality Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 69, "text": "• Date of Birth 25/11/1994", "meta": {}, "annotation_approver": null, "labels": [[16, 26, "dob"]]}
+{"id": 70, "text": "• Sex Male", "meta": {}, "annotation_approver": null, "labels": [[6, 10, "sex"]]}
+{"id": 71, "text": "• Marital status Single", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 72, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 73, "text": "2 January 2019", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 74, "text": "ĐẶNG ANH TUẤN", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 75, "text": "the.mindy3@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 76, "text": "08 6681 1397", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 77, "text": "itviec@itviec.com", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 78, "text": "TUAN DANG ANH (Mr.)", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"]]}
+{"id": 79, "text": "Year of birth: 1992", "meta": {}, "annotation_approver": null, "labels": [[15, 19, "dob"]]}
+{"id": 80, "text": "Phone: 0989620618", "meta": {}, "annotation_approver": null, "labels": [[7, 17, "phone"]]}
+{"id": 81, "text": "Email: the.mindy3@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 27, "email"]]}
+{"id": 82, "text": "Address: No. 22- lane 795 Van La, Ha Dong, Ha Noi", "meta": {}, "annotation_approver": null, "labels": [[9, 49, "address"]]}
+{"id": 83, "text": "Nationality: Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 84, "text": "Last used: 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 85, "text": "Last used: 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 86, "text": "Last used: 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 87, "text": "Last used: 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 88, "text": "Last used: 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 89, "text": "Last used: 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 90, "text": "Last used: 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 91, "text": "Last used: 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 92, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 93, "text": "BUI QUANG MINH", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 94, "text": "Add: Tu Liem Dict., Ha Noi City", "meta": {}, "annotation_approver": null, "labels": [[5, 31, "address"]]}
+{"id": 95, "text": "Tel: (+84) 16 5 866 8696", "meta": {}, "annotation_approver": null, "labels": [[5, 24, "phone"]]}
+{"id": 96, "text": "E-mail : mbuiquang@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[9, 28, "email"]]}
+{"id": 97, "text": "Passport Number", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 98, "text": "Age 23", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 99, "text": "Sex Male", "meta": {}, "annotation_approver": null, "labels": [[4, 8, "sex"]]}
+{"id": 100, "text": "Marital Status Single", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 101, "text": "Date of Birth 26", "meta": {}, "annotation_approver": null, "labels": [[14, 16, "dob"]]}
+{"id": 102, "text": ", Feb 1988", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 103, "text": "Place of Birth Thai Binh Province, Vietnam", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 104, "text": "Nationality Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 105, "text": "Vietnamese, English", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 106, "text": "E-mail :", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 107, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 108, "text": "Ta Ba Trung", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "name"]]}
+{"id": 109, "text": "+84-985959011|trungtaba@gmail.com www.linkedin.com/in/TaBaTrung", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"], [14, 33, "email"], [34, 63, "link"]]}
+{"id": 110, "text": "HaNoi, VietNam", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "address"]]}
+{"id": 111, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 112, "text": "Name : Pham Huy Phuc", "meta": {}, "annotation_approver": null, "labels": [[7, 20, "name"]]}
+{"id": 113, "text": "Nationality : Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 114, "text": "Date of birth : Oct 02, 1980", "meta": {}, "annotation_approver": null, "labels": [[16, 28, "dob"]]}
+{"id": 115, "text": "Religion : None", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 116, "text": "Place of birth : Ha Noi", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 117, "text": "Address : 316 – N3, Nguyen Cong Tru, Pho Hue, Hai Ba Trung, Ha Noi", "meta": {}, "annotation_approver": null, "labels": [[10, 66, "address"]]}
+{"id": 118, "text": "Sex : Male", "meta": {}, "annotation_approver": null, "labels": [[6, 10, "sex"]]}
+{"id": 119, "text": "Tel :", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 120, "text": "Marital Status : Married", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 121, "text": "Email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 122, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 123, "text": "Trần Anh Quân", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 124, "text": "Date of birth: 13/09/1989", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "dob"]]}
+{"id": 125, "text": "Gender: Male", "meta": {}, "annotation_approver": null, "labels": [[8, 12, "sex"]]}
+{"id": 126, "text": "Address: 40 Tran Cung, Cau Giay, Hanoi", "meta": {}, "annotation_approver": null, "labels": [[9, 38, "address"]]}
+{"id": 127, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 128, "text": "Date: Oct 31, 2012", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 129, "text": "1. PERSONAL PARTICULARS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 130, "text": "Full name : Trần Đức Thiện", "meta": {}, "annotation_approver": null, "labels": [[12, 32, "name"]]}
+{"id": 131, "text": "Male Female", "meta": {}, "annotation_approver": null, "labels": [[5, 11, "sex"]]}
+{"id": 132, "text": "Date of Birth: 03/12/1988", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "dob"]]}
+{"id": 133, "text": "Current Address : Phố Vọng ,Hai Bà Trưng ,Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[18, 56, "address"]]}
+{"id": 134, "text": "Permanent Address: Phố Vọng ,Hai Bà Trưng ,Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[19, 57, "address"]]}
+{"id": 135, "text": "Contact Tel Number: 0978890459", "meta": {}, "annotation_approver": null, "labels": [[20, 30, "phone"]]}
+{"id": 136, "text": "E-mail address: thienthien.tran88@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[16, 43, "email"]]}
+{"id": 137, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 138, "text": "CONTACT INFORMATION", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 139, "text": "29/10/1994", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 140, "text": "FeMale", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 141, "text": "0373509008", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"], [0, 9, "phone"]]}
+{"id": 142, "text": "Nguyenhanh29.ptit@gmail.com Qualiﬁcation: Engineer", "meta": {}, "annotation_approver": null, "labels": [[10, 27, "email"], [42, 50, "title"]]}
+{"id": 143, "text": "Phu Luong ward, Ha Dong Dist, Ha GPA: 7.86/10", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "address"]]}
+{"id": 144, "text": "Noi", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "address"]]}
+{"id": 145, "text": "skype: HanhNT", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "info"]]}
+{"id": 146, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 147, "text": "Nguyen Thi Dao", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 148, "text": "P E R S O N AL D E TA I L S", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 149, "text": "Name Nguyen Thi Dao Addres Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[5, 19, "name"], [27, 41, "address"]]}
+{"id": 150, "text": "Date of birth 10-May-1994 Tel number 0983972012", "meta": {}, "annotation_approver": null, "labels": [[14, 25, "dob"], [37, 47, "phone"]]}
+{"id": 151, "text": "Gender Female Email address: anhdao100594", "meta": {}, "annotation_approver": null, "labels": [[7, 13, "sex"], [29, 41, "email"]]}
+{"id": 152, "text": "@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "email"]]}
+{"id": 153, "text": "Nationality Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 154, "text": "Marital status Single Current Position Tester", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 155, "text": "Nguyen Thi Dao Nov 2018", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 156, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 157, "text": "Hoàng Minh Tuấn", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "name"]]}
+{"id": 158, "text": "Cau Giay, Hanoi", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "address"]]}
+{"id": 159, "text": "+84974129740  tuanhm2911@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"], [15, 35, "email"]]}
+{"id": 160, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 161, "text": "TUAN NGUYEN ANH", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 162, "text": "Programmer / Data Scientist / Manager", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "title"]]}
+{"id": 163, "text": "Address Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[8, 22, "address"]]}
+{"id": 164, "text": "LinkedIn tuan-nguyen-593075175", "meta": {}, "annotation_approver": null, "labels": [[9, 30, "link"]]}
+{"id": 165, "text": "Phone (+84)961746625", "meta": {}, "annotation_approver": null, "labels": [[6, 20, "phone"]]}
+{"id": 166, "text": "Date of birth 1989/01/25", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "dob"]]}
+{"id": 167, "text": "Email anhtuanandroid@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 30, "email"]]}
+{"id": 168, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 169, "text": "Binh Chau-Binh Son-Quang Ngai", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "address"]]}
+{"id": 170, "text": "Mobile No.: +84365 - 341 - 921", "meta": {}, "annotation_approver": null, "labels": [[12, 30, "phone"]]}
+{"id": 171, "text": "Email: ginvu2005@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 26, "email"]]}
+{"id": 172, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 173, "text": "PERSONAL DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 174, "text": "Name Tran Ngoc Thu", "meta": {}, "annotation_approver": null, "labels": [[5, 18, "name"]]}
+{"id": 175, "text": "Nationality Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 176, "text": "Sex Female", "meta": {}, "annotation_approver": null, "labels": [[4, 10, "sex"]]}
+{"id": 177, "text": "Birthday 09/02/1995", "meta": {}, "annotation_approver": null, "labels": [[9, 19, "dob"]]}
+{"id": 178, "text": "Marital status Single", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 179, "text": "Phone No.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 180, "text": "(84) 365461613", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "phone"]]}
+{"id": 181, "text": "Email ngocthutran9295@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 31, "email"]]}
+{"id": 182, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 183, "text": "Full name : Do Trong Huy", "meta": {}, "annotation_approver": null, "labels": [[12, 24, "name"]]}
+{"id": 184, "text": "Birth date : 28-07-1993", "meta": {}, "annotation_approver": null, "labels": [[13, 23, "dob"]]}
+{"id": 185, "text": "Phone : 0948.354.645", "meta": {}, "annotation_approver": null, "labels": [[8, 20, "phone"]]}
+{"id": 186, "text": "Email : t ronghuy2807@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 31, "email"]]}
+{"id": 187, "text": "Huy Do", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "name"]]}
+{"id": 188, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 189, "text": "I’m Truc Tang.", "meta": {}, "annotation_approver": null, "labels": [[4, 13, "name"]]}
+{"id": 190, "text": "UI/UX designer", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "title"]]}
+{"id": 191, "text": "M: 0779910201 E: tructang95@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[3, 13, "phone"], [17, 37, "email"]]}
+{"id": 192, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 193, "text": "CONTACT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 194, "text": "Date of birth: 01/06/1997", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "dob"]]}
+{"id": 195, "text": "62, Nguyen Chi Thanh,", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 196, "text": "Dong Da, Ha Noi", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "address"]]}
+{"id": 197, "text": "damthihonganh@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 198, "text": "0967616096", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 199, "text": "HONG ANH", "meta": {}, "annotation_approver": null, "labels": [[0, 8, "name"]]}
+{"id": 200, "text": "DAM THI", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "name"]]}
+{"id": 201, "text": "CONTACT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 202, "text": "Date of birth: 01/06/1997", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "dob"]]}
+{"id": 203, "text": "62, Nguyen Chi Thanh,", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 204, "text": "Dong Da, Ha Noi", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "address"]]}
+{"id": 205, "text": "damthihonganh@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 206, "text": "0967616096", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 207, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 208, "text": "Contact", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 209, "text": "Personal Infomation", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 210, "text": "D.O.B: 22/03/1996 0833624928", "meta": {}, "annotation_approver": null, "labels": [[7, 17, "dob"], [18, 28, "phone"]]}
+{"id": 211, "text": "0359790697", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 212, "text": "long.ns223@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 213, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 214, "text": "CONTACT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 215, "text": "(+84)974962912", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "phone"]]}
+{"id": 216, "text": "ngocuyen180396@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 217, "text": "287/22AuDuongLan,", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "address"]]}
+{"id": 218, "text": "District8,HoChiMinhCity", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "address"]]}
+{"id": 219, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 220, "text": "Bui Linh Linh : (Female)", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"], [17, 23, "sex"]]}
+{"id": 221, "text": "Date of birth : 04/ 03/ 1998", "meta": {}, "annotation_approver": null, "labels": [[16, 28, "dob"]]}
+{"id": 222, "text": "Mobiphone : +84 945040398", "meta": {}, "annotation_approver": null, "labels": [[12, 25, "phone"]]}
+{"id": 223, "text": "Email : linhlinhbui.ueh.2016@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 38, "email"]]}
+{"id": 224, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 225, "text": "0704593083", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 226, "text": "Octorber 26 th 1993", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "dob"]]}
+{"id": 227, "text": "thynguyen.2610@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 228, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 229, "text": "Contact", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 230, "text": "Address", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 231, "text": "Ho Tung Mau street, Cau Giay", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "address"]]}
+{"id": 232, "text": "district, Hanoi", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "address"]]}
+{"id": 233, "text": "Phone", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 234, "text": "0984 988 921", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 235, "text": "Email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 236, "text": "[2]: https://www.youtube.com/watch?v=-Y7pP6OVIUI", "meta": {}, "annotation_approver": null, "labels": [[5, 48, "link"]]}
+{"id": 237, "text": "https://www.24h.com.vn/cong-nghe-thong-tin/3-ung-dung-giup-ban-an-toan-", "meta": {}, "annotation_approver": null, "labels": [[0, 71, "link"]]}
+{"id": 238, "text": "hon-khi-lai-xe-c55a999504.html", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "link"]]}
+{"id": 239, "text": "http://khoahocphattrien.vn/cong-nghe/motorsafephan-mem-ho-tro-nguoi-", "meta": {}, "annotation_approver": null, "labels": [[0, 68, "link"]]}
+{"id": 240, "text": "tro-truong-dai-hoc-cong-nghe-d2036642.html", "meta": {}, "annotation_approver": null, "labels": [[0, 42, "link"]]}
+{"id": 241, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 242, "text": "PERSONAL INFORMATION", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 243, "text": "Full name", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 244, "text": "​​Le Nhat Dinh", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 245, "text": "Date of birth : July 28", "meta": {}, "annotation_approver": null, "labels": [[16, 23, "dob"]]}
+{"id": 246, "text": "​, 1989", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "dob"]]}
+{"id": 247, "text": "Place of birth : Thai Binh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 248, "text": "Email lenhatdinh@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 26, "email"]]}
+{"id": 249, "text": "Mobile phone : 0973 372 353", "meta": {}, "annotation_approver": null, "labels": [[15, 27, "phone"]]}
+{"id": 250, "text": "Skype : nhatdinhitk9", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "info"]]}
+{"id": 251, "text": "Permanent : My Dinh 2 - Tu Liem District - Ha", "meta": {}, "annotation_approver": null, "labels": [[12, 45, "address"]]}
+{"id": 252, "text": "Address Noi", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 253, "text": "Github https://github.com/dinhln89", "meta": {}, "annotation_approver": null, "labels": [[7, 34, "link"]]}
+{"id": 254, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 255, "text": "DAO NGUYEN DUONG", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 256, "text": "duong.dn140851@sis.hust.edu.vn", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "email"]]}
+{"id": 257, "text": "Nam Do Complex, Truong Dinh, Ha Noi", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "address"]]}
+{"id": 258, "text": "(+084) 091 633 7265", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "phone"]]}
+{"id": 259, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 260, "text": "Vo Thi Cam Tu", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"]]}
+{"id": 261, "text": "December 06, 1995", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "dob"]]}
+{"id": 262, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 263, "text": "0369818575", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 264, "text": "camtu0210@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 265, "text": "District 10, Ho Chi Minh", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "address"]]}
+{"id": 266, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 267, "text": "PERSONAL DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 268, "text": "Address : Electronic City, Bangalore,India Bangalore", "meta": {}, "annotation_approver": null, "labels": [[10, 52, "address"]]}
+{"id": 269, "text": "Mob :", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 270, "text": "(+91) 7411002839", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "phone"]]}
+{"id": 271, "text": "Email : chinmayakdash@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 31, "email"]]}
+{"id": 272, "text": "So�ware Developer", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "title"]]}
+{"id": 273, "text": "PERSONAL DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 274, "text": "Mob :", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 275, "text": "(+91) 7411002839", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "phone"]]}
+{"id": 276, "text": "Email : chinmayakdash@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 31, "email"]]}
+{"id": 277, "text": "Marital Status : Married", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 278, "text": "Na�onality : Indian", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 279, "text": "D.O.B : 05th May 1981", "meta": {}, "annotation_approver": null, "labels": [[8, 21, "dob"]]}
+{"id": 280, "text": "Chinmaya Kumar Dash, Bangalore", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 281, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 282, "text": "Han Hoang", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "name"]]}
+{"id": 283, "text": "A Project Manager with all-round supervisory as well as a skilled Team Leader with proven expertise in technology developments, has", "meta": {}, "annotation_approver": null, "labels": [[2, 17, "title"]]}
+{"id": 284, "text": "experience working with international personnel to implement software in local and foreign countries. Looking for opportunity in", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 285, "text": "hoangthuonghan@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 286, "text": "+84869186081 Ho Chi Minh linkedin.com/in/hoangthuonghan", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"], [13, 24, "address"], [25, 55, "link"]]}
+{"id": 287, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 288, "text": "HIEN NGUYEN HIEN NGUYEN", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "name"]]}
+{"id": 289, "text": "JUNIOR SOFTWARE TESTER", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 290, "text": "16/05/1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 291, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 292, "text": "hienhamdo@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 293, "text": "Binh Tan District", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "address"]]}
+{"id": 294, "text": "https://www.facebook.com/hi", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "link"]]}
+{"id": 295, "text": "enhamdo1899", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "email"]]}
+{"id": 296, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 297, "text": "Application for fresher/junior position", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 298, "text": "Name: Đinh Công Huy | Email: conghuy151197@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 20, "name"], [30, 53, "email"]]}
+{"id": 299, "text": "| Phone: 0829948331", "meta": {}, "annotation_approver": null, "labels": [[9, 19, "phone"]]}
+{"id": 300, "text": "Linkedin: https://www.linkedin.com/in/huydinh-151197/", "meta": {}, "annotation_approver": null, "labels": [[10, 53, "link"]]}
+{"id": 301, "text": "Blog: https://thefulleststack.wordpress.com/", "meta": {}, "annotation_approver": null, "labels": [[6, 44, "link"]]}
+{"id": 302, "text": "Github: https://github.com/huycong151197/", "meta": {}, "annotation_approver": null, "labels": [[8, 41, "link"]]}
+{"id": 303, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 304, "text": "#Contact", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 305, "text": "26/09/1999", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 306, "text": "tai.nguyendinhduy@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[4, 27, "email"]]}
+{"id": 307, "text": "207/25/18 Phạm Văn hai phường 5", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "address"]]}
+{"id": 308, "text": "quận Tân Bình", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "address"]]}
+{"id": 309, "text": "0919255266", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 310, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 311, "text": "Gender. Male", "meta": {}, "annotation_approver": null, "labels": [[8, 12, "sex"]]}
+{"id": 312, "text": "Birthday. 09/06/1993", "meta": {}, "annotation_approver": null, "labels": [[10, 20, "dob"]]}
+{"id": 313, "text": "Mobile. 0889.953.218", "meta": {}, "annotation_approver": null, "labels": [[8, 20, "phone"]]}
+{"id": 314, "text": "Email. th5tuananh@hotmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"]]}
+{"id": 315, "text": "About", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 316, "text": "Birthday. 09/06/1993", "meta": {}, "annotation_approver": null, "labels": [[10, 20, "dob"]]}
+{"id": 317, "text": "Mobile. 0889.953.218", "meta": {}, "annotation_approver": null, "labels": [[8, 20, "phone"]]}
+{"id": 318, "text": "Email. th5tuananh@hotmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"]]}
+{"id": 319, "text": "About", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 320, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 321, "text": "12 November 1995", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "dob"]]}
+{"id": 322, "text": "Table Tennis, RPG Games, Manga, Anime, etc.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 323, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 324, "text": "Nguyen Tran Thien Luan", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "name"]]}
+{"id": 325, "text": "Network Engineering", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "title"]]}
+{"id": 326, "text": "Date of birth", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 327, "text": "July 10, 1995", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "dob"]]}
+{"id": 328, "text": "Gender", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 329, "text": "Male", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 330, "text": "Phone", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 331, "text": "0987614395", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 332, "text": "Email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 333, "text": "luannguyen140395@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 334, "text": "Address", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 335, "text": "www.fb.com/luanguyen140395", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "link"]]}
+{"id": 336, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 337, "text": "Date of birth: 1991-08-29", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "dob"]]}
+{"id": 338, "text": "Nationality: Vietnam", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 339, "text": "Address: No 4, 19/61 Dinh Cong Street, Hanoi city, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[9, 58, "address"]]}
+{"id": 340, "text": "Postal code: 10000", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 341, "text": "Phone number:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 342, "text": "+84 987711318", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"]]}
+{"id": 343, "text": "Email address: khoadv.3i@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[15, 34, "email"]]}
+{"id": 344, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 345, "text": "Thi Tran", "meta": {}, "annotation_approver": null, "labels": [[0, 8, "name"]]}
+{"id": 346, "text": "Software Engineer", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "title"]]}
+{"id": 347, "text": "dinhthibc@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 348, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 349, "text": "PERSONAL DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 350, "text": "Name NGUYỄN ANH DŨNG", "meta": {}, "annotation_approver": null, "labels": [[5, 23, "name"]]}
+{"id": 351, "text": "Date of birth 07/05/1993", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "dob"]]}
+{"id": 352, "text": "(dd/mm/yyyy)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 353, "text": "Nationality Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 354, "text": "Sex Male", "meta": {}, "annotation_approver": null, "labels": [[4, 8, "sex"]]}
+{"id": 355, "text": "Marital status Single", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 356, "text": "Phone No.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 357, "text": "(+84) 098 9381 212", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "phone"]]}
+{"id": 358, "text": "Email adn7593@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 23, "email"]]}
+{"id": 359, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 360, "text": "LE XUAN YEN", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "name"]]}
+{"id": 361, "text": "Java Developer", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "title"]]}
+{"id": 362, "text": "Mobile: 09-79-98-27-56", "meta": {}, "annotation_approver": null, "labels": [[8, 22, "phone"]]}
+{"id": 363, "text": "Address: Ha Noi", "meta": {}, "annotation_approver": null, "labels": [[9, 15, "address"]]}
+{"id": 364, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 365, "text": "Nhan KieuDanh", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"]]}
+{"id": 366, "text": "Quang Xuong – Thanh Hoa", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "address"]]}
+{"id": 367, "text": "Kiều Danh Nhân", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 368, "text": "nhan.kieudanh@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 369, "text": "https://www.linkedin.com/in/nhan-kieudanh-555361b8/", "meta": {}, "annotation_approver": null, "labels": [[0, 51, "link"]]}
+{"id": 370, "text": "Experienced Engineer with more than 5 years working in the Information Technology and Services industry.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 371, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 372, "text": "PERSONAL DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 373, "text": "Nationality: Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 374, "text": "Birth of date: January 12th, 1981", "meta": {}, "annotation_approver": null, "labels": [[15, 33, "dob"]]}
+{"id": 375, "text": "Birth of place: Ho Chi Minh City", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 376, "text": "Gender: Male", "meta": {}, "annotation_approver": null, "labels": [[8, 12, "sex"]]}
+{"id": 377, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 378, "text": "PERSONAL INFORMATION Son Le Tho", "meta": {}, "annotation_approver": null, "labels": [[21, 31, "name"]]}
+{"id": 379, "text": "Dang Van Ngu, Trung Tu, Dong Da, Ha Noi, 100000, Viet Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 57, "address"]]}
+{"id": 380, "text": "(+84) 989 357 674", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "phone"]]}
+{"id": 381, "text": "thoson.it@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 382, "text": "Skype thoson_it@hotmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "info"]]}
+{"id": 383, "text": "Sex Male", "meta": {}, "annotation_approver": null, "labels": [[4, 8, "sex"]]}
+{"id": 384, "text": "| Date of birth 05 October 1993", "meta": {}, "annotation_approver": null, "labels": [[16, 31, "dob"]]}
+{"id": 385, "text": "| Nationality Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 386, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 387, "text": "Personal Details", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 388, "text": "Date and Place of Birth: 12-12-1975, Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[25, 35, "dob"]]}
+{"id": 389, "text": "Nationality: Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 390, "text": "Languages: -Vietnamese (native), English: fluent (diploma from Leuven Language Training", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 391, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 392, "text": "CUONG NGUYEN TIEN (Carlo)", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 393, "text": "Contact Temasek Laboratories", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 394, "text": "Phone: (+65) 81975471", "meta": {}, "annotation_approver": null, "labels": [[7, 21, "phone"]]}
+{"id": 395, "text": "Information Singapore University of Technology and Design E-mail: nguyenkimtiencuong@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[66, 94, "email"]]}
+{"id": 396, "text": "8 Somapah Road, 487372 Singapore Github: https://github.com/CarloNguyen", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "address"], [41, 71, "link"]]}
+{"id": 397, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 398, "text": "Bình Thạnh, Hồ Chí Minh", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "address"]]}
+{"id": 399, "text": "tunguyen.shin@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 400, "text": "0971 494 059", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 401, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 402, "text": "LINH K. TRINH", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"]]}
+{"id": 403, "text": "Department of Information System", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 404, "text": "Address: Room 410A, C1 building, Hoang Ngoc Phach, Lang Ha, Dong Da, Ha Noi", "meta": {}, "annotation_approver": null, "labels": [[9, 75, "address"]]}
+{"id": 405, "text": "Phone (+84) 034 977 6766. Email: linhtrinhkhac@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 24, "phone"], [33, 56, "email"]]}
+{"id": 406, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 407, "text": "Computer Vision Engineer", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "title"]]}
+{"id": 408, "text": "Date of birth: May 19, 1996", "meta": {}, "annotation_approver": null, "labels": [[15, 27, "dob"]]}
+{"id": 409, "text": "Gender: Male", "meta": {}, "annotation_approver": null, "labels": [[8, 12, "sex"]]}
+{"id": 410, "text": "Phone: 0387215800", "meta": {}, "annotation_approver": null, "labels": [[7, 17, "phone"]]}
+{"id": 411, "text": "Email: cuong.vomanh195@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 32, "email"]]}
+{"id": 412, "text": "Address: Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[9, 23, "address"]]}
+{"id": 413, "text": "Website: https://www.facebook.com/cuong.vomanh.9828", "meta": {}, "annotation_approver": null, "labels": [[9, 51, "link"]]}
+{"id": 414, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 415, "text": "MURRAY HART", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "name"]]}
+{"id": 416, "text": "Scotland 07749986287 murrayjosephhart@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[9, 20, "phone"], [21, 47, "email"]]}
+{"id": 417, "text": "Full Stack Software Developer", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "title"]]}
+{"id": 418, "text": "Scotland 07749986287 murrayjosephhart@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[9, 20, "phone"], [21, 47, "email"]]}
+{"id": 419, "text": "Scotland 07749986287 murrayjosephhart@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[9, 20, "phone"], [21, 47, "phone"]]}
+{"id": 420, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 421, "text": "Loveleen sharma", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 422, "text": "Block E/8 Mansa Ram Park", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 423, "text": "Nawada Delhi - 110059", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 424, "text": "WEB DESIGNER & SOFTWARE TESTER", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "title"]]}
+{"id": 425, "text": "loveleensharma1321995@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "email"]]}
+{"id": 426, "text": "+91 9877791453", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "phone"]]}
+{"id": 427, "text": "Date of Birth 13 Feb, 1995", "meta": {}, "annotation_approver": null, "labels": [[14, 26, "dob"]]}
+{"id": 428, "text": "Father’s Name Ravinder Kumar sharma", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 429, "text": "Languages Known Punjabi, Hindi, English", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 430, "text": "Marital Status Single", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 431, "text": "Nationality Indian", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 432, "text": "Religion", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 433, "text": "Hindu", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 434, "text": "+91 9877791453", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "phone"]]}
+{"id": 435, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 436, "text": "PERSIONAL INFORMATION", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 437, "text": "Name Nguyen Thi Thu Huong", "meta": {}, "annotation_approver": null, "labels": [[4, 25, "name"]]}
+{"id": 438, "text": "Gender Female", "meta": {}, "annotation_approver": null, "labels": [[7, 13, "sex"]]}
+{"id": 439, "text": "Nationality Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 440, "text": "Email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 441, "text": "Address No 24/109 Quan Nhan street, Thanh", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "address"]]}
+{"id": 442, "text": "Xuan District, Ha Noi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 443, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 444, "text": "Personal Name: TRAN THI HONG NHUNG", "meta": {}, "annotation_approver": null, "labels": [[15, 34, "name"]]}
+{"id": 445, "text": "Information DOB: 16/10/1986", "meta": {}, "annotation_approver": null, "labels": [[17, 27, "dob"]]}
+{"id": 446, "text": "Sex: Female", "meta": {}, "annotation_approver": null, "labels": [[5, 11, "sex"]]}
+{"id": 447, "text": "PH:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 448, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 449, "text": "Nguyen Thi Oanh 0833507918", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"], [16, 26, "phone"]]}
+{"id": 450, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 451, "text": "Tester", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "title"]]}
+{"id": 452, "text": "nguyenoanhgtvt@gmail.com Dec 11, 1994", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"], [25, 37, "dob"]]}
+{"id": 453, "text": "Skype: oanhnguyengtvt1992 Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 40, "info"]]}
+{"id": 454, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 455, "text": "Address: No.1A, 5/102 Alley – Hoang Quoc Viet Streets – Cau Giay District – Ha Noi", "meta": {}, "annotation_approver": null, "labels": [[9, 82, "address"]]}
+{"id": 456, "text": "Email: vh.trungkien@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"]]}
+{"id": 457, "text": "Tel: 0985.840.593", "meta": {}, "annotation_approver": null, "labels": [[5, 17, "phone"]]}
+{"id": 458, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 459, "text": "11, 82 lane, Nguyen Khuyen", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "address"]]}
+{"id": 460, "text": "Van Quan, Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "address"]]}
+{"id": 461, "text": "H (+84) 945 967 919", "meta": {}, "annotation_approver": null, "labels": [[2, 19, "phone"]]}
+{"id": 462, "text": "B tranngocminh139@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[2, 27, "email"]]}
+{"id": 463, "text": "minh-ngoc-1309", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 464, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 465, "text": "No, 15/5, Mallika Lane, Colomobo 6, Sri Lanka", "meta": {}, "annotation_approver": null, "labels": [[0, 45, "address"]]}
+{"id": 466, "text": "0766105111 / 011-2-597631", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"], [13, 25, "phone"]]}
+{"id": 467, "text": "Email: thusiran@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 25, "email"]]}
+{"id": 468, "text": "/ Skype: thusitha.vietnam1", "meta": {}, "annotation_approver": null, "labels": [[2, 26, "info"]]}
+{"id": 469, "text": "Personal profile", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 470, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 471, "text": "CONTACT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 472, "text": "PHONE:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 473, "text": "0975 595 162", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 474, "text": "EMAIL:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 475, "text": "quang.dt.na@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 476, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 477, "text": "PERSIONAL DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 478, "text": "Date of Birth August 19, 1991", "meta": {}, "annotation_approver": null, "labels": [[14, 29, "dob"]]}
+{"id": 479, "text": "Gender Male", "meta": {}, "annotation_approver": null, "labels": [[7, 11, "sex"]]}
+{"id": 480, "text": "Permanent Address Hamlet 6, Hoang Giang Village, Hoang", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 481, "text": "Hoa District, Thanh Hoa Province", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 482, "text": "Mobile phone", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 483, "text": "E-mail", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 484, "text": "ü", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 485, "text": "ü", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 486, "text": "ü", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 487, "text": "ü", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 488, "text": "ü", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 489, "text": "ü", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 490, "text": "ü", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 491, "text": "ü", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 492, "text": "ü", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 493, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 494, "text": "Personal Information", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 495, "text": "Name and surname : LE THI THU THIN", "meta": {}, "annotation_approver": null, "labels": [[19, 34, "name"]]}
+{"id": 496, "text": "Date of Birth : September 30", "meta": {}, "annotation_approver": null, "labels": [[16, 28, "dob"]]}
+{"id": 497, "text": ",1988", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "dob"]]}
+{"id": 498, "text": "Sex : Female", "meta": {}, "annotation_approver": null, "labels": [[6, 12, "sex"]]}
+{"id": 499, "text": "E-mail", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 500, "text": "Mobile", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 501, "text": "Marital status : Married", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 502, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 503, "text": "Contact information", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 504, "text": "Date of birth December 07, 1994", "meta": {}, "annotation_approver": null, "labels": [[14, 31, "dob"]]}
+{"id": 505, "text": "Gender Male", "meta": {}, "annotation_approver": null, "labels": [[7, 11, "sex"]]}
+{"id": 506, "text": "Phone 0969777504", "meta": {}, "annotation_approver": null, "labels": [[6, 16, "phone"]]}
+{"id": 507, "text": "Email tronghieuqhi@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 28, "email"]]}
+{"id": 508, "text": "Address Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[8, 22, "address"]]}
+{"id": 509, "text": "Website fb.com/tronghieuqhi", "meta": {}, "annotation_approver": null, "labels": [[8, 27, "link"]]}
+{"id": 510, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 511, "text": "Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 512, "text": "builanhuong22892@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 513, "text": "0338361448", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 514, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 515, "text": "CONTACT INFORMATION", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 516, "text": "Nov 11, 1991", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "dob"]]}
+{"id": 517, "text": "Male", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 518, "text": "076 606 3841", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 519, "text": "tuan.dv1111@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 520, "text": "1106, Nguyen Khoai Street, Hoang Mai District, Ha", "meta": {}, "annotation_approver": null, "labels": [[0, 49, "address"]]}
+{"id": 521, "text": "Noi", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "address"]]}
+{"id": 522, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 523, "text": "Đổng Thị Duyên", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "name"]]}
+{"id": 524, "text": "Tester/QA", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "title"]]}
+{"id": 525, "text": "duyennamd10cn1@gmail.com  0964455534  Hai Ba Trung, Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"], [27, 37, "phone"], [40, 68, "address"]]}
+{"id": 526, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 527, "text": "Le Thi Thu Hang", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 528, "text": "Date of birth:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 529, "text": "​27-04-1994", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "dob"]]}
+{"id": 530, "text": "Phone:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 531, "text": "​0985591376", "meta": {}, "annotation_approver": null, "labels": [[1, 11, "phone"]]}
+{"id": 532, "text": "Email:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 533, "text": "​lethithuhang94tq@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[1, 27, "email"]]}
+{"id": 534, "text": "Address:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 535, "text": "​Me Tri Ha, Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[1, 26, "address"]]}
+{"id": 536, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 537, "text": "TRAN HUU CUONG", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 538, "text": "(+65) 84314293 bambootran89@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "phone"], [15, 37, "email"]]}
+{"id": 539, "text": "Blk 165, #04-370, Simei, Singapore 520165", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "address"]]}
+{"id": 540, "text": "linkedin: Cuong Tran gitlab: bambootran89", "meta": {}, "annotation_approver": null, "labels": [[29, 41, "link"]]}
+{"id": 541, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 542, "text": "NGUYEN THANH HAI", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 543, "text": "June 16, 1990", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "dob"]]}
+{"id": 544, "text": "Male", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 545, "text": "0977715460", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 546, "text": "hainguyen1606@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 547, "text": "Ho Chi Minh, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "address"]]}
+{"id": 548, "text": "https://www.facebook.com/thanh", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "link"]]}
+{"id": 549, "text": "hai.nguyen.9", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "email"]]}
+{"id": 550, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 551, "text": "Pham Thi Thanh", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 552, "text": "Truc", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "name"]]}
+{"id": 553, "text": "HR Officer", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "title"]]}
+{"id": 554, "text": "June 25, 1995", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "dob"]]}
+{"id": 555, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 556, "text": "091 362 6210", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 557, "text": "thanhtruc2506@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 558, "text": "District 1, HCM City", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "address"]]}
+{"id": 559, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 560, "text": "Feb 14th, 1995", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "dob"]]}
+{"id": 561, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 562, "text": "0903 903 441", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 563, "text": "qbtrank71995@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 564, "text": "Ho Chi Minh City", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "address"]]}
+{"id": 565, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 566, "text": "SAKSHI SHIORAMWAR", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 567, "text": "30 years| Female| +84 789743790| sakshi.shioramwar@gmail.com| www.linkedin.com/in/SakshiShioramwar", "meta": {}, "annotation_approver": null, "labels": [[0, 8, "dob"], [10, 16, "sex"], [18, 31, "phone"], [33, 60, "email"], [62, 98, "link"]]}
+{"id": 568, "text": "WORK SUMMARY", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 569, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 570, "text": "THAI NGUYEN AN 292/3N Bai Say Str. W.8, D.6", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"], [15, 43, "address"]]}
+{"id": 571, "text": "HCMC.", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 572, "text": "HUY", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "name"]]}
+{"id": 573, "text": "thainguyenanhuy@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "email"]]}
+{"id": 574, "text": "0364299930", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 575, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 576, "text": "Contact", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 577, "text": "116/32 Vườn Chuối, P.4, Q.3, HCMC", "meta": {}, "annotation_approver": null, "labels": [[0, 38, "address"]]}
+{"id": 578, "text": "0777151757", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 579, "text": "​nguyenhuynhthy.marc@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[1, 30, "email"]]}
+{"id": 580, "text": "/thy-nguyen-b0773289", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "link"]]}
+{"id": 581, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 582, "text": "CONTACT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 583, "text": "+84 773 946 684", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "phone"]]}
+{"id": 584, "text": "ngantrieu96.jobs@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 585, "text": "57 Pham Dinh Ho, District 6, HCMC.", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "address"]]}
+{"id": 586, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 587, "text": "LinkedIn: https://www.linkedin.com/in/brian-vo-919587181", "meta": {}, "annotation_approver": null, "labels": [[0, 56, "link"]]}
+{"id": 588, "text": "Phone: + 84 96 15 99 013", "meta": {}, "annotation_approver": null, "labels": [[7, 24, "phone"]]}
+{"id": 589, "text": "Email: xuanthinh259@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"]]}
+{"id": 590, "text": "Facebook: facebook.com/xuanthinh.v", "meta": {}, "annotation_approver": null, "labels": [[10, 34, "link"]]}
+{"id": 591, "text": "VO XUAN THINH", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"]]}
+{"id": 592, "text": "25 September, 1997", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "dob"]]}
+{"id": 593, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 594, "text": "Trinh Thi Thuy Dung Trinh Thi Thuy Dung", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"], [20, 39, "name"]]}
+{"id": 595, "text": "27 August 1994", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "dob"]]}
+{"id": 596, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 597, "text": "0986119781", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 598, "text": "thuydung.ttna@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 599, "text": "Thu Thuy Ward, Cua Lo town,", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "address"]]}
+{"id": 600, "text": "Nghe An Province", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "address"]]}
+{"id": 601, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 602, "text": "Vu Tan Hung (Steven H. Vu)", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "name"]]}
+{"id": 603, "text": "Date of birth Oct 31st 1999", "meta": {}, "annotation_approver": null, "labels": [[14, 27, "dob"]]}
+{"id": 604, "text": "Gender Male", "meta": {}, "annotation_approver": null, "labels": [[7, 11, "sex"]]}
+{"id": 605, "text": "Phone 0981257046", "meta": {}, "annotation_approver": null, "labels": [[6, 16, "phone"]]}
+{"id": 606, "text": "Email vutanhung311019@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 31, "email"]]}
+{"id": 607, "text": "Address No 15 St, Ward 8th, District 11, Ho Chi Minh city 700000", "meta": {}, "annotation_approver": null, "labels": [[8, 64, "address"]]}
+{"id": 608, "text": "Website https://www.facebook.com/hung.tan.vu.99", "meta": {}, "annotation_approver": null, "labels": [[8, 47, "link"]]}
+{"id": 609, "text": "OBJECTIVE", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 610, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 611, "text": "Nguyen Thi Thanh Xuan", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 612, "text": "Marketing ﬁeld", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "title"]]}
+{"id": 613, "text": "As quicking thinking person who can communicate and build relationships with clients, I am", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 614, "text": "creative and willing to learn to gain more knowledge, which helps to achieve the best results in", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 615, "text": "any projects. Besides, I am looking for a suitable position with the connection between", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 616, "text": "statistics and creativity to learn and develop in future career path.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 617, "text": "nttxuan150295@gmail.com 035 9997 454 Ho Chi Minh 15 February, 1995", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"], [24, 36, "phone"], [37, 48, "address"], [49, 66, "dob"]]}
+{"id": 618, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 619, "text": "PERSONAL & CONTACT DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 620, "text": "First name", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 621, "text": "TRUNG THANH", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "name"]]}
+{"id": 622, "text": "Last name", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 623, "text": "NGUYEN", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "name"]]}
+{"id": 624, "text": "Home address No 25.09 SAV1, The Sun", "meta": {}, "annotation_approver": null, "labels": [[13, 35, "address"]]}
+{"id": 625, "text": "Avenue, 28 Mai Chi Tho Street,", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 626, "text": "District 2, Ho Chi Minh City", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "address"]]}
+{"id": 627, "text": "Mobile phone 0904 182 821", "meta": {}, "annotation_approver": null, "labels": [[13, 25, "phone"]]}
+{"id": 628, "text": "E-mail", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 629, "text": "thanhnt@chn.edu.vn", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "email"]]}
+{"id": 630, "text": "Gender: Male DOB 15 April 1987", "meta": {}, "annotation_approver": null, "labels": [[17, 30, "dob"], [8, 12, "sex"]]}
+{"id": 631, "text": "Nationality: Vietnamese Marital Status: Single", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 632, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 633, "text": "huynhvo01888@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 634, "text": "Go Vap District, HCMC, VN", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "address"]]}
+{"id": 635, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 636, "text": "NGUYEN THI PHUONG NHI", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 637, "text": "(DAISY)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 638, "text": "Address: Hoang Mai District, Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[9, 43, "address"]]}
+{"id": 639, "text": "D.O.B: 26 March, 1994", "meta": {}, "annotation_approver": null, "labels": [[7, 21, "dob"]]}
+{"id": 640, "text": "Mobile: (+84) 387 979 101", "meta": {}, "annotation_approver": null, "labels": [[8, 25, "phone"]]}
+{"id": 641, "text": "Email: nhintp.mac@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 27, "email"]]}
+{"id": 642, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 643, "text": "25-Oct-1986", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "dob"]]}
+{"id": 644, "text": "Ward 7, Phu Nhuan District, HCMC", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "address"]]}
+{"id": 645, "text": "+84 975 208 104", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "phone"]]}
+{"id": 646, "text": "vanduc0975@yahoo.com.vn", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 647, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 648, "text": "CONTACT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 649, "text": "0939.54.19.82", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"]]}
+{"id": 650, "text": "31 Aug 1989", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "dob"]]}
+{"id": 651, "text": "Binh Thanh district, HCMC", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "address"]]}
+{"id": 652, "text": "pkien.nguyen@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 653, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 654, "text": "CONTACT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 655, "text": "Tuan Cuong Nguyen", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 656, "text": "0984 33 07 88", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"]]}
+{"id": 657, "text": "cuongnguyen2047@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "email"]]}
+{"id": 658, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 659, "text": "PERSONAL", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 660, "text": "Huyen Ngoc Pham (Kate Pham)", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 661, "text": "INFORMATION", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 662, "text": "Ho Chi Minh City, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "address"]]}
+{"id": 663, "text": "(+84) 0868 818 673", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "phone"]]}
+{"id": 664, "text": "pnhuyen.vyco@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 665, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 666, "text": "Personal Full name: Nguyen Thi Ho Kim", "meta": {}, "annotation_approver": null, "labels": [[20, 37, "name"]]}
+{"id": 667, "text": "information", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 668, "text": "Date of birth: September 3rd, 1988", "meta": {}, "annotation_approver": null, "labels": [[15, 34, "dob"]]}
+{"id": 669, "text": "Place of birth: Ho Chi Minh City", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 670, "text": "Nationality: Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 671, "text": "ID card: 024 164 031. Issued in: Ho Chi Minh City", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 672, "text": "Phone number: 0909 093 697", "meta": {}, "annotation_approver": null, "labels": [[14, 26, "phone"]]}
+{"id": 673, "text": "Address: 15A, 3A Quarter, Thanh Loc Ward, Dist 12, HCMC", "meta": {}, "annotation_approver": null, "labels": [[9, 55, "address"]]}
+{"id": 674, "text": "Email address: hokim3988@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[15, 34, "email"]]}
+{"id": 675, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 676, "text": "256/26 Phan Huy Ich, 12 ward RUONG THI NGAN", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "address"], [29, 43, "name"]]}
+{"id": 677, "text": "(+84)938272612", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "phone"]]}
+{"id": 678, "text": "Go Vap dist., HCMC", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "address"]]}
+{"id": 679, "text": "LOC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 680, "text": "nganloctt@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 681, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 682, "text": "PERSONAL PARTICULARS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 683, "text": "Full Name:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 684, "text": "Doan Ngoc Nhu Quynh", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 685, "text": "Date of Birth:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 686, "text": "20/07/1989", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 687, "text": "Home Address:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 688, "text": "670/87/52/4 Doan Van Bo Street, Ward 16, District 4", "meta": {}, "annotation_approver": null, "labels": [[0, 51, "address"]]}
+{"id": 689, "text": "Nationality Religion Sex: Ethnicity Group/Race", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 690, "text": "Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 691, "text": "Female Asian", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 692, "text": "Marital Status", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 693, "text": "Single", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 694, "text": "Home Tel.: 028 3941 5517", "meta": {}, "annotation_approver": null, "labels": [[11, 24, "phone"]]}
+{"id": 695, "text": "Mobile No.: 0937 683 919", "meta": {}, "annotation_approver": null, "labels": [[12, 24, "phone"]]}
+{"id": 696, "text": "Email Address: ngocnhuquynhdoan@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[15, 41, "email"]]}
+{"id": 697, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 698, "text": "Nguyễn Mạnh Thắng", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "name"]]}
+{"id": 699, "text": "Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "address"]]}
+{"id": 700, "text": "089.898.6196  thang@dranai.vn", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"], [15, 30, "email"]]}
+{"id": 701, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 702, "text": "NGUYEN TRONG NHAN", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 703, "text": "nhan.nguyen0705", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "email"]]}
+{"id": 704, "text": "+84.37.3713.011", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "phone"]]}
+{"id": 705, "text": "ngtrongnhan96@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 706, "text": "/nhan.nguyen0507", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 707, "text": "ABOUT ME", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 708, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 709, "text": "BUI MINH TRANG", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 710, "text": "September 17th, 1992", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "dob"]]}
+{"id": 711, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 712, "text": "+84 (0) 918 486 636", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "phone"]]}
+{"id": 713, "text": "trangbm179@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 714, "text": "No.4, Alley 66, Hoang Ngan Street,", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "address"]]}
+{"id": 715, "text": "Trung Hoa Ward, Cau Giay", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "address"]]}
+{"id": 716, "text": "District, Hanoi City, VIETNAM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 717, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 718, "text": "LAM MY TUYET", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "name"]]}
+{"id": 719, "text": "Teller Supervisor", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "title"]]}
+{"id": 720, "text": "0907424291 tuyetlam.ueh@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"], [11, 33, "email"]]}
+{"id": 721, "text": "Hau Giang Street, District 6, Ho Chi Minh,", "meta": {}, "annotation_approver": null, "labels": [[0, 42, "address"]]}
+{"id": 722, "text": "Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "address"]]}
+{"id": 723, "text": "PERSONAL PROFILE", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 724, "text": "Gender : Female", "meta": {}, "annotation_approver": null, "labels": [[9, 15, "sex"]]}
+{"id": 725, "text": "Birthday : 08/05/1992", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 726, "text": "Marital status : Single", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 727, "text": "Nationality : Vietnamese", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 728, "text": "Country : Vietnam", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 729, "text": "Address : Hau Giang Street, District 6, Ho Chi Minh, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[10, 60, "address"]]}
+{"id": 730, "text": "CAREER INFORMATION", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 731, "text": "Level : Team Leader / Supervisor", "meta": {}, "annotation_approver": null, "labels": [[8, 32, "title"]]}
+{"id": 732, "text": ": 16,000,000 - 18,000,000 VND", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 733, "text": "Job type : Full time", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 734, "text": "Industry : Banking, Finance / Investment", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 735, "text": "Location : Ho Chi Minh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 736, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 737, "text": "PHAM THI MINH VAN (Ms.)", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "name"]]}
+{"id": 738, "text": "Sep 12", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 739, "text": ", 1996", "meta": {}, "annotation_approver": null, "labels": [[2, 6, "dob"]]}
+{"id": 740, "text": "0968.951.748", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 741, "text": "Binh Thanh Dist, HCMC", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 742, "text": "minhvanpham09@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 743, "text": "Single", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 744, "text": "Pham Thi Minh Van", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 745, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 746, "text": "Name: VO THANH CHƯƠNG (Michael Vo)", "meta": {}, "annotation_approver": null, "labels": [[6, 23, "name"]]}
+{"id": 747, "text": "Email: Chuong.vt80@gmail.com Cell phone: 0938 729698", "meta": {}, "annotation_approver": null, "labels": [[7, 28, "email"], [41, 52, "phone"]]}
+{"id": 748, "text": "Date of Birth: 14/11/1980 Living place: Binh Thanh, HCMC", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "dob"]]}
+{"id": 749, "text": "Expected salary: Negotiable", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 750, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 751, "text": "TRI MINH LE", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "name"]]}
+{"id": 752, "text": "Senior Account Executive", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "title"]]}
+{"id": 753, "text": "Holding a Bachelor's degree in Marketing with 3 years working at a reputable communication agency", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 754, "text": "in WPP group, my competencies cover brand plan development, providing solutions to marketing", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 755, "text": "problem through communication and multichannel roll-out execution.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 756, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 757, "text": "CONTACT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 758, "text": "nguyenngocsang260797@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "email"]]}
+{"id": 759, "text": "+84 (0) 914 275 629 (Viber/Zalo/Whatsapp)", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "phone"]]}
+{"id": 760, "text": "facebook.com/ngocsangjoseph", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 761, "text": "linkedin.com/in/ngocsangjoseph/", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 762, "text": "53 Nguyen Son, Phu Thanh Ward, Tan Phu District,", "meta": {}, "annotation_approver": null, "labels": [[0, 48, "address"]]}
+{"id": 763, "text": "Ho Chi Minh City, Viet Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "address"]]}
+{"id": 764, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 765, "text": "PHAN THI THANH THUY", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 766, "text": "Junior Human Resources Executive", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "title"]]}
+{"id": 767, "text": "June 16, 1994", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "dob"]]}
+{"id": 768, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 769, "text": "0902 07 00 92", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"]]}
+{"id": 770, "text": "Phanthuymach@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 771, "text": "HCMC, Vietnam", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 772, "text": "Thanh Thùy (Facebook)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 773, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 774, "text": "CAO THI THANH MAI", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 775, "text": "08/11/1991", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 776, "text": "Female", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "sex"]]}
+{"id": 777, "text": "0937 688 198", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 778, "text": "cntt.maicao@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 779, "text": "62/2 Le Van Huan St., Ward 13,", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 780, "text": "Tan Binh Dist., HCMC", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "address"]]}
+{"id": 781, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 782, "text": "Contact", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 783, "text": "Phone: 0937074191", "meta": {}, "annotation_approver": null, "labels": [[7, 17, "phone"]]}
+{"id": 784, "text": "Email: thuongnth1901@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 30, "email"]]}

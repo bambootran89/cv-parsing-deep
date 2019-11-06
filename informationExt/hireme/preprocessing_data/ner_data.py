@@ -82,5 +82,5 @@ if __name__ == '__main__':
     it is main function
     """
 
-    r = read_raw_data('../../../ner_data/edu_ner.txt', seq_len_max=80, ner_limit={'degree','school','level','major', 'year'})
+    r = read_raw_data('../../../ner_data/exp_ner.txt', seq_len_max=40, ner_limit={'title','campany','skill', 'year'})
     print(r, len(r))
