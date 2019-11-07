@@ -19,19 +19,19 @@ num_tagger = len(id_to_iob)
 def get_params():
     params.update({
         'num_tagger': num_tagger,
-        'test_rate': 0.25,
+        'test_rate': 0.2,
         'tokenizer': None,
         'random_seed': 0,
         'model_path': 'exp/models',
         'id_to_iob': id_to_iob,
         'iob_to_id': iob_to_id,
         'epochs': 300,
-        'hidden_size': 128,
+        'hidden_size': 64,
         'lr': 1e-2,
         'beta1': 0.5,
         'beta2': 0.99,
         'model_num': -1,
-        'sequence_lengths': 15,
+        'sequence_lengths': 20,
         'emb_dim': 400,
     })
 

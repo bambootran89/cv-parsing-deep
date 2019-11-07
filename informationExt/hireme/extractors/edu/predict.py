@@ -36,7 +36,24 @@ if __name__ == '__main__':
                 'August 2014 - June 2018',
                 'Da Nang University of Economics',
                 'Major: Foreign Traide',
-                'GPA: 3.1/4.0']
+                'GPA: 3.1/4.0'],
+              ['UNIVERSITY OF TRANSPORT AND COMMUN ICATIONS SEP 2007 – JUL 2011',
+            'Bachelor of Information Technology',
+            'construction Data Center',
+            'ADVANCED NETWORKS TE CHNOLOGY (ADTEK) MAY 2011 – MAY 2013',
+            '❖ Networks Engineer: Install and troubleshoot network with technology Extreme Networks',
+            'T RA IN IN G C OU RS ES & CERT IF IC AT ES',
+            '❖ Linux Professional Institute Certification (LPIC) training course (2014)',
+            '❖ Cisco Certified Network Associate(CCNA) training course (2012)',
+            '❖ Microsoft Certified IT Professional (MCITP) training course (2014)',
+            '❖ VCP VMWare 6.5 (2017)'],
+              ['EDUCATION',
+            'MASTER OF SCIENCE, MARKETING',
+            'University of Queen Mary | 2014 - 2016',
+            'London, UK',
+            'BACHELOR OF SCIENCE, BUSINESS MANAGEMENT',
+            'University of East Anglia | 2011 - 2014',
+            'Norwich, UK']
               ]
     for input in inputs:
         print(get_info_slot(model, input))

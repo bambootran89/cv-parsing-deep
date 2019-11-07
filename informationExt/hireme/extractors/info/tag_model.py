@@ -14,7 +14,7 @@ class TaggerModel():
         # tf.reset_default_graph()
         self.preprocessor = OurWord2Vec([(GloveEmbedding(), 300), (KazumaCharEmbedding(), 100)],
                                         maxlen=params['sequence_lengths'],params=params,
-                                        tokenizers=[None, None])
+                                        tokenizers=[None, None], set_stop_words=[])
         self.g = tf.Graph()
         self.load_model(params)
 

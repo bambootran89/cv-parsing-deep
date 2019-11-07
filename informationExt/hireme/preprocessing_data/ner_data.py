@@ -36,31 +36,55 @@ def read_raw_data(txt_file, seq_len_max=60, ner_limit={}):
             end = 0
             for b in block:
                 text = b['text']
-                token_text = b['text'].split(" ")
-                if end + len(token_text) + 1 > seq_len_max:
+                text = re.sub("–|;|\(|\)|/|-|,|:"," ",text)
+                if len(sam.split(" ")) + len(text.split(" "))> seq_len_max-2:
                     end = 0
                     if len(labels) > 0:
-                        samples.append({"text": sam, "entities": labels})
+                        samples.append({"text": " ".join(sam.split(" ")[:seq_len_max-2]), "entities": labels})
+                        tagger_label_checker(labels, seq=['SOS'] + sam.split(" ")[:seq_len_max-2] + ["EOS"])
                     sam = ""
                     labels = []
-                sam += text + " $ "
+                sam += text + " "
+
                 if len(b['labels']) > 0:
                     for l in b['labels']:
                         if l[-1] in ner_limit:
                             s, e, _ = l
                             ns, ne = iob_charactor_to_word(text, s, e)
-                            entity = {"slot": l[-1], "start": ns + end+1, "exclusive_end": ne + end+1}
-                            labels.append(entity)
-                end += len(token_text) + 1
+                            if min(ns + end+1, seq_len_max-1) == min(ne + end+1, seq_len_max-1):
+                                print("GGGG", min(ns + end+1, seq_len_max-1), text[s:e],"++++" ,sam, s, e , end)
+                            else:
+                                entity = {"slot": l[-1], "start": min(ns + end+1, seq_len_max-1), "exclusive_end": min(ne + end+1, seq_len_max-1) }
+                                #toks = ['SOS']  + sam.split(" ") + ["EOS"]
+                                #print(l[-1], toks[ns + end+1:ne + end+1], text[s:e])
+                                labels.append(entity)
 
-            if len(sam) > seq_len_max:
+                end = len(sam.split(" "))-1
+
+            if len(sam.split(" "))> seq_len_max-2:
+                print("HHHHHHHH", sam)
                 continue
             if len(labels) > 0:
-                samples.append({"text": sam, "entities": labels})
+                samples.append({"text": " ".join(sam.split(" ")[:seq_len_max-2]), "entities": labels})
+                tagger_label_checker(labels, seq=['SOS'] + sam.split(" ") + ["EOS"])
+
             if len(sam) > max_len:
                 max_len = len(sam)
 
         return samples
+
+
+def tagger_label_checker(input_slots, seq=[], is_debug=False):  # done
+    """
+    :param params:
+    :param input_slots: input_slots
+    :return: return iob tagger
+    """
+    if is_debug:
+        for slot in input_slots:
+            if seq[slot['start']:slot['exclusive_end']]==['']:
+                print("need debuging: ", seq, input_slots)
+            print(slot['slot'], seq[slot['start']:slot['exclusive_end']])
 
 
 def iob_charactor_to_word(text, start, end):
@@ -82,18 +106,15 @@ def iob_charactor_to_word(text, start, end):
 
 def parsing_to_predict(block, seq_len_max=60):
     sam = ""
-    end = 0
     samples = []
     for text in block:
-        token_text = text.split(" ")
-        if end + len(token_text) + 1 > seq_len_max:
-            samples.append({"text": sam, "entities": []})
+        text = re.sub("–|;|\(|\)|/|-|,|:", " ", text)
+        if len(sam.split(" ")) + len(text.split(" "))> seq_len_max-2:
+            samples.append({"text": " ".join(sam.split(" ")[:seq_len_max-2]), "entities": []})
             sam = ""
-            end = 0
-        sam += text + " $ "
-        end += len(token_text) + 1
+        sam += text + " "
 
-    samples.append({"text": sam, "entities": []})
+    samples.append({"text": " ".join(sam.split(" ")[:seq_len_max-2]), "entities": []})
 
     return samples
 
@@ -104,7 +125,7 @@ if __name__ == '__main__':
     """
 
     r = read_raw_data('../../../ner_data/info_ner.txt',
-                      seq_len_max=15,
-                      ner_limit={'name', 'email', 'phone', 'dob','sex','address','title'})
+                      seq_len_max=20,
+                      ner_limit={'name', 'email', 'phone', 'dob', 'address', 'sex', 'title'})
     print(r)
     print(len(r))

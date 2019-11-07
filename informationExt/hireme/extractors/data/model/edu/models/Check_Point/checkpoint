@@ -1,6 +1,0 @@
-model_checkpoint_path: "/home/cuongth/cv-parsing-deep/informationExt/hireme/extractors/data/model/edu/models/Check_Point/model_the_end.ckpt-10500"
-all_model_checkpoint_paths: "/home/cuongth/cv-parsing-deep/informationExt/hireme/extractors/data/model/edu/models/Check_Point/model_the_best.ckpt-9170"
-all_model_checkpoint_paths: "/home/cuongth/cv-parsing-deep/informationExt/hireme/extractors/data/model/edu/models/Check_Point/model_the_best.ckpt-9345"
-all_model_checkpoint_paths: "/home/cuongth/cv-parsing-deep/informationExt/hireme/extractors/data/model/edu/models/Check_Point/model_the_best.ckpt-9450"
-all_model_checkpoint_paths: "/home/cuongth/cv-parsing-deep/informationExt/hireme/extractors/data/model/edu/models/Check_Point/model_the_best.ckpt-10010"
-all_model_checkpoint_paths: "/home/cuongth/cv-parsing-deep/informationExt/hireme/extractors/data/model/edu/models/Check_Point/model_the_end.ckpt-10500"

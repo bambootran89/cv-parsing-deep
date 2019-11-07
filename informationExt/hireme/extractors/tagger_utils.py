@@ -20,12 +20,13 @@ def make_feed_data(inputs, preprocessor, dropout, is_training=False):
     data_labels = []
     for item in inputs:
         vec, _ , (_, seq, _) = preprocessor.encode(item['text'], drop_text=dropout)
-        seq = ['SOS'] + seq[0] + ["EOS"]
+        seq = ['SOS'] +seq[0] + ["EOS"]
+
         data_inputs.append(vec)
         data_seqs.append(len(seq))
         tokens.append(seq)
         input_slots = item['entities']
-        data_labels.append(preprocessor.tagger_label_convertor(input_slots))
+        data_labels.append(preprocessor.tagger_label_convertor(input_slots, seq))
 
     data_inputs = np.array(data_inputs)
     data_seqs = np.array(data_seqs)

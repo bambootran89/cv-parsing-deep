@@ -10,7 +10,7 @@ if __name__ == '__main__':
 
     params.update({
         'model_path': os.path.join(params['root_dir'],
-                                   os.path.join('data', os.path.join('model', os.path.join('edu', 'models')))),
+                                   os.path.join('data', os.path.join('model', os.path.join('exp', 'models')))),
         'data_file': "../../../../ner_data/exp_ner.txt"
     })
     ner_limit = set(

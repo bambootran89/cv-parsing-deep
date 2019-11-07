@@ -28,13 +28,13 @@ def get_params():
         'id_to_iob': id_to_iob,
         'iob_to_id': iob_to_id,
         'epochs': 300,
-        'hidden_size': 32,
-        'lr': 1e-2,
+        'hidden_size': 64,
+        'lr': 1e-3,
         'beta1': 0.5,
         'beta2': 0.99,
         'model_num': -1,
-        'sequence_lengths': 60,
-        'emb_dim': 44,
+        'sequence_lengths': 25,
+        'emb_dim': 400,
     })
 
     return params

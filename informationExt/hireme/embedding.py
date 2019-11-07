@@ -7,17 +7,21 @@ import string
 import numpy as np
 
 from nltk.corpus import stopwords
-set_stop_words = set(stopwords.words('english'))
 
 
 class OurWord2Vec():
-    def __init__(self, embeddings, maxlen, method='concat', oov=None, tokenizers=None, params=None):
+    def __init__(self, embeddings, maxlen, method='concat', oov=None, tokenizers=None, params=None, set_stop_words = None):
         '''
         Preprocessor class to do cleaning, tokenization, embeddings of a sentence
         :param wv_path: str: path to keyvectors file
         :param maxlen: int: max length of a sentence
         '''
         self.params= params
+        if set_stop_words is None:
+            self.set_stop_words = set(stopwords.words('english'))
+        else:
+            self.set_stop_words = set_stop_words
+
         np.random.seed(0)
         self.maxlen = maxlen
         self.tokenizers = tokenizers
@@ -93,6 +97,8 @@ class OurWord2Vec():
         :param funcs: list: list of  cleaning function to use
         :return: str: processed text
         '''
+        if self.params is not None:
+            return text
         for func in funcs:
             text = func(text)
         text = text.strip().lower()
@@ -116,7 +122,7 @@ class OurWord2Vec():
                 stopwords_tokens = self.fix_token(tokens)
                 tokens = []
                 for w in stopwords_tokens:
-                    if w not in set_stop_words:
+                    if w not in self.set_stop_words:
                         tokens.append(w)
                 tokens_list.append(list(tokens)[:self.maxlen-2])
         else:
@@ -125,12 +131,14 @@ class OurWord2Vec():
                 stopwords_tokens = self.fix_token(tokens)
                 tokens = []
                 for w in stopwords_tokens:
-                    if w not in set_stop_words:
+                    if w not in self.set_stop_words:
                         tokens.append(w)
                 tokens_list.append(tokens[:self.maxlen-2])
         return tokens_list
 
     def fix_token(self, tokens):
+        if self.params is not None:
+            return tokens
         fixed_tokens = []
         for tok in tokens:
             if 'mail' in tok or 'thi' in tok or 'thị' in tok:
@@ -214,6 +222,7 @@ class OurWord2Vec():
         '''
         text = self.preprocess(text)
         tokens_list = list(self.tokenize(text))
+
         sum_tok_is_unknow_list = []
         if self.method =='merged':
             save_i = 0
@@ -252,7 +261,7 @@ class OurWord2Vec():
             tok_embs = np.array(tok_embs)
             return tok_embs, max_len_token + 2, (None, tokens_list, sum_tok_is_unknow_list)
 
-    def tagger_label_convertor(self, input_slots):  # done
+    def tagger_label_convertor(self, input_slots,seq=[]):  # done
         """
         :param params:
         :param input_slots: input_slots
@@ -264,6 +273,10 @@ class OurWord2Vec():
         labels = np.ones(params['sequence_lengths']) * params['iob_to_id']["O"]
 
         for slot in input_slots:
+            if 'EOS' in seq[slot["start"]:slot["exclusive_end"]]:
+                print("DEBUGING: ",slot['slot'] ,seq[slot["start"]:slot["exclusive_end"]], seq, slot["start"], slot["exclusive_end"])
+
+        for slot in input_slots:
             start = slot['start']
             if start >= params['sequence_lengths']:
                 continue
@@ -272,6 +285,7 @@ class OurWord2Vec():
             labels[start] = params['iob_to_id']["B-%s" % s]
             for inside in range(start + 1, end, 1):
                 labels[inside] = params['iob_to_id']["I-%s" % s]
+
 
         r = np.array(labels)
         return r
@@ -318,7 +332,6 @@ class char2Vec():
         params = self.params
         assert ('sequence_lengths' in params and 'iob_to_id' in params)
         labels = np.ones(params['sequence_lengths']) * params['iob_to_id']["O"]
-
         for slot in input_slots:
             start = slot['start']
             if start >= params['sequence_lengths']:
