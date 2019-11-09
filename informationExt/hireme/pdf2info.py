@@ -7,11 +7,8 @@ from hireme.ocr_layout import pdftotext_converter, pdftohtml_converter
 OFFSET_SIZE = 17
 
 
-def pdf2json(en_graph_model, vn_graph_model, inputfile):
-    """
-    :param inputfile:
-    :return:
-    """
+# running on linux server (cloud)
+def cv2json(inputfile):
     pages, p_size = pdftohtml_converter(inputfile)
 
     output = {}
@@ -28,7 +25,13 @@ def pdf2json(en_graph_model, vn_graph_model, inputfile):
 
     result['name'] = inputfile.replace(".pdf", '.json').split("/")[-1]
     if len(result) <= 1:
-        return []
+        return {"type":1, "name":"can not parse your cv"}, result
+    else:
+        return {"type":-1, "name": "uploading to deep model"}, result
+
+
+# running on power server (local)
+def json2info(en_graph_model, vn_graph_model, result):
     en_input_data, en_num_unknown_words = en_graph_model.feed_data(result)
     vn_input_data, vn_num_unknown_words = vn_graph_model.feed_data(result)
     if vn_num_unknown_words < en_num_unknown_words:
@@ -57,3 +60,17 @@ def pdf2json(en_graph_model, vn_graph_model, inputfile):
             if len(vn) > len(en):
                 return vn
         return en
+
+
+def pdf2json(en_graph_model, vn_graph_model, inputfile):
+    """
+    :param inputfile:
+    :return:
+    """
+    err, r = cv2json(inputfile)
+    if err['type']>0:
+        print("+"*10, err['name'], "+"*10)
+        return []
+    else:
+        print("+"*10, err['name'], "+"*10)
+        return json2info(en_graph_model, vn_graph_model, r)
