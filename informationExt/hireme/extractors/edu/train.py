@@ -18,5 +18,3 @@ if __name__ == '__main__':
 
     # train example
     model.train(params, data_inputs, data_inputs_test)
-
-

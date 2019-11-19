@@ -7,10 +7,10 @@ parser = argparse.ArgumentParser()
 from hireme.preprocessing_data.textline_converter import *
 
 
-def gendata(config):
+def gendata(config, aboxes=None):
     json_folder = config.get_path('json_path')
-    dataset_train, _ = create_standard_data("%s/train" % json_folder)
-    dataset_test, _ = create_standard_data("%s/test" % json_folder)
+    dataset_train, _ = create_standard_data("%s/train" % json_folder, aboxes)
+    dataset_test, _ = create_standard_data("%s/test" % json_folder, aboxes)
 
     dict_label_tag = {}
     unique_files = []

@@ -5,7 +5,7 @@ import argparse
 parser = argparse.ArgumentParser()
 from hireme.utility.md_config import MdConfig
 from hireme.preprocessing_data.sum_data import gendata
-
+from hireme.preprocessing_data.cvat import create_all_boxes
 
 if __name__ == '__main__':
     """
@@ -36,9 +36,19 @@ if __name__ == '__main__':
 
     dataset_train_need, dataset_test_need, _, move_to_need = gendata(config)
 
-    dataset_train = dataset_train_labeled + dataset_train_new + dataset_train_need
-    dataset_test = dataset_test_labeled + dataset_test_new + dataset_test_need
-    move_to = move_to_labeled + move_to_new + move_to_need
+    config = MdConfig({
+        'json_path': '../../1000_cv/Vietnamese',
+        'cvat_path': '../../cvat_data/vietnanese/vietnamese.json',
+        'root_path': './'
+    })
+    print(config)
+
+    aboxes = create_all_boxes(config.get_path('cvat_path'))
+    dataset_train_cvat, dataset_test_cvat, _, move_to_cvat = gendata(config, aboxes=aboxes)
+
+    dataset_train = dataset_train_labeled + dataset_train_new + dataset_train_need + dataset_train_cvat
+    dataset_test = dataset_test_labeled + dataset_test_new + dataset_test_need + dataset_test_cvat
+    move_to = move_to_labeled + move_to_new + move_to_need + move_to_cvat
 
     print("data_train: ", len(dataset_train))
     print("data_test: ", len(dataset_test))

@@ -60,11 +60,17 @@ def get_textline(a_l, page_size, pass_result={}, offset=0, count=0, drop_thresho
     return pass_result, off, count, tag_classes
 
 
-def create_standard_data(source_dir):
+def create_standard_data(source_dir, aboxes=None):
     l_result = []
     tag_classes = []
     json_fs = glob.glob(source_dir + "/*json")
+    accept_json_files = set()
+    if aboxes is not None:
+        accept_json_files = set(["%s.json" % (f.split("page_")[0]) for f in aboxes.keys()])
+
     for f in json_fs:
+        if (f.split("/")[-1] not in accept_json_files) and (aboxes is not None):
+            continue
         with open(f) as data_file:
             try:
                 data = json.load(data_file)
@@ -84,43 +90,11 @@ def create_standard_data(source_dir):
             is_accept = True
 
             for p in sorted(data.keys()):
-                boxes = find_boxes(re.sub(".json", "%s.xml" % p, f))
-                p_result = get_textline(data[p], page_size[p], result, offset, count, boxes=boxes, name=f)
-                result, offset, count, t_classes = p_result
-                tag_classes += t_classes
+                if aboxes is None:
+                    boxes = find_boxes(re.sub(".json", "%s.xml" % p, f))
+                else:
+                    boxes = aboxes.get(re.sub(".json", "%s.jpeg" % p, f).split("/")[-1], [(),[]])[-1]
 
-            if is_accept:
-                result['name'] = f.split("/")[-1]
-                l_result.append(result)
-
-    return l_result, sorted(list(set(tag_classes)))
-
-
-def create_standard_cvat(source_dir, cvat_f):
-    l_result = []
-    tag_classes = []
-    json_fs = glob.glob(source_dir + "/*json")
-    all_boxes = create_all_boxes(cvat_f, except_frame_id = [329,330])
-    for f in json_fs:
-        with open(f) as data_file:
-            try:
-                data = json.load(data_file)
-                pdf = PdfReader(re.sub("json", "pdf", f))
-            except:
-                print(f)
-                continue
-            page_size = {}
-            for i in range(len(pdf.pages)):
-                _, _, ptw, pth = pdf.pages[i].MediaBox
-                page_size["page_%d" % i] = [ptw, pth]
-
-            offset = 0
-            count = 0
-            result = {}
-            is_accept = True
-
-            for p in sorted(data.keys()):
-                boxes = find_boxes(re.sub(".json", "%s.jpeg" % p, f))
                 p_result = get_textline(data[p], page_size[p], result, offset, count, boxes=boxes, name=f)
                 result, offset, count, t_classes = p_result
                 tag_classes += t_classes

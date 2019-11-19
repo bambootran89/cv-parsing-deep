@@ -33,4 +33,5 @@ def create_all_boxes(f, removed_frame_id = [329,330]):
 
 
 if __name__ == '__main__':
-    create_all_boxes("../../../cvat_data/vietnanese/vietnamese.json")
+    annotations =  create_all_boxes("../../../cvat_data/vietnamese/vietnamese.json")
+    print(annotations)
