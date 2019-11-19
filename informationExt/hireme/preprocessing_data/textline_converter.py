@@ -5,6 +5,7 @@ import json, re
 import glob
 from pdfrw import PdfReader
 from hireme.preprocessing_data.convert_boxes_textline import find_boxes, get_tag
+from hireme.preprocessing_data.cvat import create_all_boxes
 normal_x = 650
 normal_y = 850
 OFFSET_SIZE = 17
@@ -84,6 +85,42 @@ def create_standard_data(source_dir):
 
             for p in sorted(data.keys()):
                 boxes = find_boxes(re.sub(".json", "%s.xml" % p, f))
+                p_result = get_textline(data[p], page_size[p], result, offset, count, boxes=boxes, name=f)
+                result, offset, count, t_classes = p_result
+                tag_classes += t_classes
+
+            if is_accept:
+                result['name'] = f.split("/")[-1]
+                l_result.append(result)
+
+    return l_result, sorted(list(set(tag_classes)))
+
+
+def create_standard_cvat(source_dir, cvat_f):
+    l_result = []
+    tag_classes = []
+    json_fs = glob.glob(source_dir + "/*json")
+    all_boxes = create_all_boxes(cvat_f, except_frame_id = [329,330])
+    for f in json_fs:
+        with open(f) as data_file:
+            try:
+                data = json.load(data_file)
+                pdf = PdfReader(re.sub("json", "pdf", f))
+            except:
+                print(f)
+                continue
+            page_size = {}
+            for i in range(len(pdf.pages)):
+                _, _, ptw, pth = pdf.pages[i].MediaBox
+                page_size["page_%d" % i] = [ptw, pth]
+
+            offset = 0
+            count = 0
+            result = {}
+            is_accept = True
+
+            for p in sorted(data.keys()):
+                boxes = find_boxes(re.sub(".json", "%s.jpeg" % p, f))
                 p_result = get_textline(data[p], page_size[p], result, offset, count, boxes=boxes, name=f)
                 result, offset, count, t_classes = p_result
                 tag_classes += t_classes
