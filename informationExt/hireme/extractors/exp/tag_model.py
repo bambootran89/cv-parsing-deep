@@ -83,7 +83,9 @@ class TaggerModel():
                             raise Exception
                         '''
 
-    def predict(self, inputs, params, dropout=0.0):
+    def predict(self, inputs, params, dropout=0.0, loc=None):
+
+        assert loc is not None
 
         is_training = False
         with self.g.as_default():
@@ -95,7 +97,9 @@ class TaggerModel():
 
                 post_inputs = inputs
 
-                data_inputs, data_seqs, _, tokens = make_feed_data(post_inputs, self.preprocessor, dropout, is_training)
+                data_inputs, data_seqs, _, tokens, loc_tokens = make_feed_data(post_inputs, self.preprocessor, dropout,
+                                                                       is_training, loc=loc)
+
                 output, trans = self.sess.run([self.logits, self.transition_params],
                                               feed_dict={
                                                   self.p_inputs: data_inputs,
@@ -108,7 +112,13 @@ class TaggerModel():
                                                               tokens,
                                                               params)
 
-                return slot_frame_predict
+                loc_slot_frame_predict = extract_slot_value_pairs(data_seqs,
+                                                              output,
+                                                              trans,
+                                                              loc_tokens,
+                                                              params)
+
+                return slot_frame_predict, loc_slot_frame_predict
 
     def evaluate(self, params, inputs, dropout):
         """
@@ -124,7 +134,7 @@ class TaggerModel():
 
         with self.g.as_default():
             with self.sess.as_default():
-                data_inputs, data_seqs, data_labels, tokens = make_feed_data(inputs, self.preprocessor,
+                data_inputs, data_seqs, data_labels, tokens, _ = make_feed_data(inputs, self.preprocessor,
                                                                              dropout=dropout, is_training=is_training)
                 output, trans = self.sess.run([self.logits, self.transition_params],
                                               feed_dict={
@@ -179,7 +189,7 @@ class TaggerModel():
                     if e > 100 and e % 50 == 0 and dropout < 0.5:
                         dropout += 0.025
 
-                    data_inputs, data_seqs, data_labels, data_tokens = make_feed_data(inputs,
+                    data_inputs, data_seqs, data_labels, data_tokens, _ = make_feed_data(inputs,
                                                                                       self.preprocessor,
                                                                                       dropout,
                                                                                       is_training=is_training)

@@ -104,13 +104,14 @@ class OurWord2Vec():
         text = text.strip().lower()
         return text
 
-    def tokenize(self, text):
+    def tokenize(self, text, loc=None):
         '''
         Tokenize the text
         :param text: str
         :return: str: tokenized text
         '''
         tokens_list = []
+        loc_tokens_list = []
         if self.tokenizers is not None:
             for tok in self.tokenizers:
                 if tok is None:
@@ -125,6 +126,10 @@ class OurWord2Vec():
                     if w not in self.set_stop_words:
                         tokens.append(w)
                 tokens_list.append(list(tokens)[:self.maxlen-2])
+                if loc:
+                    loc_tokens_list.append(loc[:self.maxlen-1])
+
+
         else:
             for _ in range(len(self.wvs)):
                 tokens = text.strip(" ")
@@ -134,7 +139,12 @@ class OurWord2Vec():
                     if w not in self.set_stop_words:
                         tokens.append(w)
                 tokens_list.append(tokens[:self.maxlen-2])
-        return tokens_list
+                if loc:
+                    loc_tokens_list.append(loc[:self.maxlen-1])
+        if loc:
+            return tokens_list, loc_tokens_list
+        else:
+            return tokens_list
 
     def fix_token(self, tokens):
         if self.params is not None:
@@ -214,14 +224,20 @@ class OurWord2Vec():
                     tok_emb = self.UNK[self.wvs[at][1] * at: self.wvs[at][1] * (at + 1)]
         return tok_emb, is_unknown
 
-    def encode(self, text, drop_text=0.0):
+    def encode(self, text, loc=None, drop_text=0.0):
         '''
         Encode a raw sentence into its embedded representation
         :param text: str: raw text
         :return: numpy array: a tensor of shape (maxlen, emb_dim)
         '''
         text = self.preprocess(text)
-        tokens_list = list(self.tokenize(text))
+
+        tokens = list(self.tokenize(text, loc=loc))
+        loc_tokens_list = None
+        if loc:
+            tokens_list, loc_tokens_list = tokens
+        else:
+            tokens_list = tokens
 
         sum_tok_is_unknow_list = []
         if self.method =='merged':
@@ -232,6 +248,7 @@ class OurWord2Vec():
             for i in range(len(tokens_list)):
                 if len(tokens_list[i]) == 0:
                     tokens_list[i] = ["FUCK"]
+                    loc_tokens_list[i] = [-1000]
                 tok_embs, tok_is_unknow_list = list(zip(*[self.embed(token, i) for token in tokens_list[i]]))
                 sum_tok_is_unknow_list+=tok_is_unknow_list
                 tok_embs_list.append(tok_embs)
@@ -243,13 +260,14 @@ class OurWord2Vec():
             pad_length = self.maxlen - 2 - len(tokens_list[save_i])
             tok_embs = [self.SOS] + list(tok_embs) + [self.EOS] + [self.PAD] * pad_length
             tok_embs = np.array(tok_embs)
-            return tok_embs, len(tokens_list[save_i]) + 2, (save_i, tokens_list, sum_tok_is_unknow_list)
+            return tok_embs, len(tokens_list[save_i]) + 2, (save_i, tokens_list, sum_tok_is_unknow_list, loc_tokens_list)
         else:
             tok_embs_list = []
 
             for i in range(len(tokens_list)):
                 if len(tokens_list[i]) == 0:
                     tokens_list[i] = ["FUCK"]
+                    loc_tokens_list[i] = [-1000]
                 tok_embs, tok_is_unknow_list = list(zip(*[self.embed(token, i) for token in tokens_list[i]]))
                 sum_tok_is_unknow_list += tok_is_unknow_list
                 tok_embs = np.array(tok_embs)
@@ -259,7 +277,7 @@ class OurWord2Vec():
             tok_embs = np.concatenate(tok_embs_list, axis=1)
             tok_embs = [self.SOS] + list(tok_embs) + [self.EOS] + [self.PAD] * pad_length
             tok_embs = np.array(tok_embs)
-            return tok_embs, max_len_token + 2, (None, tokens_list, sum_tok_is_unknow_list)
+            return tok_embs, max_len_token + 2, (None, tokens_list, sum_tok_is_unknow_list, loc_tokens_list)
 
     def tagger_label_convertor(self, input_slots,seq=[]):  # done
         """

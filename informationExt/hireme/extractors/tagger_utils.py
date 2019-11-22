@@ -13,18 +13,25 @@ def sample_batch(data, start, params):
     return data[start: start + params['batchsize']]
 
 
-def make_feed_data(inputs, preprocessor, dropout, is_training=False):
+def make_feed_data(inputs, preprocessor, dropout, is_training=False, loc=None):
     data_inputs = []
     data_seqs = []
     tokens = []
     data_labels = []
-    for item in inputs:
-        vec, _ , (_, seq, _) = preprocessor.encode(item['text'], drop_text=dropout)
-        seq = ['SOS'] +seq[0] + ["EOS"]
+    loc_tokens = []
+    for i in range(len(inputs)):
+        item = inputs[i]
+        loc_item = None
+        if loc:
+            loc_item = loc[i]
 
+        vec, _ , (_, seq, _, loc_seq) = preprocessor.encode(item['text'], loc=loc_item, drop_text=dropout)
+        seq = ['SOS'] + seq[0] + ["EOS"]
         data_inputs.append(vec)
         data_seqs.append(len(seq))
         tokens.append(seq)
+        if loc:
+            loc_tokens.append([-2] + loc_seq[0] + [-3])
         input_slots = item['entities']
         data_labels.append(preprocessor.tagger_label_convertor(input_slots, seq))
 
@@ -41,10 +48,14 @@ def make_feed_data(inputs, preprocessor, dropout, is_training=False):
         indexs = range(len(data_inputs))
 
     return_tokens = []
+    return_loc_tokens = []
+
     for index in indexs:
         return_tokens.append(tokens[index])
+        if loc:
+            return_loc_tokens.append(loc_tokens[index])
 
-    return data_inputs, data_seqs, data_labels, return_tokens
+    return data_inputs, data_seqs, data_labels, return_tokens, return_loc_tokens
 
 
 def tagger_to_pair_slot_value(tagger, org_tokens, params):
@@ -78,18 +89,29 @@ def tagger_to_pair_slot_value(tagger, org_tokens, params):
                 index_to = i
         else:
             if len(cur_tag) > 0:
-                r[cur_tag] = r.get(cur_tag, []) + [" ".join(tokens[index_start:index_to + 1])]
+                try:
+                    r[cur_tag] = r.get(cur_tag, []) + [" ".join(tokens[index_start:index_to + 1])]
+                except:
+                    r[cur_tag] = r.get(cur_tag, []) + [tokens[index_start:index_to + 1]]
+
             cur_tag = ""
             index_start = -1
             index_to = -1
 
     if len(cur_tag) > 0:
-        r[cur_tag] = r.get(cur_tag, []) + [" ".join(tokens[index_start:index_to + 1])]
+        try:
+            r[cur_tag] = r.get(cur_tag, []) + [" ".join(tokens[index_start:index_to + 1])]
+        except:
+            r[cur_tag] = r.get(cur_tag, []) + [tokens[index_start:index_to + 1]]
 
     result = set()
     for key in r:
         for item in r[key]:
-            result.add((key, item))
+            if isinstance(item, list):
+                result.add((key, tuple(item)))
+            else:
+                result.add((key, item))
+
     return result
 
 

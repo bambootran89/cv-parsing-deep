@@ -4,8 +4,8 @@ from hireme.extractors.exp.tag_model import TaggerModel
 from hireme.preprocessing_data.ner_data import parsing_to_predict
 
 
-def get_info_slot(model, input):
-    sentence = parsing_to_predict(input, params['sequence_lengths'])
+def get_info_slot(model, input, params):
+    sentence, _ = parsing_to_predict(input, params['sequence_lengths'])
     output = set()
     for s in model.predict(sentence, params):
         output.update(s)
@@ -135,5 +135,5 @@ if __name__ == '__main__':
             'LVS , HA proxy,']
               ]
     for input in inputs:
-        print(get_info_slot(model, input))
+        print(get_info_slot(model, input, params))
 

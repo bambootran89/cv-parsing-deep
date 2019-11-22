@@ -17,6 +17,8 @@ if __name__ == '__main__':
                                  config=VnConfig()
                                  )
 
+
+
     tag = pdf2json(en_graph_model, vn_graph_model ,"test/CV_1568448752.pdf")
     print(tag['type'])
     del tag['type']
@@ -25,3 +27,5 @@ if __name__ == '__main__':
         print("+" * 10 + t + "+" * 10)
         for v in tag[t]:
             print(v[0])
+
+        print(tag[t])

@@ -106,17 +106,27 @@ def iob_charactor_to_word(text, start, end):
 
 def parsing_to_predict(block, seq_len_max=60):
     sam = ""
+    loc_sam = []
     samples = []
-    for text in block:
+    loc_samples = []
+    for i in range(len(block)):
+        text = block[i]
         text = re.sub("–|;|\(|\)|/|-|,|:", " ", text)
+        loc = [i]*len(text.split(" "))
         if len(sam.split(" ")) + len(text.split(" "))> seq_len_max-2:
-            samples.append({"text": " ".join(sam.split(" ")[:seq_len_max-2]), "entities": []})
+            join_text = " ".join(sam.split(" ")[:seq_len_max-2])
+            samples.append({"text": join_text, "entities": []})
+            loc_samples.append(loc_sam[:len(join_text.split(" "))])
             sam = ""
+            loc_sam=[]
         sam += text + " "
+        loc_sam+=loc+[-1]
 
-    samples.append({"text": " ".join(sam.split(" ")[:seq_len_max-2]), "entities": []})
+    join_text = " ".join(sam.split(" ")[:seq_len_max-2])
+    samples.append({"text": join_text, "entities": []})
+    loc_samples.append(loc_sam[:len(join_text.split(" "))])
 
-    return samples
+    return samples, loc_samples
 
 
 if __name__ == '__main__':
