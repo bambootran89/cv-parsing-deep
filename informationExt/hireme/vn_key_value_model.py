@@ -19,7 +19,7 @@ config = MdConfig({
     "train_dataset": "data/vn_dataset_train_sum.json",
     "val_dataset": "data/vn_dataset_test_sum.json",
     "classes": "data/vn_classes_sum.json",
-    'vn_embedding': 'embedding/baomoi.window2.vn.grouping.bin',
+    'vn_embedding': 'embedding/baomoi.window2.vn.model.bin',
 })
 ## Required parameters
 
