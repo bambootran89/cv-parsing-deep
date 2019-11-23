@@ -234,7 +234,7 @@ class OurWord2Vec():
 
         tokens = list(self.tokenize(text, loc=loc))
         loc_tokens_list = None
-        if loc:
+        if loc is not None:
             tokens_list, loc_tokens_list = tokens
         else:
             tokens_list = tokens
@@ -248,7 +248,8 @@ class OurWord2Vec():
             for i in range(len(tokens_list)):
                 if len(tokens_list[i]) == 0:
                     tokens_list[i] = ["FUCK"]
-                    loc_tokens_list[i] = [-1000]
+                    if loc is not None:
+                        loc_tokens_list[i] = [-1000]
                 tok_embs, tok_is_unknow_list = list(zip(*[self.embed(token, i) for token in tokens_list[i]]))
                 sum_tok_is_unknow_list+=tok_is_unknow_list
                 tok_embs_list.append(tok_embs)
@@ -267,7 +268,8 @@ class OurWord2Vec():
             for i in range(len(tokens_list)):
                 if len(tokens_list[i]) == 0:
                     tokens_list[i] = ["FUCK"]
-                    loc_tokens_list[i] = [-1000]
+                    if loc is not None:
+                        loc_tokens_list[i] = [-1000]
                 tok_embs, tok_is_unknow_list = list(zip(*[self.embed(token, i) for token in tokens_list[i]]))
                 sum_tok_is_unknow_list += tok_is_unknow_list
                 tok_embs = np.array(tok_embs)
