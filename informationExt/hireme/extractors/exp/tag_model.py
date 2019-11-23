@@ -3,13 +3,24 @@ from hireme.embedding import OurWord2Vec
 from hireme.extractors.tagger_utils import *
 import tensorflow as tf
 import re
+
 tf.logging.set_verbosity(tf.logging.DEBUG)
 import datetime
 import os
 import sys
 from embeddings import GloveEmbedding, KazumaCharEmbedding
 
-class TaggerModel():
+
+class Singleton(type):
+    _instances = {}
+
+    def __call__(cls, *args, **kwargs):
+        if cls not in cls._instances:
+            cls._instances[cls] = super(Singleton, cls).__call__(*args, **kwargs)
+        return cls._instances[cls]
+
+
+class TaggerModel(metaclass=Singleton):
     def __init__(self, params):
         # tf.reset_default_graph()
 
@@ -31,7 +42,6 @@ class TaggerModel():
             tfconfig.gpu_options.allow_growth = True
             tfconfig.gpu_options.per_process_gpu_memory_fraction = 0.95
             self.sess = tf.Session(config=tfconfig, graph=self.g)
-
             self.p_inputs, self.p_sequence_lengths, self.p_labels, self.p_is_training, self.logits, self.transition_params, self.loss = \
                 create_tagger_model(params,
                                     addition_embedding=None)
@@ -98,7 +108,7 @@ class TaggerModel():
                 post_inputs = inputs
 
                 data_inputs, data_seqs, _, tokens, loc_tokens = make_feed_data(post_inputs, self.preprocessor, dropout,
-                                                                       is_training, loc=loc)
+                                                                               is_training, loc=loc)
 
                 output, trans = self.sess.run([self.logits, self.transition_params],
                                               feed_dict={
@@ -113,10 +123,10 @@ class TaggerModel():
                                                               params)
 
                 loc_slot_frame_predict = extract_slot_value_pairs(data_seqs,
-                                                              output,
-                                                              trans,
-                                                              loc_tokens,
-                                                              params)
+                                                                  output,
+                                                                  trans,
+                                                                  loc_tokens,
+                                                                  params)
 
                 return slot_frame_predict, loc_slot_frame_predict
 
@@ -135,7 +145,8 @@ class TaggerModel():
         with self.g.as_default():
             with self.sess.as_default():
                 data_inputs, data_seqs, data_labels, tokens, _ = make_feed_data(inputs, self.preprocessor,
-                                                                             dropout=dropout, is_training=is_training)
+                                                                                dropout=dropout,
+                                                                                is_training=is_training)
                 output, trans = self.sess.run([self.logits, self.transition_params],
                                               feed_dict={
                                                   self.p_inputs: data_inputs,
@@ -190,9 +201,9 @@ class TaggerModel():
                         dropout += 0.025
 
                     data_inputs, data_seqs, data_labels, data_tokens, _ = make_feed_data(inputs,
-                                                                                      self.preprocessor,
-                                                                                      dropout,
-                                                                                      is_training=is_training)
+                                                                                         self.preprocessor,
+                                                                                         dropout,
+                                                                                         is_training=is_training)
 
                     mean_loss = []
                     for i in range(0, len(data_inputs), params['batchsize']):
@@ -227,7 +238,7 @@ class TaggerModel():
                                                                                    self.p_is_training: is_training})
 
                     p, t = self.evaluate(params, inputs_test, 0.0)
-                    print("acc_f1: ", acc_f1(p,t, keys=ner_limit))
+                    print("acc_f1: ", acc_f1(p, t, keys=ner_limit))
                     print("levenshtein_acc_f1: ", levenshtein_acc_f1(p, t, keys=ner_limit))
 
                     print("avg loss test: ", np.mean(_loss_test))

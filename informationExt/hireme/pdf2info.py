@@ -4,6 +4,10 @@ __author__ = 'bamboo'
 from hireme.preprocessing_data.textline_converter import get_textline
 from hireme.rules import rules
 from hireme.ocr_layout import pdftotext_converter, pdftohtml_converter
+from hireme.extractors.info.enhance_predict import get_info_slot
+from hireme.extractors.edu.enhance_predict import get_edu_block
+from hireme.extractors.exp.enhance_predict import get_exp_block
+
 OFFSET_SIZE = 17
 
 
@@ -30,8 +34,29 @@ def cv2json(inputfile):
         return {"type":-1, "name": "uploading to deep model"}, result
 
 
+def extractor(tag, info_model, edu_model, exp_model):
+    en_info, vn_info = info_model
+    en_edu, vn_edu = edu_model
+    en_exp, vn_exp = exp_model
+
+    tag['extractor'] = {}
+
+    if tag['type']=='vn':
+        return tag
+    else:
+        for t in tag:
+            if t=='tag_info':
+                tag['extractor']['info'] = get_info_slot(en_info[0], tag[t], en_info[1])
+            elif t=='tag_edu':
+                tag['extractor']['edu'] = get_edu_block(en_edu[0], tag[t], en_edu[1])
+            elif t=='tag_exp':
+                tag['extractor']['exp'] = get_exp_block(en_exp[0], tag[t], en_exp[1])
+    return tag
+
+
 # running on power server (local)
-def json2info(en_graph_model, vn_graph_model, result):
+def json2info(graph_model, info_model, edu_model, exp_model, result):
+    en_graph_model, vn_graph_model = graph_model
     en_input_data, en_num_unknown_words = en_graph_model.feed_data(result)
     vn_input_data, vn_num_unknown_words = vn_graph_model.feed_data(result)
     if vn_num_unknown_words < en_num_unknown_words:
@@ -45,8 +70,8 @@ def json2info(en_graph_model, vn_graph_model, result):
             en = rules(result, en_tag)
             en['type'] = 'en'
             if len(en) > len(vn):
-                return en
-        return vn
+                return extractor(en, info_model, edu_model, exp_model)
+        return extractor(vn, info_model, edu_model, exp_model)
     else:
         print("select english model", vn_num_unknown_words, en_num_unknown_words)
         en_tag = en_graph_model.predict(en_input_data)
@@ -58,19 +83,20 @@ def json2info(en_graph_model, vn_graph_model, result):
             vn = rules(result, vn_tag)
             vn['type'] = 'vn'
             if len(vn) > len(en):
-                return vn
-        return en
+                return extractor(vn, info_model, edu_model, exp_model)
+        return extractor(en, info_model, edu_model, exp_model)
 
 
-def pdf2json(en_graph_model, vn_graph_model, inputfile):
+def pdf2json(graph_model, info_model, edu_model, exp_model, inputfile):
     """
     :param inputfile:
     :return:
     """
+
     err, r = cv2json(inputfile)
     if err['type']>0:
         print("+"*10, err['name'], "+"*10)
         return []
     else:
         print("+"*10, err['name'], "+"*10)
-        return json2info(en_graph_model, vn_graph_model, r)
+        return json2info(graph_model, info_model, edu_model, exp_model, r)

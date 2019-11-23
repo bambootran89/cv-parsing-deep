@@ -3,17 +3,27 @@ from hireme.embedding import OurWord2Vec
 from hireme.extractors.tagger_utils import *
 import tensorflow as tf
 import re
+
 tf.logging.set_verbosity(tf.logging.DEBUG)
 import os
 from embeddings import GloveEmbedding, KazumaCharEmbedding
 
 
-class TaggerModel():
+class Singleton(type):
+    _instances = {}
+
+    def __call__(cls, *args, **kwargs):
+        if cls not in cls._instances:
+            cls._instances[cls] = super(Singleton, cls).__call__(*args, **kwargs)
+        return cls._instances[cls]
+
+
+class TaggerModel(metaclass=Singleton):
     def __init__(self, params):
         # tf.reset_default_graph()
 
         self.preprocessor = OurWord2Vec([(GloveEmbedding(), 300), (KazumaCharEmbedding(), 100)],
-                                        maxlen=params['sequence_lengths'],params=params,
+                                        maxlen=params['sequence_lengths'], params=params,
                                         tokenizers=[None, None], set_stop_words=[])
         self.g = tf.Graph()
         self.load_model(params)
@@ -82,7 +92,9 @@ class TaggerModel():
                             raise Exception
                         '''
 
-    def predict(self, inputs, params, dropout=0.0):
+    def predict(self, inputs, params, dropout=0.0, loc=None):
+
+        assert loc is not None
 
         is_training = False
         with self.g.as_default():
@@ -94,7 +106,9 @@ class TaggerModel():
 
                 post_inputs = inputs
 
-                data_inputs, data_seqs, _, tokens = make_feed_data(post_inputs, self.preprocessor, dropout, is_training)
+                data_inputs, data_seqs, _, tokens, loc_tokens = make_feed_data(post_inputs, self.preprocessor, dropout,
+                                                                               is_training, loc=loc)
+
                 output, trans = self.sess.run([self.logits, self.transition_params],
                                               feed_dict={
                                                   self.p_inputs: data_inputs,
@@ -107,7 +121,13 @@ class TaggerModel():
                                                               tokens,
                                                               params)
 
-                return slot_frame_predict
+                loc_slot_frame_predict = extract_slot_value_pairs(data_seqs,
+                                                                  output,
+                                                                  trans,
+                                                                  loc_tokens,
+                                                                  params)
+
+                return slot_frame_predict, loc_slot_frame_predict
 
     def evaluate(self, params, inputs, dropout):
         """
@@ -123,8 +143,9 @@ class TaggerModel():
 
         with self.g.as_default():
             with self.sess.as_default():
-                data_inputs, data_seqs, data_labels, tokens = make_feed_data(inputs, self.preprocessor,
-                                                                             dropout=dropout, is_training=is_training)
+                data_inputs, data_seqs, data_labels, tokens, _ = make_feed_data(inputs, self.preprocessor,
+                                                                                dropout=dropout,
+                                                                                is_training=is_training)
                 output, trans = self.sess.run([self.logits, self.transition_params],
                                               feed_dict={
                                                   self.p_inputs: data_inputs,
@@ -178,10 +199,10 @@ class TaggerModel():
                     if e > 100 and e % 50 == 0 and dropout < 0.5:
                         dropout += 0.025
 
-                    data_inputs, data_seqs, data_labels, data_tokens = make_feed_data(inputs,
-                                                                                      self.preprocessor,
-                                                                                      dropout,
-                                                                                      is_training=is_training)
+                    data_inputs, data_seqs, data_labels, data_tokens, _ = make_feed_data(inputs,
+                                                                                         self.preprocessor,
+                                                                                         dropout,
+                                                                                         is_training=is_training)
 
                     mean_loss = []
                     for i in range(0, len(data_inputs), params['batchsize']):
@@ -202,7 +223,7 @@ class TaggerModel():
                         mean_loss.append(_loss)
                         step += 1
                     print("avg loss of this epoch %d: " % e, np.mean(mean_loss))
-                    data_inputs_test, data_seqs_test, data_labels_test, data_tokens_test = make_feed_data(
+                    data_inputs_test, data_seqs_test, data_labels_test, data_tokens_test, _ = make_feed_data(
                         inputs_test,
                         self.preprocessor,
                         0.0,
@@ -216,7 +237,7 @@ class TaggerModel():
                                                                                    self.p_is_training: is_training})
 
                     p, t = self.evaluate(params, inputs_test, 0.0)
-                    print("acc_f1: ", acc_f1(p,t, keys=ner_limit))
+                    print("acc_f1: ", acc_f1(p, t, keys=ner_limit))
                     print("levenshtein_acc_f1: ", levenshtein_acc_f1(p, t, keys=ner_limit))
 
                     print("avg loss test: ", np.mean(_loss_test))

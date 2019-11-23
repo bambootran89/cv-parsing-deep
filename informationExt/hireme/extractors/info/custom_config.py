@@ -1,5 +1,5 @@
 from hireme.extractors.config import params
-
+import copy
 
 id_to_iob = {0: "O",
              1: "B-name",
@@ -23,7 +23,8 @@ num_tagger = len(id_to_iob)
 
 
 def get_params():
-    params.update({
+    pars = copy.deepcopy(params)
+    pars.update({
         'num_tagger': num_tagger,
         'test_rate': 0.15,
         'tokenizer': None,
@@ -41,4 +42,4 @@ def get_params():
         'emb_dim': 400,
     })
 
-    return params
+    return pars

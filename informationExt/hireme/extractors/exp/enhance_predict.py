@@ -12,7 +12,12 @@ def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'
 
     for ps in ps_and_slots:
         k = ps[0][0]
-        p = min(ps[1][1])
+        p = [i for i in ps[1][1] if i != -1]
+        if len(p) == 0:
+            p = 0
+        else:
+            p = min(p)
+
         if len(block) == 0:
             end = p
 
@@ -40,7 +45,7 @@ def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'
     return blocks
 
 
-def get_info_slot(model, input, params):
+def get_exp_block(model, input, params):
 
     text_input, loc_input, _ = list(zip(*input))
     sents, loc_sents = parsing_to_predict(text_input, params['sequence_lengths'])
@@ -53,7 +58,7 @@ def get_info_slot(model, input, params):
     return info_extraction(ps_and_slots, text_input)
 
 
-if __name__ == '__main__':
+def get_exp_model():
     params = get_params()
 
     params.update({
@@ -62,6 +67,14 @@ if __name__ == '__main__':
     })
 
     model = TaggerModel(params)
+
+    return model, params
+
+
+if __name__ == '__main__':
+
+    model, params = get_exp_model()
+
     examples = [[['Work Experience', [246, 32, 346, 47], 0.9999974],
                  ['Therefore, I', [113, 81, 165, 92], 0.9435416],
                  ['Position: Middle Software Engineer', [269, 81, 394, 91], 1.0],
@@ -97,4 +110,4 @@ if __name__ == '__main__':
                   [249, 470, 612, 480], 0.9999993],
                  ['with board model ***65N', [249, 483, 343, 494], 0.99958116]]]
     for input in examples:
-        print(get_info_slot(model, input, params))
+        print(get_exp_block(model, input, params))

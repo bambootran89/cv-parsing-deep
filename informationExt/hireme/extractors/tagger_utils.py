@@ -74,7 +74,10 @@ def tagger_to_pair_slot_value(tagger, org_tokens, params):
 
         if "B-" in tag:
             if len(cur_tag) > 0:
-                r[cur_tag] = r.get(cur_tag, []) + [" ".join(tokens[index_start:index_to + 1])]
+                try:
+                    r[cur_tag] = r.get(cur_tag, []) + [" ".join(tokens[index_start:index_to + 1])]
+                except:
+                    r[cur_tag] = r.get(cur_tag, []) + [tokens[index_start:index_to + 1]]
 
             index_start = i
             index_to = i

@@ -2,6 +2,12 @@ from hireme.pdf2info import pdf2json
 
 from hireme.inference import EnHiremeModel, VnHiremeModel
 from hireme.config import VnConfig, EnConfig
+from hireme.extractors.info.enhance_predict import get_info_model
+from hireme.extractors.edu.enhance_predict import get_edu_model
+from hireme.extractors.exp.enhance_predict import get_exp_model
+
+
+
 if __name__ == '__main__':
 
     en_graph_model = EnHiremeModel(default_en_embedding_path ="embedding/GoogleNews-vectors-negative300.bin", \
@@ -17,9 +23,16 @@ if __name__ == '__main__':
                                  config=VnConfig()
                                  )
 
+    en_info_model, en_info_params = get_info_model()
+    en_edu_model, en_edu_params = get_edu_model()
+    en_exp_model, en_exp_params = get_exp_model()
 
 
-    tag = pdf2json(en_graph_model, vn_graph_model ,"test/CV_1568448752.pdf")
+    tag = pdf2json((en_graph_model, vn_graph_model),
+                   ((en_info_model, en_info_params), ()),
+                   ((en_edu_model, en_edu_params),()),
+                   ((en_exp_model, en_exp_params),()), "test/CV_1568448752.pdf")
+
     print(tag['type'])
     del tag['type']
 
@@ -27,5 +40,4 @@ if __name__ == '__main__':
         print("+" * 10 + t + "+" * 10)
         for v in tag[t]:
             print(v[0])
-
-        print(tag[t])
+    print(tag.get('extractor'))
