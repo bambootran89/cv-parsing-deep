@@ -104,13 +104,13 @@ def tagger_to_pair_slot_value(tagger, org_tokens, params):
         except:
             r[cur_tag] = r.get(cur_tag, []) + [tokens[index_start:index_to + 1]]
 
-    result = set()
+    result = []
     for key in r:
         for item in r[key]:
             if isinstance(item, list):
-                result.add((key, tuple(item)))
+                result.append((key, tuple(item)))
             else:
-                result.add((key, item))
+                result.append((key, item))
 
     return result
 
@@ -179,6 +179,8 @@ def acc_f1(predicts, trues, keys=[]):
     :return:
     """
     result = {}
+    predicts = [set(i) for i in predicts]
+    trues = [set(i) for i in trues]
 
     def make_eval(ps, ts):
         acc_list = []
@@ -218,6 +220,8 @@ def levenshtein_acc_f1(predicts, trues, keys=[], threshold=0.75):
     :return:
     """
     result = {}
+    predicts = [set(i) for i in predicts]
+    trues = [set(i) for i in trues]
 
     def is_equal(set1, set2):
         for item_in_set1 in set1:

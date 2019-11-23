@@ -2,15 +2,55 @@ from hireme.extractors.exp.custom_config import get_params
 import os
 from hireme.extractors.exp.tag_model import TaggerModel
 from hireme.preprocessing_data.ner_data import parsing_to_predict
+from functools import reduce
+
+
+def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'], threshold=3): # threshold for keys should be together
+    blocks = []
+    block = {}
+    end = 0
+
+    for ps in ps_and_slots:
+        k = ps[0][0]
+        p = min(ps[1][1])
+        if len(block) == 0:
+            end = p
+
+        if (k not in block or k not in keys) and p-end<threshold:
+            block[k] = block.get(k,[]) + [ps[0][1]]
+            if k in keys:
+                end = p
+
+        else:
+            if p - end > 0:
+                block['detail'] = text_input[end + 1:p]
+                blocks.append(block)
+                block = {}
+            #start new block
+            block[k] = block.get(k, []) + [ps[0][1]]
+            if k in keys:
+                end = p
+
+    #finis the end block
+
+    if len(text_input[end + 1:])>0:
+        block['detail'] = text_input[end + 1:]
+
+    blocks.append(block)
+    return blocks
 
 
 def get_info_slot(model, input, params):
 
     text_input, loc_input, _ = list(zip(*input))
     sents, loc_sents = parsing_to_predict(text_input, params['sequence_lengths'])
-    #print(sents, loc_sents)
 
-    return model.predict(sents, params, loc=loc_sents)
+    slots, loc_slots =  model.predict(sents, params, loc=loc_sents)
+    slots = reduce(lambda x,y:x+y, slots)
+    loc_slots = reduce(lambda x,y:x+y, loc_slots)
+    ps_and_slots = list(zip(slots, loc_slots))
+
+    return info_extraction(ps_and_slots, text_input)
 
 
 if __name__ == '__main__':
@@ -23,7 +63,6 @@ if __name__ == '__main__':
 
     model = TaggerModel(params)
     examples = [[['Work Experience', [246, 32, 346, 47], 0.9999974],
-                 ['knowledge 06/2019 - Present: ISB Viet Nam Corporation', [113, 61, 486, 74], 0.9315242],
                  ['Therefore, I', [113, 81, 165, 92], 0.9435416],
                  ['Position: Middle Software Engineer', [269, 81, 394, 91], 1.0],
                  ['opportunities ”', [113, 101, 178, 112], 0.9177281],
@@ -59,5 +98,3 @@ if __name__ == '__main__':
                  ['with board model ***65N', [249, 483, 343, 494], 0.99958116]]]
     for input in examples:
         print(get_info_slot(model, input, params))
-
-

@@ -1,0 +1,100 @@
+from hireme.extractors.exp.custom_config import get_params
+import os
+from hireme.extractors.exp.tag_model import TaggerModel
+from hireme.preprocessing_data.ner_data import parsing_to_predict
+from functools import reduce
+
+
+def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'], threshold=3): # threshold for keys should be together
+    blocks = []
+    block = {}
+    end = 0
+
+    for ps in ps_and_slots:
+        k = ps[0][0]
+        p = min(ps[1][1])
+        if len(block) == 0:
+            end = p
+
+        if (k not in block or k not in keys) and p-end<threshold:
+            block[k] = block.get(k,[]) + [ps[0][1]]
+            if k in keys:
+                end = p
+
+        else:
+            if p - end > 0:
+                block['detail'] = text_input[end + 1:p]
+                blocks.append(block)
+                block = {}
+            #start new block
+            block[k] = block.get(k, []) + [ps[0][1]]
+            if k in keys:
+                end = p
+
+    #finis the end block
+
+    if len(text_input[end + 1:])>0:
+        block['detail'] = text_input[end + 1:]
+
+    blocks.append(block)
+    return blocks
+
+
+def get_info_slot(model, input, params):
+
+    text_input, loc_input, _ = list(zip(*input))
+    sents, loc_sents = parsing_to_predict(text_input, params['sequence_lengths'])
+
+    slots, loc_slots =  model.predict(sents, params, loc=loc_sents)
+    slots = reduce(lambda x,y:x+y, slots)
+    loc_slots = reduce(lambda x,y:x+y, loc_slots)
+    ps_and_slots = list(zip(slots, loc_slots))
+
+    return info_extraction(ps_and_slots, text_input)
+
+
+if __name__ == '__main__':
+    params = get_params()
+
+    params.update({
+        'model_path': os.path.join(params['root_dir'],
+                                   os.path.join('data', os.path.join('model', os.path.join('exp', 'models')))),
+    })
+
+    model = TaggerModel(params)
+    examples = [[['Work Experience', [246, 32, 346, 47], 0.9999974],
+                 ['Therefore, I', [113, 81, 165, 92], 0.9435416],
+                 ['Position: Middle Software Engineer', [269, 81, 394, 91], 1.0],
+                 ['opportunities ”', [113, 101, 178, 112], 0.9177281],
+                 ['• Role: - Research Computer Vision applied in Medicine', [288, 95, 483, 105], 1.0],
+                 ['- Train Pneumonia detection with pre-trained CNN, achieve highest AUC within public',[288, 109, 614, 119], 1.0],
+                 ['kernel on Kaggle (as of 07/2019)', [249, 122, 365, 132], 0.99998397],
+                 ['- Customize new format annotation tool', [288, 136, 452, 146], 1.0],
+                 ['- Train object detection model', [288, 149, 419, 160], 1.0],
+                 ['- Integrate AI to Android', [288, 163, 402, 173], 0.99999225],
+                 ['- Develop new algorithm to convert landmark to rectangle', [288, 177, 514, 187], 0.9999999],
+                 ['01/2019 - 06/2019: Inspectorio Viet Nam', [234, 196, 466, 206], 0.99999976],
+                 ['Position: Software Engineer Intern (no contract)', [268, 213, 435, 223], 1.0],
+                 ['• Role: - Research Natural Language Processing', [287, 227, 454, 238], 1.0],
+                 ['- Apply K-means with tf-idf and LDA', [287, 241, 445, 251], 0.9999982],
+                 ['- Research Zero-shot Text Classification with Semantic Knowledge', [287, 254, 546, 265], 0.9999996],
+                 ['06/2017 - 09/2018: Global CyberSoft (Vietnam) JSC', [234, 270, 507, 281], 0.99999154],
+                 ['Position: Bridge Software Engineer (08/2017 - 09/2018)', [268, 288, 463, 298], 0.9999999],
+                 ['• Role: - Analyze system design under end user viewpoint', [287, 302, 487, 312], 1.0],
+                 ['- Manage delivery and specifications', [287, 316, 441, 326], 1.0],
+                 ['- Translate mail and specification received from customer', [287, 330, 512, 340], 0.9999997],
+                 ['- Understand and deliver requirements to engineer', [287, 343, 486, 354], 0.99999624],
+                 ['- Team work with team for status and information sharing', [287, 357, 512, 367], 0.9999886],
+                 ['- Conduct meeting for weekly report', [287, 370, 440, 381], 0.9999996],
+                 ['- Q&A to customer if necessary', [287, 384, 424, 394], 0.999909],
+                 ['Position: Embedded Software Engineer (06/2017 - 07/2017)', [268, 401, 476, 411], 0.9992466],
+                 ['• Role: - Translate and forward mail bi-directionally', [287, 415, 468, 426], 0.9999894],
+                 ['- Conduct weekly meeting', [287, 429, 406, 439], 0.9999997],
+                 ['- Research IT Company board development', [249, 443, 464, 453], 0.9999993],
+                 ['- Coding & testing abstraction layer using UART, I2C with board model ***63N', [249, 456, 592, 467],
+                  0.9999997],
+                 ['- Coding a program using message queue to share data on Real Time Operating System',
+                  [249, 470, 612, 480], 0.9999993],
+                 ['with board model ***65N', [249, 483, 343, 494], 0.99958116]]]
+    for input in examples:
+        print(get_info_slot(model, input, params))

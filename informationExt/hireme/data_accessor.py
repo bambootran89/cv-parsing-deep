@@ -238,5 +238,5 @@ def get_vertex_word2vec(vertex, embedding):
         text = unicodedata.normalize("NFD", vertex.get_text())
     except:
         text = "FUCK"
-    vec, length, (_, _, tok_is_unknown_list) = embedding.encode(text)
+    vec, length, (_, _, tok_is_unknown_list,_) = embedding.encode(text)
     return vec, length, tok_is_unknown_list
