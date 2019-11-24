@@ -34,7 +34,7 @@ if __name__ == '__main__':
              "tag_skill":open('skill.txt', 'w'),
              "tag_exp":open('exp.txt', 'w')}
 
-    for cv in sorted(glob.glob("new_cvs/vietnamese/*/*pdf")):
+    for cv in sorted(glob.glob("new_cvs/*/*/*pdf")):
         print(cv)
         tag = pdf2json((en_graph_model, vn_graph_model),
                        ((en_info_model, en_info_params), ()),
@@ -59,7 +59,3 @@ if __name__ == '__main__':
 
     for key in dict_f:
         dict_f[key].close()
-
-
-
-

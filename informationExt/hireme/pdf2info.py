@@ -7,6 +7,7 @@ from hireme.ocr_layout import pdftotext_converter, pdftohtml_converter
 from hireme.extractors.info.enhance_predict import get_info_slot
 from hireme.extractors.edu.enhance_predict import get_edu_block
 from hireme.extractors.exp.enhance_predict import get_exp_block
+from hireme.accent_vietnamese import counting_accents
 
 OFFSET_SIZE = 17
 
@@ -55,12 +56,13 @@ def extractor(tag, info_model, edu_model, exp_model):
 
 
 # running on power server (local)
-def json2info(graph_model, info_model, edu_model, exp_model, result):
+def json2info(graph_model, info_model, edu_model, exp_model, result, threshold=10):
     en_graph_model, vn_graph_model = graph_model
     en_input_data, en_num_unknown_words = en_graph_model.feed_data(result)
     vn_input_data, vn_num_unknown_words = vn_graph_model.feed_data(result)
-    vn_num_unknown_words =vn_num_unknown_words/1.1
-    if vn_num_unknown_words < en_num_unknown_words:
+    sum_text = " ".join([result[k]['value'] for k in result if k!='name'])
+
+    if vn_num_unknown_words < en_num_unknown_words or counting_accents(sum_text)> threshold:
         print("select vietnamese model", vn_num_unknown_words, en_num_unknown_words)
         vn_tag = vn_graph_model.predict(vn_input_data)
         vn = rules(result, vn_tag)
@@ -71,7 +73,6 @@ def json2info(graph_model, info_model, edu_model, exp_model, result):
             en = rules(result, en_tag)
             en['type'] = 'en'
             if len(en) > len(vn):
-                print("hi there")
                 return extractor(en, info_model, edu_model, exp_model)
         return extractor(vn, info_model, edu_model, exp_model)
     else:
@@ -86,7 +87,6 @@ def json2info(graph_model, info_model, edu_model, exp_model, result):
             vn['type'] = 'vn'
             if len(vn) > len(en):
                 return extractor(vn, info_model, edu_model, exp_model)
-        print("Hi Quynh!")
         return extractor(en, info_model, edu_model, exp_model)
 
 
