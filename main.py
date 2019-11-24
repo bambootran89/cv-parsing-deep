@@ -17,7 +17,7 @@ if __name__ == '__main__':
                                  )
 
     vn_graph_model = VnHiremeModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin", \
-                                 default_vn_embedding_path="embedding/baomoi.window2.vn.model.bin", \
+                                 default_vn_embedding_path="embedding/baomoi.window2.vn.model.magnitude", \
                                  default_model_path="informationExt/hireme/data/vn_grouping_output/export/best_value_exporter",
                                  default_class_path="informationExt/hireme/data/vn_classes_sum.json",
                                  config=VnConfig()
@@ -31,7 +31,7 @@ if __name__ == '__main__':
     tag = pdf2json((en_graph_model, vn_graph_model),
                    ((en_info_model, en_info_params), ()),
                    ((en_edu_model, en_edu_params),()),
-                   ((en_exp_model, en_exp_params),()), "test/CV_1568448752.pdf")
+                   ((en_exp_model, en_exp_params),()), "test/CV_K_TO_N_TR_NG_HU_NH_V_N_H_NG_1570356416.pdf")
 
     print(tag['type'])
     del tag['type']

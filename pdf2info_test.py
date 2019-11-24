@@ -10,11 +10,15 @@ from hireme.extractors.exp.enhance_predict import get_exp_model
 
 if __name__ == '__main__':
 
-    en_graph_model = EnHiremeModel(default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin",                            default_vn_embedding_path = "embedding/baomoi.window2.vn.model.bin",                             default_model_path = "informationExt/hireme/data/en_grouping_output/export/best_value_exporter",
+    en_graph_model = EnHiremeModel(default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin",
+                                   default_vn_embedding_path = "embedding/baomoi.window2.vn.model.magnitude",
+                                   default_model_path = "informationExt/hireme/data/en_grouping_output/export/best_value_exporter",
                                 default_class_path = "informationExt/hireme/data/en_classes_sum.json",
                                 config=EnConfig())
 
-    vn_graph_model = VnHiremeModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin",                             default_vn_embedding_path="embedding/baomoi.window2.vn.model.bin",                             default_model_path="informationExt/hireme/data/vn_grouping_output/export/best_value_exporter",
+    vn_graph_model = VnHiremeModel(default_en_embedding_path="embedding/GoogleNews-vectors-negative300.bin",
+                                   default_vn_embedding_path="embedding/baomoi.window2.vn.model.magnitude",
+                                   default_model_path="informationExt/hireme/data/vn_grouping_output/export/best_value_exporter",
                                 default_class_path="informationExt/hireme/data/vn_classes_sum.json",
                                 config=VnConfig())
 
@@ -30,7 +34,7 @@ if __name__ == '__main__':
              "tag_skill":open('skill.txt', 'w'),
              "tag_exp":open('exp.txt', 'w')}
 
-    for cv in sorted(glob.glob("new_cvs/english/*/*pdf")):
+    for cv in sorted(glob.glob("new_cvs/vietnamese/*/*pdf")):
         print(cv)
         tag = pdf2json((en_graph_model, vn_graph_model),
                        ((en_info_model, en_info_params), ()),

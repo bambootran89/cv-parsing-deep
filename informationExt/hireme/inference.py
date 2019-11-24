@@ -13,15 +13,7 @@ from hireme.config import EnConfig
 tf.logging.set_verbosity(tf.logging.DEBUG)
 parser = argparse.ArgumentParser()
 from embeddings import GloveEmbedding, KazumaCharEmbedding
-
-
-class Singleton(type):
-    _instances = {}
-
-    def __call__(cls, *args, **kwargs):
-        if cls not in cls._instances:
-            cls._instances[cls] = super(Singleton, cls).__call__(*args, **kwargs)
-        return cls._instances[cls]
+from hireme.singleton import Singleton
 
 
 class BaseHiremeModel(object):

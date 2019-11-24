@@ -59,6 +59,7 @@ def json2info(graph_model, info_model, edu_model, exp_model, result):
     en_graph_model, vn_graph_model = graph_model
     en_input_data, en_num_unknown_words = en_graph_model.feed_data(result)
     vn_input_data, vn_num_unknown_words = vn_graph_model.feed_data(result)
+    vn_num_unknown_words =vn_num_unknown_words/1.1
     if vn_num_unknown_words < en_num_unknown_words:
         print("select vietnamese model", vn_num_unknown_words, en_num_unknown_words)
         vn_tag = vn_graph_model.predict(vn_input_data)
@@ -70,6 +71,7 @@ def json2info(graph_model, info_model, edu_model, exp_model, result):
             en = rules(result, en_tag)
             en['type'] = 'en'
             if len(en) > len(vn):
+                print("hi there")
                 return extractor(en, info_model, edu_model, exp_model)
         return extractor(vn, info_model, edu_model, exp_model)
     else:
@@ -84,6 +86,7 @@ def json2info(graph_model, info_model, edu_model, exp_model, result):
             vn['type'] = 'vn'
             if len(vn) > len(en):
                 return extractor(vn, info_model, edu_model, exp_model)
+        print("Hi Quynh!")
         return extractor(en, info_model, edu_model, exp_model)
 
 

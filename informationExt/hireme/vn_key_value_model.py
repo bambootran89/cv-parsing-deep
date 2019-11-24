@@ -97,8 +97,8 @@ flags.DEFINE_integer(
 
 if __name__ == "__main__":
 
-    daiichidataAccessor = DataAccessor(path_list_train=FLAGS.train_dataset, path_list_val=FLAGS.val_dataset, \
-                                       path_list_classes=FLAGS.classes, config=VnConfig())
+    dataAccessor = DataAccessor(path_list_train=FLAGS.train_dataset, path_list_val=FLAGS.val_dataset, \
+                                path_list_classes=FLAGS.classes, config=VnConfig())
 
     oov = None
 
@@ -109,7 +109,7 @@ if __name__ == "__main__":
                             oov=oov,
                             tokenizers=tokenizers)
 
-    trainset, testset, classes_tag = daiichidataAccessor.preprocess(embedding)
+    trainset, testset, classes_tag = dataAccessor.preprocess(embedding)
     import os
     import numpy as np
 

@@ -1,12 +1,43 @@
 #!/usr/bin/env python
 __author__ = 'bamboo'
 from gensim.models import KeyedVectors
-from gensim.parsing.preprocessing import strip_non_alphanum, strip_punctuation, \
-    strip_multiple_whitespaces, split_alphanum, strip_tags, remove_stopwords
+from gensim.parsing.preprocessing import strip_multiple_whitespaces, split_alphanum, strip_tags, remove_stopwords
 import string
 import numpy as np
-
+from hireme.singleton import Singleton
 from nltk.corpus import stopwords
+from pymagnitude import Magnitude
+
+
+class EmbeddingDict(metaclass=Singleton):
+
+    def __init__(self, path, *args, **kwargs):
+        self.vectors = Magnitude(path, *args, **kwargs)
+        self.vector_size = self.vectors.dim
+
+    def __getitem__(self, word):#[:
+        if word in self.vectors:
+            return self.vectors.query(word)
+        else:
+            raise Exception()
+
+
+class OurKeyedVectors(metaclass=Singleton):
+    def __init__(self):
+        self.embeddings = {}
+
+    def load(self, emb):
+        if str(emb) in self.embeddings:
+            return self.embeddings[str(emb)]
+        else:
+            if '.kv' in emb:
+                self.embeddings[str(emb)] = KeyedVectors.load(emb)
+            elif '.bin' in emb:
+                self.embeddings[str(emb)] = KeyedVectors.load_word2vec_format(emb, binary=True)
+            else:
+                self.embeddings[str(emb)] = EmbeddingDict(emb)
+
+            return self.embeddings[str(emb)]
 
 
 class OurWord2Vec():
@@ -22,6 +53,7 @@ class OurWord2Vec():
         else:
             self.set_stop_words = set_stop_words
 
+        our_keyvec = OurKeyedVectors()
         np.random.seed(0)
         self.maxlen = maxlen
         self.tokenizers = tokenizers
@@ -31,10 +63,7 @@ class OurWord2Vec():
             assert len(embeddings) == len(tokenizers)
         for emb in embeddings:
             if not isinstance(emb, tuple):
-                if '.kv' in emb:
-                    self.wvs.append(KeyedVectors.load(emb))
-                else:
-                    self.wvs.append(KeyedVectors.load_word2vec_format(emb, binary=True))
+                self.wvs.append(our_keyvec.load(emb))
             else:
                 self.wvs.append(emb)
         self.method = method

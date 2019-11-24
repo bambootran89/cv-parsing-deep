@@ -7,15 +7,7 @@ import re
 tf.logging.set_verbosity(tf.logging.DEBUG)
 import os
 from embeddings import GloveEmbedding, KazumaCharEmbedding
-
-
-class Singleton(type):
-    _instances = {}
-
-    def __call__(cls, *args, **kwargs):
-        if cls not in cls._instances:
-            cls._instances[cls] = super(Singleton, cls).__call__(*args, **kwargs)
-        return cls._instances[cls]
+from hireme.singleton import Singleton
 
 
 class TaggerModel(metaclass=Singleton):
