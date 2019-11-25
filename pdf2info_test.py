@@ -7,7 +7,7 @@ from hireme.config import VnConfig, EnConfig
 from hireme.extractors.info.enhance_predict import get_info_model
 from hireme.extractors.edu.enhance_predict import get_edu_model
 from hireme.extractors.exp.enhance_predict import get_exp_model
-
+import json 
 if __name__ == '__main__':
 
     en_graph_model = EnHiremeModel(default_en_embedding_path = "embedding/GoogleNews-vectors-negative300.bin",
@@ -45,7 +45,12 @@ if __name__ == '__main__':
             print("+"*10 + t + "+"*10)
             if t=='extractor':
                 for key in tag['extractor']:
-                    print(tag['extractor'][key])
+                    print(json.dumps(
+                        tag['extractor'][key],
+                        sort_keys=True,
+                        indent=4,
+                        separators=(',', ': ')
+                    ))
                 continue
             elif t=='type':
                 continue

@@ -5,7 +5,7 @@ from hireme.preprocessing_data.ner_data import parsing_to_predict
 from functools import reduce
 
 
-def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'], threshold=3): # threshold for keys should be together
+def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'], add_keys = ['skill'] , threshold=3): # threshold for keys should be together
     blocks = []
     block = {}
     end = 0
@@ -21,9 +21,9 @@ def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'
         if len(block) == 0:
             end = p
 
-        if (k not in block or k not in keys) and p-end<threshold:
+        if ((k not in block or k not in keys or (k in keys and p-end<2)) and p-end<threshold) or k in add_keys:
             block[k] = block.get(k,[]) + [ps[0][1]]
-            if k in keys:
+            if k in keys and k not in add_keys:
                 end = p
 
         else:
@@ -36,7 +36,7 @@ def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'
             if k in keys:
                 end = p
 
-    #finis the end block
+    #finish the end block
 
     if len(text_input[end + 1:])>0:
         block['detail'] = text_input[end + 1:]
