@@ -3,6 +3,9 @@ import os
 from hireme.extractors.exp.tag_model import TaggerModel
 from hireme.preprocessing_data.ner_data import parsing_to_predict
 from functools import reduce
+import json
+import copy
+import unicodedata
 
 
 def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'], add_keys = ['skill'] , threshold=3): # threshold for keys should be together
@@ -22,27 +25,71 @@ def info_extraction(ps_and_slots, text_input ,keys = ['year', 'campany', 'title'
             end = p
 
         if ((k not in block or k not in keys or (k in keys and p-end<2)) and p-end<threshold) or k in add_keys:
-            block[k] = block.get(k,[]) + [ps[0][1]]
+            block[k] = block.get(k,[]) + [(ps[0][1], p)]
             if k in keys and k not in add_keys:
                 end = p
 
         else:
             if p - end > 0:
-                block['detail'] = text_input[end + 1:p]
+                block['detail'] = [(text_input[end + 1:p], list(range(end+1,p,1)))]
                 blocks.append(block)
                 block = {}
             #start new block
-            block[k] = block.get(k, []) + [ps[0][1]]
+            block[k] = block.get(k, []) + [(ps[0][1],p)]
             if k in keys:
                 end = p
 
     #finish the end block
 
     if len(text_input[end + 1:])>0:
-        block['detail'] = text_input[end + 1:]
+        block['detail'] = [(text_input[end + 1:], list(range(end+1,len(text_input), 1)))]
 
     blocks.append(block)
+    blocks = add_company_from_year(blocks, text_input)
+    blocks = formating(blocks)
     return blocks
+
+
+def add_company_from_year(blocks, text_input, threshold=0.5):
+    r = []
+    for b in blocks:
+        if 'year' in b and 'campany' not in b:
+            if len(b['year'])>1:
+                print("must considering error here")
+            p = b['year'][0][-1]
+            for i in [p, p+1, p-1]:
+                try:
+                    text = text_input[i]
+                    is_upper = [ch.isupper() for ch in list(text) if not ch.isspace()]
+                    if sum(is_upper)/(len(is_upper)+1e-6)>threshold or\
+                            unicodedata.normalize("NFD", "company").lower() in unicodedata.normalize("NFD", text).lower():
+                        b['campany'] = [(text, i)]
+                        break
+                except:
+                    pass
+        r.append(b)
+    blocks = r
+    r = []
+    for b in blocks:
+        if 'year' not in b and len(r)>0:
+            for k in ['skill', 'detail','title', 'campany']:
+                r[-1][k] = r[-1].get(k,[])+b.get(k,[])
+        else:
+            r.append(b)
+    return r
+
+
+def formating(blocks):
+    r = []
+    for b in blocks:
+        for k in b:
+            if len(b[k])>0:
+                b[k] = list(zip(*b[k]))[0]
+        if len(b)>1:
+            r.append(b)
+    return r
+
+
 
 
 def get_exp_block(model, input, params):
@@ -111,4 +158,10 @@ if __name__ == '__main__':
                  ['with board model ***65N', [249, 483, 343, 494], 0.99958116]]]
 
     for input in examples:
-        print(get_exp_block(model, input, params))
+        r = get_exp_block(model, input, params)
+        print(json.dumps(
+            r,
+            sort_keys=True,
+            indent=4,
+            separators=(',', ': ')
+        ))
