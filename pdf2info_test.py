@@ -4,9 +4,9 @@
 from hireme.inference import EnHiremeModel, VnHiremeModel
 from hireme.config import VnConfig, EnConfig
 
-from hireme.extractors.info.enhance_predict import get_info_model
-from hireme.extractors.edu.enhance_predict import get_edu_model
-from hireme.extractors.exp.enhance_predict import get_exp_model
+from hireme.en_extractors.info.enhance_predict import en_get_info_model
+from hireme.en_extractors.edu.enhance_predict import en_get_edu_model
+from hireme.en_extractors.exp.enhance_predict import en_get_exp_model
 import json
 if __name__ == '__main__':
 
@@ -22,9 +22,9 @@ if __name__ == '__main__':
                                 default_class_path="informationExt/hireme/data/vn_classes_sum.json",
                                 config=VnConfig())
 
-    en_info_model, en_info_params = get_info_model()
-    en_edu_model, en_edu_params = get_edu_model()
-    en_exp_model, en_exp_params = get_exp_model()
+    en_info_model, en_info_params = en_get_info_model()
+    en_edu_model, en_edu_params = en_get_edu_model()
+    en_exp_model, en_exp_params = en_get_exp_model()
 
     import glob
     from hireme.pdf2info import pdf2json

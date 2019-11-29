@@ -4,9 +4,13 @@ __author__ = 'bamboo'
 from hireme.preprocessing_data.textline_converter import get_textline
 from hireme.rules import rules
 from hireme.ocr_layout import pdftotext_converter, pdftohtml_converter
-from hireme.extractors.info.enhance_predict import get_info_slot
-from hireme.extractors.edu.enhance_predict import get_edu_block
-from hireme.extractors.exp.enhance_predict import get_exp_block
+from hireme.en_extractors.info.enhance_predict import en_get_info_slot
+from hireme.en_extractors.edu.enhance_predict import en_get_edu_block
+from hireme.en_extractors.exp.enhance_predict import en_get_exp_block
+from hireme.vn_extractors.info.enhance_predict import vn_get_info_slot
+from hireme.vn_extractors.edu.enhance_predict import vn_get_edu_block
+from hireme.vn_extractors.exp.enhance_predict import vn_get_exp_block
+
 from hireme.accent_vietnamese import counting_accents
 
 OFFSET_SIZE = 17
@@ -41,17 +45,29 @@ def extractor(tag, info_model, edu_model, exp_model):
     en_exp, vn_exp = exp_model
 
     tag['extractor'] = {}
-
-    if tag['type']=='vn':
-        return tag
-    else:
-        for t in tag:
-            if t=='tag_info':
-                tag['extractor']['info'] = get_info_slot(en_info[0], tag[t], en_info[1])
-            elif t=='tag_edu':
-                tag['extractor']['edu'] = get_edu_block(en_edu[0], tag[t], en_edu[1])
-            elif t=='tag_exp':
-                tag['extractor']['exp'] = get_exp_block(en_exp[0], tag[t], en_exp[1])
+    try:
+        if tag['type']=='vn':
+            for t in tag:
+                if len(tag[t])==0:
+                    continue
+                if t == 'tag_info':
+                    tag['extractor']['info'] = vn_get_info_slot(vn_info[0], tag[t], vn_info[1])
+                elif t == 'tag_edu':
+                    tag['extractor']['edu'] = vn_get_edu_block(vn_edu[0], tag[t], vn_edu[1])
+                elif t == 'tag_exp':
+                    tag['extractor']['exp'] = vn_get_exp_block(vn_exp[0], tag[t], vn_exp[1])
+        else:
+            for t in tag:
+                if len(tag[t])==0:
+                    continue
+                if t=='tag_info':
+                    tag['extractor']['info'] = en_get_info_slot(en_info[0], tag[t], en_info[1])
+                elif t=='tag_edu':
+                    tag['extractor']['edu'] = en_get_edu_block(en_edu[0], tag[t], en_edu[1])
+                elif t=='tag_exp':
+                    tag['extractor']['exp'] = en_get_exp_block(en_exp[0], tag[t], en_exp[1])
+    except:
+        pass
     return tag
 
 

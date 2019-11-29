@@ -2,10 +2,12 @@ from hireme.pdf2info import pdf2json
 
 from hireme.inference import EnHiremeModel, VnHiremeModel
 from hireme.config import VnConfig, EnConfig
-from hireme.extractors.info.enhance_predict import get_info_model
-from hireme.extractors.edu.enhance_predict import get_edu_model
-from hireme.extractors.exp.enhance_predict import get_exp_model
-
+from hireme.en_extractors.info.enhance_predict import en_get_info_model
+from hireme.en_extractors.edu.enhance_predict import en_get_edu_model
+from hireme.en_extractors.exp.enhance_predict import en_get_exp_model
+from hireme.vn_extractors.info.enhance_predict import vn_get_info_model
+from hireme.vn_extractors.edu.enhance_predict import vn_get_edu_model
+from hireme.vn_extractors.exp.enhance_predict import vn_get_exp_model
 
 if __name__ == '__main__':
 
@@ -23,15 +25,22 @@ if __name__ == '__main__':
                                  config=VnConfig()
                                  )
 
-    en_info_model, en_info_params = get_info_model()
-    en_edu_model, en_edu_params = get_edu_model()
-    en_exp_model, en_exp_params = get_exp_model()
+    en_info_model, en_info_params = en_get_info_model()
+    en_edu_model, en_edu_params = en_get_edu_model()
+    en_exp_model, en_exp_params = en_get_exp_model()
+    vn_info_model, vn_info_params = vn_get_info_model()
+    vn_edu_model, vn_edu_params = vn_get_edu_model()
+    vn_exp_model, vn_exp_params = vn_get_exp_model()
 
+    # config for vietnamese embedding
+    vn_info_params['vn_embedding'] = "/home/cuongth/cv-parsing-deep/embedding/baomoi.window2.vn.model.magnitude"
+    vn_edu_params['vn_embedding'] = "/home/cuongth/cv-parsing-deep/embedding/baomoi.window2.vn.model.magnitude"
+    vn_exp_params['vn_embedding'] = "/home/cuongth/cv-parsing-deep/embedding/baomoi.window2.vn.model.magnitude"
 
     tag = pdf2json((en_graph_model, vn_graph_model),
-                   ((en_info_model, en_info_params), ()),
-                   ((en_edu_model, en_edu_params),()),
-                   ((en_exp_model, en_exp_params),()), "test/CV_K_TO_N_TR_NG_HU_NH_V_N_H_NG_1570356416.pdf")
+                   ((en_info_model, en_info_params), (vn_info_model, vn_info_params)),
+                   ((en_edu_model, en_edu_params),(vn_edu_model, vn_edu_params)),
+                   ((en_exp_model, en_exp_params),(vn_exp_model, vn_exp_params)), "test/CV_K_TO_N_TR_NG_HU_NH_V_N_H_NG_1570356416.pdf")
 
     print(tag['type'])
     del tag['type']
