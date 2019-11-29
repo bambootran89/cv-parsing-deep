@@ -1,22 +1,59 @@
 #!/usr/bin/env python
 __author__ = 'bamboo'
 from gensim.models import KeyedVectors
-from gensim.parsing.preprocessing import strip_non_alphanum, strip_punctuation, \
-    strip_multiple_whitespaces, split_alphanum, strip_tags, remove_stopwords
-import gensim
+from gensim.parsing.preprocessing import strip_multiple_whitespaces, split_alphanum, strip_tags, remove_stopwords
+import string
 import numpy as np
-
+from hireme.singleton import Singleton
 from nltk.corpus import stopwords
-set_stop_words = set(stopwords.words('english'))
+from pymagnitude import Magnitude
+
+
+class EmbeddingDict(metaclass=Singleton):
+
+    def __init__(self, path, *args, **kwargs):
+        self.vectors = Magnitude(path, *args, **kwargs)
+        self.vector_size = self.vectors.dim
+
+    def __getitem__(self, word):#[:
+        if word in self.vectors:
+            return self.vectors.query(word)
+        else:
+            raise Exception()
+
+
+class OurKeyedVectors(metaclass=Singleton):
+    def __init__(self):
+        self.embeddings = {}
+
+    def load(self, emb):
+        if str(emb) in self.embeddings:
+            return self.embeddings[str(emb)]
+        else:
+            if '.kv' in emb:
+                self.embeddings[str(emb)] = KeyedVectors.load(emb)
+            elif '.bin' in emb:
+                self.embeddings[str(emb)] = KeyedVectors.load_word2vec_format(emb, binary=True)
+            else:
+                self.embeddings[str(emb)] = EmbeddingDict(emb)
+
+            return self.embeddings[str(emb)]
 
 
 class OurWord2Vec():
-    def __init__(self, embeddings, maxlen, method='concat', oov=None, tokenizers=None):
+    def __init__(self, embeddings, maxlen, method='concat', oov=None, tokenizers=None, params=None, set_stop_words = None):
         '''
         Preprocessor class to do cleaning, tokenization, embeddings of a sentence
         :param wv_path: str: path to keyvectors file
         :param maxlen: int: max length of a sentence
         '''
+        self.params= params
+        if set_stop_words is None:
+            self.set_stop_words = set(stopwords.words('english'))
+        else:
+            self.set_stop_words = set_stop_words
+
+        our_keyvec = OurKeyedVectors()
         np.random.seed(0)
         self.maxlen = maxlen
         self.tokenizers = tokenizers
@@ -26,10 +63,7 @@ class OurWord2Vec():
             assert len(embeddings) == len(tokenizers)
         for emb in embeddings:
             if not isinstance(emb, tuple):
-                if '.kv' in emb:
-                    self.wvs.append(KeyedVectors.load(emb))
-                else:
-                    self.wvs.append(KeyedVectors.load_word2vec_format(emb, binary=True))
+                self.wvs.append(our_keyvec.load(emb))
             else:
                 self.wvs.append(emb)
         self.method = method
@@ -92,18 +126,21 @@ class OurWord2Vec():
         :param funcs: list: list of  cleaning function to use
         :return: str: processed text
         '''
+        if self.params is not None:
+            return text
         for func in funcs:
             text = func(text)
         text = text.strip().lower()
         return text
 
-    def tokenize(self, text):
+    def tokenize(self, text, loc=None):
         '''
         Tokenize the text
         :param text: str
         :return: str: tokenized text
         '''
         tokens_list = []
+        loc_tokens_list = []
         if self.tokenizers is not None:
             for tok in self.tokenizers:
                 if tok is None:
@@ -115,21 +152,32 @@ class OurWord2Vec():
                 stopwords_tokens = self.fix_token(tokens)
                 tokens = []
                 for w in stopwords_tokens:
-                    if w not in set_stop_words:
+                    if w not in self.set_stop_words:
                         tokens.append(w)
                 tokens_list.append(list(tokens)[:self.maxlen-2])
+                if loc:
+                    loc_tokens_list.append(loc[:self.maxlen-1])
+
+
         else:
             for _ in range(len(self.wvs)):
                 tokens = text.strip(" ")
                 stopwords_tokens = self.fix_token(tokens)
                 tokens = []
                 for w in stopwords_tokens:
-                    if w not in set_stop_words:
+                    if w not in self.set_stop_words:
                         tokens.append(w)
                 tokens_list.append(tokens[:self.maxlen-2])
-        return tokens_list
+                if loc:
+                    loc_tokens_list.append(loc[:self.maxlen-1])
+        if loc:
+            return tokens_list, loc_tokens_list
+        else:
+            return tokens_list
 
     def fix_token(self, tokens):
+        if self.params is not None:
+            return tokens
         fixed_tokens = []
         for tok in tokens:
             if 'mail' in tok or 'thi' in tok or 'thị' in tok:
@@ -205,14 +253,21 @@ class OurWord2Vec():
                     tok_emb = self.UNK[self.wvs[at][1] * at: self.wvs[at][1] * (at + 1)]
         return tok_emb, is_unknown
 
-    def encode(self, text):
+    def encode(self, text, loc=None, drop_text=0.0):
         '''
         Encode a raw sentence into its embedded representation
         :param text: str: raw text
         :return: numpy array: a tensor of shape (maxlen, emb_dim)
         '''
         text = self.preprocess(text)
-        tokens_list = list(self.tokenize(text))
+
+        tokens = list(self.tokenize(text, loc=loc))
+        loc_tokens_list = None
+        if loc is not None:
+            tokens_list, loc_tokens_list = tokens
+        else:
+            tokens_list = tokens
+
         sum_tok_is_unknow_list = []
         if self.method =='merged':
             save_i = 0
@@ -222,6 +277,8 @@ class OurWord2Vec():
             for i in range(len(tokens_list)):
                 if len(tokens_list[i]) == 0:
                     tokens_list[i] = ["FUCK"]
+                    if loc is not None:
+                        loc_tokens_list[i] = [-1000]
                 tok_embs, tok_is_unknow_list = list(zip(*[self.embed(token, i) for token in tokens_list[i]]))
                 sum_tok_is_unknow_list+=tok_is_unknow_list
                 tok_embs_list.append(tok_embs)
@@ -233,13 +290,15 @@ class OurWord2Vec():
             pad_length = self.maxlen - 2 - len(tokens_list[save_i])
             tok_embs = [self.SOS] + list(tok_embs) + [self.EOS] + [self.PAD] * pad_length
             tok_embs = np.array(tok_embs)
-            return tok_embs, len(tokens_list[save_i]) + 2, (save_i, tokens_list, sum_tok_is_unknow_list)
+            return tok_embs, len(tokens_list[save_i]) + 2, (save_i, tokens_list, sum_tok_is_unknow_list, loc_tokens_list)
         else:
             tok_embs_list = []
 
             for i in range(len(tokens_list)):
                 if len(tokens_list[i]) == 0:
                     tokens_list[i] = ["FUCK"]
+                    if loc is not None:
+                        loc_tokens_list[i] = [-1000]
                 tok_embs, tok_is_unknow_list = list(zip(*[self.embed(token, i) for token in tokens_list[i]]))
                 sum_tok_is_unknow_list += tok_is_unknow_list
                 tok_embs = np.array(tok_embs)
@@ -249,39 +308,93 @@ class OurWord2Vec():
             tok_embs = np.concatenate(tok_embs_list, axis=1)
             tok_embs = [self.SOS] + list(tok_embs) + [self.EOS] + [self.PAD] * pad_length
             tok_embs = np.array(tok_embs)
-            return tok_embs, max_len_token + 2, (None, tokens_list, sum_tok_is_unknow_list)
+            return tok_embs, max_len_token + 2, (None, tokens_list, sum_tok_is_unknow_list, loc_tokens_list)
+
+    def tagger_label_convertor(self, input_slots,seq=[]):  # done
+        """
+        :param params:
+        :param input_slots: input_slots
+        :return: return iob tagger
+        """
+        import numpy as np
+        params = self.params
+        assert ('sequence_lengths' in params and 'iob_to_id' in params)
+        labels = np.ones(params['sequence_lengths']) * params['iob_to_id']["O"]
+
+        for slot in input_slots:
+            if 'EOS' in seq[slot["start"]:slot["exclusive_end"]]:
+                print("DEBUGING: ",slot['slot'] ,seq[slot["start"]:slot["exclusive_end"]], seq, slot["start"], slot["exclusive_end"])
+
+        for slot in input_slots:
+            start = slot['start']
+            if start >= params['sequence_lengths']:
+                continue
+            end = min([slot['exclusive_end'], params['sequence_lengths']])
+            s = slot['slot']
+            labels[start] = params['iob_to_id']["B-%s" % s]
+            for inside in range(start + 1, end, 1):
+                labels[inside] = params['iob_to_id']["I-%s" % s]
+
+
+        r = np.array(labels)
+        return r
+
+
+import unicodedata
+class char2Vec():
+    def __init__(self, params):
+        self.params = params
+        self.maxlen = params['sequence_lengths']
+        self.number = '0123456789'
+        self.alphabet_lower = string.ascii_lowercase
+        self.alphabet_upper = (string.ascii_lowercase).upper()
+        self.specials = '$@ |.-/'
+        self.emb_dim = len(self.number ) + len(self.alphabet_lower) + 1 + len(self.specials)
+        np.random.seed(0)
+        self.EOS = np.random.rand(self.emb_dim, ) * 0.01
+        self.PAD = np.zeros(self.emb_dim, )
+
+    def tokenize(self, text):
+        return list(text)
+
+    def encode(self, strng, drop_text=0.1):
+        strng = unicodedata.normalize("NFD", strng)
+        vectors = []
+        seq = self.tokenize(strng)
+        for char in seq:
+            num_vec = [0 if c != char else 1 for c in self.number]
+            alph_vec = [0 if c != char else 1 for c in self.alphabet_lower]
+            upper_vec = [1.0 if char in self.alphabet_upper else 0.0]
+            spec_vec = [0 if c != char else 1 for c in self.specials]
+            vectors.append(upper_vec+num_vec+alph_vec+spec_vec)
+        vectors = vectors[:self.maxlen-1] + [self.EOS]
+        vectors = vectors + [self.PAD]*(max(0, self.maxlen - len(vectors)))
+        return np.array(vectors), seq[:self.maxlen-1]+['#']
+
+    def tagger_label_convertor(self, input_slots):  # done
+        """
+        :param params:
+        :param input_slots: input_slots
+        :return: return iob tagger
+        """
+        import numpy as np
+        params = self.params
+        assert ('sequence_lengths' in params and 'iob_to_id' in params)
+        labels = np.ones(params['sequence_lengths']) * params['iob_to_id']["O"]
+        for slot in input_slots:
+            start = slot['start']
+            if start >= params['sequence_lengths']:
+                continue
+            end = min([slot['exclusive_end'], params['sequence_lengths']])
+            s = slot['slot']
+            labels[start] = params['iob_to_id']["B-%s" % s]
+            for inside in range(start + 1, end, 1):
+                labels[inside] = params['iob_to_id']["I-%s" % s]
+
+        r = np.array(labels)
+        return r
 
 
 if __name__ == "__main__":
-    #embeddings = ['../../embedding/GoogleNews-vectors-negative300.bin']
-    oov = None
-    from embeddings import GloveEmbedding, KazumaCharEmbedding
-    tokenizers = [None, None]
-    embeddings = ['../../embedding/GoogleNews-vectors-negative300.bin', (KazumaCharEmbedding(), 100)]
-    import json
-
-    f = "data/en_dataset_train_sum.json"
-    with open(f) as data_file:
-        try:
-            dataset = json.load(data_file)
-        except:
-            print(f)
-    dict_label_value = {}
-    for case in dataset:
-        name = case['name'].split("/")[-1]
-        for key in case:
-            if key == 'name' or 'line' not in key:
-                continue
-            l = case[key]['tag']
-            if l != 'None':
-                dict_label_value[l] = dict_label_value.get(l, []) + [case[key]['value']]
-
-    preprocessor = OurWord2Vec(embeddings, 20, method='concat', oov=oov, tokenizers=tokenizers)
-    for key in dict_label_value:
-        for text in dict_label_value[key]:
-            tok_embs,_,(_, sum_tok_embs, sum_tok_is_unknow_list) = preprocessor.encode(text)
-            #if sum(sum_tok_is_unknow_list)>0:
-            #    print(text, sum_tok_embs, sum_tok_is_unknow_list)
-            if tok_embs.shape[0]!=20:
-                print("ERROR: ", tok_embs.shape)
-                # if sum(sum_tok_is_unknow_list)>0:
+    emb = char2Vec({'sequence_lengths':300})
+    print(emb.encode("Tran Huu Cuong"))

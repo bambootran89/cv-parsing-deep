@@ -1,5 +1,5 @@
 __author__ = 'bamboo'
-from hireme.model.graph_utils import Graph
+from hireme.grouping.graph_utils import Graph
 import tensorflow as tf
 import numpy as np
 import json
@@ -56,7 +56,7 @@ class DataAccessor(object):
 
         with open(self.datasets["classes"]) as f:
             data = json.load(f)
-            self.tags = data['tags']
+            self.tags = data['info']
 
     def preprocess(self, embedding):
         """ Function to preprocess dataset/input into a standard that algorithm can process
@@ -170,7 +170,7 @@ class InputDataAccessor(object):
         """
         with open(class_path) as f:
             data = json.load(f)
-            self.tags = data['tags']
+            self.tags = data['info']
 
     def preprocess(self, embedding, json_input):
         """ Function to preprocess dataset/input into a standard that algorithm can process
@@ -238,5 +238,5 @@ def get_vertex_word2vec(vertex, embedding):
         text = unicodedata.normalize("NFD", vertex.get_text())
     except:
         text = "FUCK"
-    vec, length, (_, _, tok_is_unknown_list) = embedding.encode(text)
+    vec, length, (_, _, tok_is_unknown_list,_) = embedding.encode(text)
     return vec, length, tok_is_unknown_list

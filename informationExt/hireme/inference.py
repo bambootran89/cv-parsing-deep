@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 __author__ = 'bamboo'
 import tensorflow as tf
-from hireme.model.graph_cnn import get_key_value_model
+from hireme.grouping.graph_cnn import get_key_value_model
 from hireme.data_accessor import InputDataAccessor
 import os
 import numpy as np
@@ -13,15 +13,7 @@ from hireme.config import EnConfig
 tf.logging.set_verbosity(tf.logging.DEBUG)
 parser = argparse.ArgumentParser()
 from embeddings import GloveEmbedding, KazumaCharEmbedding
-
-
-class Singleton(type):
-    _instances = {}
-
-    def __call__(cls, *args, **kwargs):
-        if cls not in cls._instances:
-            cls._instances[cls] = super(Singleton, cls).__call__(*args, **kwargs)
-        return cls._instances[cls]
+from hireme.singleton import Singleton
 
 
 class BaseHiremeModel(object):
@@ -80,7 +72,7 @@ class BaseHiremeModel(object):
 
     def load_model(self):
         """
-        Load model
+        Load grouping
         :return: None
         """
 

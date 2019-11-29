@@ -11,7 +11,7 @@ class MdPath(dict):
     def __init__(self, model_root=None, config_root=None, data_root=None):
 
         """
-        :param model_root: path of model dict
+        :param model_root: path of grouping dict
         :param config_root: path of config dict
         :param data_root: path od embedding dict
         """
@@ -62,7 +62,7 @@ class MdPath(dict):
                 'O': original,
                 'R': root path,
                 'C': config path,
-                'M': model path,
+                'M': grouping path,
                 'D': embedding path
         :return:
         """

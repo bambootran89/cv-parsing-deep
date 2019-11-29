@@ -23,7 +23,7 @@ class VnConfig:
     name_cache = 'vn_cache/'
     default_model_path = "vn_weights"
     default_class_path = "vn_weights/vn_classes_sum.json"
-    default_vn_embedding_path = 'embedding/baomoi.window2.vn.model.bin'
+    default_vn_embedding_path = 'embedding/baomoi.window2.vn.model.magnitude'
     default_num_feature_path = "vn_weights/num_feature.npy"
     threshold_confidence_score = 0.0
     mode_debug = False

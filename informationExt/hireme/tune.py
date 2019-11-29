@@ -52,7 +52,7 @@ class BestExporter(tf.estimator.BestExporter):
         if self._best_eval_result is None or \
                 self._compare_fn(self._best_eval_result, eval_result):
             logging.info(
-                'Exporting a better model ({} instead of {})...'.format(
+                'Exporting a better grouping ({} instead of {})...'.format(
                     eval_result, self._best_eval_result))
 
             result = self._saved_model_exporter.export(
@@ -70,13 +70,13 @@ class BestExporter(tf.estimator.BestExporter):
 
             ckpt = tf.train.get_checkpoint_state(checkpoint_dir=export_path)
 
-            for f in glob.glob("%s/model.ckpt*" % export_path):
+            for f in glob.glob("%s/grouping.ckpt*" % export_path):
                 if ckpt.model_checkpoint_path not in f:
                     os.remove(f)
             return result
         else:
             logging.info(
-                'Keeping the current best model ({} instead of {}).'.format(
+                'Keeping the current best grouping ({} instead of {}).'.format(
                     self._best_eval_result, eval_result))
 
 

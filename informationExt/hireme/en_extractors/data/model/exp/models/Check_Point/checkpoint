@@ -1,0 +1,2 @@
+model_checkpoint_path: "model_the_end.ckpt-4800"
+all_model_checkpoint_paths: "model_the_end.ckpt-4800"

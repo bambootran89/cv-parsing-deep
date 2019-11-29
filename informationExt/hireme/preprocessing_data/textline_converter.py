@@ -5,6 +5,7 @@ import json, re
 import glob
 from pdfrw import PdfReader
 from hireme.preprocessing_data.convert_boxes_textline import find_boxes, get_tag
+from hireme.preprocessing_data.cvat import create_all_boxes
 normal_x = 650
 normal_y = 850
 OFFSET_SIZE = 17
@@ -59,11 +60,17 @@ def get_textline(a_l, page_size, pass_result={}, offset=0, count=0, drop_thresho
     return pass_result, off, count, tag_classes
 
 
-def create_standard_data(source_dir):
+def create_standard_data(source_dir, aboxes=None):
     l_result = []
     tag_classes = []
     json_fs = glob.glob(source_dir + "/*json")
+    accept_json_files = set()
+    if aboxes is not None:
+        accept_json_files = set(["%s.json" % (f.split("page_")[0]) for f in aboxes.keys()])
+
     for f in json_fs:
+        if (f.split("/")[-1] not in accept_json_files) and (aboxes is not None):
+            continue
         with open(f) as data_file:
             try:
                 data = json.load(data_file)
@@ -83,7 +90,11 @@ def create_standard_data(source_dir):
             is_accept = True
 
             for p in sorted(data.keys()):
-                boxes = find_boxes(re.sub(".json", "%s.xml" % p, f))
+                if aboxes is None:
+                    boxes = find_boxes(re.sub(".json", "%s.xml" % p, f))
+                else:
+                    boxes = aboxes.get(re.sub(".json", "%s.jpeg" % p, f).split("/")[-1], [(),[]])[-1]
+
                 p_result = get_textline(data[p], page_size[p], result, offset, count, boxes=boxes, name=f)
                 result, offset, count, t_classes = p_result
                 tag_classes += t_classes
