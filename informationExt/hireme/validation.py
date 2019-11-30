@@ -24,22 +24,29 @@ def date_parsing(value, end=None):
             pass
 
     if isinstance(start_date, tuple):
-        start_date = start_date[0].strftime("%m/%d/%Y")
+        start_date = start_date[0].strftime("%d/%m/%Y")
     if isinstance(end_date, tuple):
-        end_date = end_date[0].strftime("%m/%d/%Y")
+        end_date = end_date[0].strftime("%d/%m/%Y")
 
     value = unicodedata.normalize("NFD", " ".join(value).lower())
     if len(re.findall('present|now|hiện tại', value)) > 0:
         if end_date == start_date and start_date != "":
             if end is None:
-                end_date = datetime.now().strftime("%m/%d/%Y")
+                end_date = datetime.now().strftime("%d/%m/%Y")
             else:
-                end_date = end.strftime("%m/%d/%Y")
+                end_date = end.strftime("%d/%m/%Y")
 
     if start_date == end_date:
         end_date = ""
 
-    return start_date, end_date
+    if start_date !="":
+        if end_date=="":
+            return [start_date]
+        else:
+            return ["%s-%s" % (start_date,end_date)]
+
+    else:
+        return []
 
 
 if __name__ == '__main__':

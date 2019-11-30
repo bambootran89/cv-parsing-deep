@@ -3,6 +3,11 @@ import os
 from hireme.en_extractors.info.tag_model import TaggerModel
 from hireme.preprocessing_data.ner_data import parsing_to_predict
 from functools import reduce
+from hireme.validation import date_parsing
+
+val_func = {
+    'dob':lambda x: date_parsing(x),
+}
 
 
 def info_extraction(ps_and_slots, text_input ,keys = [], threshold=3): # threshold for keys should be together
@@ -16,10 +21,10 @@ def info_extraction(ps_and_slots, text_input ,keys = [], threshold=3): # thresho
             p = min(p)
 
         key = ps[0][0]
-        if p -pre>threshold:
-            info[key] = [ps[0][1]]
+        if p - pre>threshold:
+            info[key] = val_func.get(key, lambda x:[x])(ps[0][1])
         else:
-            info[key] = info.get(key, []) + [ps[0][1]]
+            info[key] = info.get(key, []) + val_func.get(key, lambda x:[x])(ps[0][1])
         pre = p
 
     return info

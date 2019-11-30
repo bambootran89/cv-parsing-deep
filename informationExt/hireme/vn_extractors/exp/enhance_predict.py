@@ -7,6 +7,12 @@ import json
 import copy
 import unicodedata
 
+from hireme.validation import date_parsing
+
+val_func = {
+    'year':lambda x: date_parsing(x),
+}
+
 
 def info_extraction(ps_and_slots, text_input, keys=['year', 'campany', 'title'], add_keys=['skill'],
                     threshold=3):  # threshold for keys should be together
@@ -26,7 +32,12 @@ def info_extraction(ps_and_slots, text_input, keys=['year', 'campany', 'title'],
             end = p
 
         if ((k not in block or k not in keys or (k in keys and p - end < 2)) and p - end < threshold) or k in add_keys:
-            block[k] = block.get(k, []) + [(ps[0][1], p)]
+            v_ps_0_1 = val_func.get(k, lambda x:[x])(ps[0][1])
+            if len(v_ps_0_1)==0:
+                pass
+            else:
+                block[k] = block.get(k, []) + [(v_ps_0_1[0], p)]
+
             if k in keys and k not in add_keys:
                 end = p
 
@@ -36,7 +47,11 @@ def info_extraction(ps_and_slots, text_input, keys=['year', 'campany', 'title'],
                 blocks.append(block)
                 block = {}
             # start new block
-            block[k] = block.get(k, []) + [(ps[0][1], p)]
+            v_ps_0_1 = val_func.get(k, lambda x: [x])(ps[0][1])
+            if len(v_ps_0_1)==0:
+                pass
+            else:
+                block[k] = block.get(k, []) + [(v_ps_0_1[0], p)]
             if k in keys:
                 end = p
 
