@@ -40,7 +40,7 @@ if __name__ == '__main__':
     tag = pdf2json((en_graph_model, vn_graph_model),
                    ((en_info_model, en_info_params), (vn_info_model, vn_info_params)),
                    ((en_edu_model, en_edu_params),(vn_edu_model, vn_edu_params)),
-                   ((en_exp_model, en_exp_params),(vn_exp_model, vn_exp_params)), "test/CV_K_TO_N_TR_NG_HU_NH_V_N_H_NG_1570356416.pdf")
+                   ((en_exp_model, en_exp_params),(vn_exp_model, vn_exp_params)), "test/DIGITAL_MARKETING_MANAGER_1574910210.pdf")
 
     print(tag['type'])
     del tag['type']
