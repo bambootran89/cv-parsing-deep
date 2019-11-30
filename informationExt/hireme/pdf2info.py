@@ -45,29 +45,28 @@ def extractor(tag, info_model, edu_model, exp_model):
     en_exp, vn_exp = exp_model
 
     tag['extractor'] = {}
-    try:
-        if tag['type']=='vn':
-            for t in tag:
-                if len(tag[t])==0:
-                    continue
-                if t == 'tag_info':
-                    tag['extractor']['info'] = vn_get_info_slot(vn_info[0], tag[t], vn_info[1])
-                elif t == 'tag_edu':
-                    tag['extractor']['edu'] = vn_get_edu_block(vn_edu[0], tag[t], vn_edu[1])
-                elif t == 'tag_exp':
-                    tag['extractor']['exp'] = vn_get_exp_block(vn_exp[0], tag[t], vn_exp[1])
-        else:
-            for t in tag:
-                if len(tag[t])==0:
-                    continue
-                if t=='tag_info':
-                    tag['extractor']['info'] = en_get_info_slot(en_info[0], tag[t], en_info[1])
-                elif t=='tag_edu':
-                    tag['extractor']['edu'] = en_get_edu_block(en_edu[0], tag[t], en_edu[1])
-                elif t=='tag_exp':
-                    tag['extractor']['exp'] = en_get_exp_block(en_exp[0], tag[t], en_exp[1])
-    except:
-        pass
+
+    if tag['type'] == 'vn':
+        for t in tag:
+            if len(tag[t]) == 0:
+                continue
+            if t == 'tag_info':
+                tag['extractor']['info'] = vn_get_info_slot(vn_info[0], tag[t], vn_info[1])
+            elif t == 'tag_edu':
+                tag['extractor']['edu'] = vn_get_edu_block(vn_edu[0], tag[t], vn_edu[1])
+            elif t == 'tag_exp':
+                tag['extractor']['exp'] = vn_get_exp_block(vn_exp[0], tag[t], vn_exp[1])
+    else:
+        for t in tag:
+            if len(tag[t]) == 0:
+                continue
+            if t == 'tag_info':
+                tag['extractor']['info'] = en_get_info_slot(en_info[0], tag[t], en_info[1])
+            elif t == 'tag_edu':
+                tag['extractor']['edu'] = en_get_edu_block(en_edu[0], tag[t], en_edu[1])
+            elif t == 'tag_exp':
+                tag['extractor']['exp'] = en_get_exp_block(en_exp[0], tag[t], en_exp[1])
+
     return tag
 
 

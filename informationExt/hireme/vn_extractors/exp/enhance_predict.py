@@ -4,13 +4,14 @@ from hireme.vn_extractors.exp.tag_model import TaggerModel
 from hireme.preprocessing_data.ner_data import parsing_to_predict
 from functools import reduce
 import json
-import copy
 import unicodedata
+import re
 
 from hireme.validation import date_parsing
 
 val_func = {
-    'year':lambda x: date_parsing(x),
+    'year': lambda x: date_parsing(x),
+    'campany': lambda x: [] if len(x)<3 else [x],
 }
 
 
@@ -32,8 +33,8 @@ def info_extraction(ps_and_slots, text_input, keys=['year', 'campany', 'title'],
             end = p
 
         if ((k not in block or k not in keys or (k in keys and p - end < 2)) and p - end < threshold) or k in add_keys:
-            v_ps_0_1 = val_func.get(k, lambda x:[x])(ps[0][1])
-            if len(v_ps_0_1)==0:
+            v_ps_0_1 = val_func.get(k, lambda x: [x])(ps[0][1])
+            if len(v_ps_0_1) == 0:
                 pass
             else:
                 block[k] = block.get(k, []) + [(v_ps_0_1[0], p)]
@@ -93,21 +94,57 @@ def add_company_from_year(blocks, text_input, threshold=0.6):
                             else:
                                 b['campany'] = [(text, i)]+b['campany']
 
+                        if len(b['campany']) > 3:
+                            b['campany'] = []
                         break
+
+
                     if unicodedata.normalize("NFD", "company").lower() in unicodedata.normalize("NFD",text).lower():
                         b['campany'] = [(text, i)]
                         break
                 except:
                     pass
+
+            if 'campany' not in b and 'title' in b:
+                #check mixing up and low case for all
+                for title, i in b['title']:
+                    up = []
+                    low = []
+                    for word in title.split(" "):
+                        if word==str(word).upper() and len(re.findall("[a-zA-z]",word))>0:
+                            up.append(word)
+                        else:
+                            low.append(word)
+                    if len(up)>0 and len(low)>0:
+                        b['campany'] = b.get('campany',[]) + [(" ".join(up), i)]
+
         r.append(b)
     blocks = r
     r = []
+
+    def should_merge(b, r):
+        result = ('year' not in b and len(r) > 0) or \
+                ('year' in b and len(r) > 0
+                 and ('campany' not in b or len(b['campany']) == 0)
+                 and 'year' not in r[-1])
+        if not result:
+            if len(r)>0 and len(r[-1].get('detail',[]))<=2 and len(b.get('campany',[]))==0 and 'year' in b:
+                result = True
+        return result
+
     for b in blocks:
-        if 'year' not in b and len(r) > 0:
-            for k in ['skill', 'detail', 'title', 'campany']:
+
+        if should_merge(b, r):
+            for k in ['year','skill', 'detail', 'title', 'campany']:
                 r[-1][k] = r[-1].get(k, []) + b.get(k, [])
         else:
             r.append(b)
+
+        if 'campany' not in b and 'year' in b:
+            for _, i in b['year']:
+                b['campany'] = b.get("campany",[]) + [(date_parsing(text_input[i], get_text=True),i)]
+
+
 
     return r
 
@@ -171,8 +208,7 @@ if __name__ == '__main__':
 
     model, params = vn_get_exp_model()
 
-    examples = [[]]
-
+    examples = []
     for input in examples:
         r = vn_get_exp_block(model, input, params)
         print(json.dumps(

@@ -8,6 +8,7 @@ from hireme.en_extractors.exp.enhance_predict import en_get_exp_model
 from hireme.vn_extractors.info.enhance_predict import vn_get_info_model
 from hireme.vn_extractors.edu.enhance_predict import vn_get_edu_model
 from hireme.vn_extractors.exp.enhance_predict import vn_get_exp_model
+import json
 
 if __name__ == '__main__':
 
@@ -40,7 +41,8 @@ if __name__ == '__main__':
     tag = pdf2json((en_graph_model, vn_graph_model),
                    ((en_info_model, en_info_params), (vn_info_model, vn_info_params)),
                    ((en_edu_model, en_edu_params),(vn_edu_model, vn_edu_params)),
-                   ((en_exp_model, en_exp_params),(vn_exp_model, vn_exp_params)), "test/DIGITAL_MARKETING_MANAGER_1574910210.pdf")
+                   ((en_exp_model, en_exp_params),(vn_exp_model, vn_exp_params)),
+                   "test/CV_1572772244.pdf")
 
     print(tag['type'])
     del tag['type']
@@ -49,4 +51,10 @@ if __name__ == '__main__':
         print("+" * 10 + t + "+" * 10)
         for v in tag[t]:
             print(v[0])
-    print(tag.get('extractor'))
+    r = tag.get('extractor')
+    print(json.dumps(
+        r,
+        sort_keys=True,
+        indent=4,
+        separators=(',', ': ')
+    ))

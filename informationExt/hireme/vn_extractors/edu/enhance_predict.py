@@ -26,10 +26,11 @@ def info_extraction(ps_and_slots, text_input ,keys = ['year', 'school','major'],
             end = p
 
         if ((k not in block or k not in keys or (k in keys and p-end<2)) and p-end<threshold) or k in add_keys:
+            v_ps_0_1 = val_func.get(k, lambda x: [x])(ps[0][1])
             if len(v_ps_0_1) == 0:
                 pass
             else:
-                block[k] = block.get(k, []) + [(v_ps_0_1[0], p)]
+                block[k] = block.get(k, []) + [v_ps_0_1[0]]
             if k in keys and k not in add_keys:
                 end = p
 
@@ -43,7 +44,7 @@ def info_extraction(ps_and_slots, text_input ,keys = ['year', 'school','major'],
             if len(v_ps_0_1)==0:
                 pass
             else:
-                block[k] = block.get(k, []) + [(v_ps_0_1[0], p)]
+                block[k] = block.get(k, []) + [v_ps_0_1[0]]
             if k in keys:
                 end = p
 
