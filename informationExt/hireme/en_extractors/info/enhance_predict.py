@@ -61,19 +61,6 @@ if __name__ == '__main__':
 
     model, params = en_get_info_model()
 
-    examples = [[['“I’m always', [113, 30, 166, 42], 0.9875269],
-                 ['accumulate', [113, 51, 163, 62], 0.95349056],
-                 ['knowledge', [113, 61, 160, 72], 0.9571644],
-                 ['everyday.', [113, 71, 156, 82], 0.8461686],
-                 ['Therefore, I', [113, 81, 165, 92], 0.99280447],
-                 ['seek', [113, 91, 136, 102], 0.9866739],
-                 ['opportunities ”', [113, 101, 178, 112], 0.92031217],
-                 ['Linh Duc Nguyen', [32, 124, 149, 141], 0.99999964],
-                 ['June 17, 1996', [54, 172, 117, 185], 1.0],
-                 ['nguyenduclinh.fjc@gmail.com', [54, 195, 190, 208], 1.0],
-                 ['(+84) 903 150 343', [54, 219, 137, 233], 1.0],
-                 ['21/1 4 street, sector 2, Tam', [54, 243, 180, 256], 0.9999802],
-                 ['Phu district, Thu Duc county,', [54, 254, 183, 268], 1.0],
-                 ['Ho Chi Minh city', [54, 265, 133, 278], 0.99997497]]]
+    examples = [[['name Cory Hai Ha', [243, 99, 415, 124], 0.99], ['coryha54@gmail.com', [403, 163, 505, 177], 0.99], ['(240) 537-8221', [403, 179, 472, 193], 0.99], ['Frederick, MD 21703', [403, 195, 506, 209], 0.99]]]
     for input in examples:
         print(en_get_info_slot(model, input, params))

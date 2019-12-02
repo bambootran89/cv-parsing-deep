@@ -192,6 +192,7 @@ def join_text(tag, is_sorted=False):
 
 
 def rules(json_input, predicted):
+
     cv = []
     for tag in ['tag_info', 'tag_edu', 'tag_skill', 'tag_exp']:
         for p in predicted:
@@ -214,8 +215,8 @@ def rules(json_input, predicted):
 
     boxes = get_limit_box(cv)
     result = {}
-
     ls = []
+    accepted_lines =  []
     for tag in boxes:
         rs = []
         vs = []
@@ -231,27 +232,33 @@ def rules(json_input, predicted):
                         ls += [item['line'][i]]
                         ls_inside += [item['line'][i]]
 
+        accepted_lines+=ls_inside
         if len(cons) <= ENALBE_RULE_THRESHOLD[tag]:
             rs = []
             vs = []
             cons = []
             offset = 20
-            ls_inside = []
+            ls_inside = set()
             for i in range(len(values)):
                 if is_in_box(rects[i], boxes[tag], offset=offset) \
-                        and (lines[i] not in set(ls_inside)) \
+                        and (lines[i] not in ls_inside) \
                         and graphcnn_confidences[i] > settings[tag]:
                     vs.append(values[i])
                     rs.append(rects[i])
                     ls.append(lines[i])
-                    ls_inside.append(lines[i])
+                    ls_inside.add(lines[i])
                     cons.append(graphcnn_confidences[i])
-
+            accepted_lines+=list(ls_inside)
         sorted_index = sorted(range(len(rs)), key=lambda k: cmp_to_key(__cmp_func)(rs[k]))
         result[tag] = []
         for i in sorted_index:
             result[tag].append([vs[i], rs[i], cons[i]])
-
+    iqr_score_high = np.percentile([r[2] - r[0] for r in rects], [75 ,25])[0]
+    add_info = [(values[i], rects[i], graphcnn_confidences[i]) for i in range(len(values))
+                            if (lines[i] not in accepted_lines) and (rects[i][2] - rects[i][0] > iqr_score_high)] + result.get('tag_info', [])
+    if len(add_info)>0:
+        add_info[0] = ("%s %s" % ("name", add_info[0][0]),add_info[0][1], add_info[0][2] )
+        result['tag_info'] = add_info
     output = {}
     for tag in result:
         if len(result[tag]) == 0:
@@ -286,211 +293,40 @@ def rules(json_input, predicted):
 
 
 if __name__ == '__main__':
-    json_input = {
-        'text_line0': {'value': 'LE MINH KHOI', 'location': [1636, 26, 1670, 160], 'label': 'None', 'tag': 'None'},
-        'text_line1': {'value': 'Contact', 'location': [1699, 26, 1721, 70], 'label': 'None', 'tag': 'None'},
-        'text_line2': {'value': 'Address', 'location': [1731, 26, 1746, 66], 'label': 'None', 'tag': 'None'},
-        'text_line3': {'value': '1/40 Út tịch , Tân Bình, TP HCM', 'location': [1742, 26, 1759, 166],
-                       'label': 'None', 'tag': 'None'},
-        'text_line4': {'value': 'Phone', 'location': [1769, 26, 1784, 57], 'label': 'None', 'tag': 'None'},
-        'text_line5': {'value': '0333619316', 'location': [1779, 26, 1796, 81], 'label': 'None', 'tag': 'None'},
-        'text_line6': {'value': 'Email', 'location': [1806, 26, 1821, 52], 'label': 'None', 'tag': 'None'},
-        'text_line7': {'value': 'khoi.kioto@gmail.com', 'location': [1817, 26, 1834, 122], 'label': 'None',
-                       'tag': 'None'},
-        'text_line8': {'value': 'Additional Skills', 'location': [1865, 26, 1887, 116], 'label': 'None', 'tag': 'None'},
-        'text_line9': {'value': '- Javascript, HTML5, CSS', 'location': [1896, 26, 1913, 141], 'label': 'None',
-                       'tag': 'None'},
-        'text_line10': {'value': '- Reactjs, Angular', 'location': [1908, 26, 1925, 104], 'label': 'None',
-                        'tag': 'None'},
-        'text_line11': {'value': '- Karma , Jasmine', 'location': [1921, 26, 1938, 105], 'label': 'None',
-                        'tag': 'None'},
-        'text_line12': {'value': '- Git , Bitbuket etc', 'location': [1933, 26, 1950, 104], 'label': 'None',
-                        'tag': 'None'},
-        'text_line13': {'value': 'Professional Summary', 'location': [1421, 221, 1443, 348], 'label': 'None',
-                        'tag': 'None'},
-        'text_line14': {'value': 'I am software engineer with over 3 years of experience working with',
-                        'location': [1445, 227, 1462, 520], 'label': 'None', 'tag': 'None'},
-        'text_line15': {'value': "javascript , angular and reactjs , With the things I've learned and",
-                        'location': [1457, 227, 1474, 504], 'label': 'None', 'tag': 'None'},
-        'text_line16': {'value': "accumulated, I hope it will work best when I'm in a new environment",
-                        'location': [1470, 227, 1487, 519], 'label': 'None', 'tag': 'None'},
-        'text_line17': {'value': 'Work Experience', 'location': [1500, 221, 1522, 318], 'label': 'None', 'tag': 'None'},
-        'text_line18': {'value': '11/2016 - 11/2017', 'location': [1524, 467, 1541, 547], 'label': 'None',
-                        'tag': 'None'},
-        'text_line19': {'value': 'FPT Software', 'location': [1538, 227, 1553, 293], 'label': 'None', 'tag': 'None'},
-        'text_line20': {'value': 'Project Name : Organ transplant', 'location': [1549, 227, 1566, 368], 'label': 'None',
-                        'tag': 'None'},
-        'text_line21': {'value': 'Duration: 01/2016 - 11/2017', 'location': [1561, 227, 1578, 350], 'label': 'None',
-                        'tag': 'None'},
-        'text_line22': {'value': 'Description: viscera management and store information of patient',
-                        'location': [1574, 227, 1591, 509], 'label': 'None', 'tag': 'None'},
-        'text_line23': {'value': 'Role: Junior Angular', 'location': [1586, 227, 1603, 315], 'label': 'None',
-                        'tag': 'None'},
-        'text_line24': {'value': 'Team Size: 4', 'location': [1599, 227, 1616, 285], 'label': 'None', 'tag': 'None'},
-        'text_line25': {'value': 'Technical: Angular 2+, .net', 'location': [1611, 227, 1628, 344], 'label': 'None',
-                        'tag': 'None'},
-        'text_line26': {'value': '3/2018 - Now', 'location': [1636, 489, 1653, 547], 'label': 'None', 'tag': 'None'},
-        'text_line27': {'value': 'Saigon Technology Solution (STS)', 'location': [1651, 227, 1666, 393],
-                        'label': 'None', 'tag': 'None'},
-        'text_line28': {'value': 'Project Name : IdealPos', 'location': [1661, 227, 1678, 332], 'label': 'None',
-                        'tag': 'None'},
-        'text_line29': {'value': 'Duration: 03/2018 - 6/2018', 'location': [1674, 227, 1691, 344], 'label': 'None',
-                        'tag': 'None'},
-        'text_line30': {'value': 'Description: POS machine management project for Australian customers',
-                        'location': [1686, 227, 1703, 541], 'label': 'None', 'tag': 'None'},
-        'text_line31': {'value': 'Role: Middle Angular', 'location': [1699, 227, 1716, 318], 'label': 'None',
-                        'tag': 'None'},
-        'text_line32': {'value': 'Team Size: 6', 'location': [1711, 227, 1728, 285], 'label': 'None', 'tag': 'None'},
-        'text_line33': {'value': 'Technical: Angular 4, .net', 'location': [1724, 227, 1741, 338], 'label': 'None',
-                        'tag': 'None'}, 'text_line34': {'value': '===================================================',
-                                                        'location': [1736, 227, 1753, 525], 'label': 'None',
-                                                        'tag': 'None'},
-        'text_line35': {'value': 'Project Name : STS Internal', 'location': [1749, 227, 1766, 349], 'label': 'None',
-                        'tag': 'None'},
-        'text_line36': {'value': 'Duration: 06/2018 - 11/2018', 'location': [1761, 227, 1778, 350], 'label': 'None',
-                        'tag': 'None'},
-        'text_line37': {'value': 'Description: intranet management internal', 'location': [1774, 227, 1791, 416],
-                        'label': 'None', 'tag': 'None'},
-        'text_line38': {'value': 'Role: Middle Angular', 'location': [1786, 227, 1803, 318], 'label': 'None',
-                        'tag': 'None'},
-        'text_line39': {'value': 'Team Size: 4', 'location': [1799, 227, 1816, 285], 'label': 'None', 'tag': 'None'},
-        'text_line40': {'value': 'Technical: Angular 4, .net core', 'location': [1811, 227, 1828, 359], 'label': 'None',
-                        'tag': 'None'}, 'text_line41': {'value': '===================================================',
-                                                        'location': [1824, 227, 1841, 525], 'label': 'None',
-                                                        'tag': 'None'},
-        'text_line42': {'value': 'Project Name : PngClaims', 'location': [1836, 227, 1853, 342], 'label': 'None',
-                        'tag': 'None'},
-        'text_line43': {'value': 'Duration: 11/2018 - 02/2019', 'location': [1849, 227, 1866, 350], 'label': 'None',
-                        'tag': 'None'},
-        'text_line44': {'value': 'Description: insurance management from claims of vehicle victims',
-                        'location': [1861, 227, 1878, 512], 'label': 'None', 'tag': 'None'},
-        'text_line45': {'value': 'Role: Middle Angular', 'location': [1874, 227, 1891, 318], 'label': 'None',
-                        'tag': 'None'},
-        'text_line46': {'value': 'Team Size: 4', 'location': [1886, 227, 1903, 285], 'label': 'None', 'tag': 'None'},
-        'text_line47': {'value': 'Technical: Angular 7, .net core', 'location': [1899, 227, 1916, 359], 'label': 'None',
-                        'tag': 'None'}, 'text_line48': {'value': '===================================================',
-                                                        'location': [1911, 227, 1928, 525], 'label': 'None',
-                                                        'tag': 'None'},
-        'text_line49': {'value': "Project Name : Kaercher's", 'location': [1924, 227, 1941, 341], 'label': 'None',
-                        'tag': 'None'},
-        'text_line50': {'value': 'Duration: 02/2019 - 09/2019', 'location': [1936, 227, 1953, 350], 'label': 'None',
-                        'tag': 'None'},
-        'text_line51': {'value': 'Description: network intranet management', 'location': [1949, 227, 1966, 410],
-                        'label': 'None', 'tag': 'None'},
-        'text_line52': {'value': 'Role: Middle Reactjs', 'location': [1961, 227, 1978, 317], 'label': 'None',
-                        'tag': 'None'},
-        'text_line53': {'value': 'Team Size: 14', 'location': [1974, 227, 1991, 290], 'label': 'None', 'tag': 'None'},
-        'text_line54': {'value': 'Technical: Reactjs, .net core', 'location': [1986, 227, 2003, 351], 'label': 'None',
-                        'tag': 'None'}, 'text_line55': {'value': '===================================================',
-                                                        'location': [1999, 227, 2016, 525], 'label': 'None',
-                                                        'tag': 'None'},
-        'text_line56': {'value': 'Project Name : 3D Building', 'location': [2011, 227, 2028, 344], 'label': 'None',
-                        'tag': 'None'},
-        'text_line57': {'value': 'Duration: 09/2019 - now', 'location': [2024, 227, 2041, 332], 'label': 'None',
-                        'tag': 'None'},
-        'text_line58': {'value': 'Description: 3d management', 'location': [2036, 227, 2053, 352], 'label': 'None',
-                        'tag': 'None'},
-        'text_line59': {'value': 'Role: Middle Reactjs , Teamleader of FE', 'location': [2049, 227, 2066, 403],
-                        'label': 'None', 'tag': 'None'},
-        'text_line60': {'value': 'Team Size: 16', 'location': [2061, 227, 2078, 290], 'label': 'None', 'tag': 'None'},
-        'text_line61': {'value': 'Technical: Reactjs, .net core , 3D BIM', 'location': [2074, 227, 2091, 391],
-                        'label': 'None', 'tag': 'None'},
-        'text_line62': {'value': 'Education', 'location': [2116, 221, 2138, 278], 'label': 'None', 'tag': 'None'},
-        'text_line63': {'value': '11/2016 - 11 /2017', 'location': [3538, 464, 3555, 547], 'label': 'None',
-                        'tag': 'None'},
-        'text_line64': {'value': 'FPT Aptech', 'location': [3552, 227, 3568, 284], 'label': 'None', 'tag': 'None'},
-        'text_line65': {'value': 'Languages', 'location': [3606, 221, 3628, 284], 'label': 'None', 'tag': 'None'},
-        'text_line66': {'value': 'English', 'location': [3630, 227, 3647, 259], 'label': 'None', 'tag': 'None'},
-        'text_line67': {'value': '— Good working knowledge', 'location': [3630, 323, 3647, 451], 'label': 'None',
-                        'tag': 'None'},
-        'text_line68': {'value': 'Powered by TCPDF (www.tcpdf.org)', 'location': [4314, 2, 4315, 19], 'label': 'None',
-                        'tag': 'None'}, 'name': 'Le_Minh_Khoi_OFF_CV_1570357141.json'}
+    json_input = {'text_line0': {'value': 'Cory Hai Ha', 'location': [99, 243, 124, 415], 'tag': 'None'},
+                  'text_line1': {'value': 'Professional Summary', 'location': [162, 21, 174, 155], 'tag': 'None'},
+                  'text_line2': {'value': 'Meticulous and knowledgeable Compliance Management with a 20-year', 'location': [187, 21, 201, 364], 'tag': 'None'},
+                  'text_line3': {'value': 'record of success in policy development, program management, risk', 'location': [202, 21, 217, 344], 'tag': 'None'},
+                  'text_line4': {'value': 'mitigation, and operational planning. Proficient in maintaining regulatory', 'location': [219, 21, 233, 371], 'tag': 'None'},
+                  'text_line5': {'value': 'compliance and correcting systemic issues in collaboration with business', 'location': [234, 21, 249, 365], 'tag': 'None'},
+                  'text_line6': {'value': 'managers. Team-focused, consistent and diplomatic with a focus on building', 'location': [251, 21, 265, 385], 'tag': 'None'},
+                  'text_line7': {'value': 'strategic alliances and enhancing company standing.', 'location': [267, 21, 281, 271], 'tag': 'None'},
+                  'text_line8': {'value': 'Work History', 'location': [327, 21, 338, 101], 'tag': 'None'},
+                  'text_line9': {'value': 'CANDLE DAY SPA LLC - Management Intern', 'location': [350, 21, 365, 252], 'tag': 'None'},
+                  'text_line10': {'value': 'Frederick, MD United States', 'location': [367, 21, 381, 160], 'tag': 'None'},
+                  'text_line11': {'value': '01/2015 - Current', 'location': [383, 21, 397, 102], 'tag': 'None'},
+                  'text_line12': {'value': 'Recruited, hired and trained all staff, providing direct supervision,', 'location': [402, 59, 416, 375], 'tag': 'None'},
+                  'text_line13': {'value': 'ongoing staff development and continuing education to employees', 'location': [418, 59, 433, 377], 'tag': 'None'},
+                  'text_line14': {'value': 'Monitored service capabilities and collaborated cross-functionally to', 'location': [434, 59, 448, 383], 'tag': 'None'},
+                  'text_line15': {'value': 'ensure needs were met and escalated issues were resolved', 'location': [451, 59, 465, 336], 'tag': 'None'},
+                  'text_line16': {'value': 'Coordinated weekly meetings for internal and external groups,', 'location': [466, 59, 481, 358], 'tag': 'None'},
+                  'text_line17': {'value': 'including teleconferences and videoconferences, interacting with all', 'location': [483, 59, 497, 380], 'tag': 'None'},
+                  'text_line18': {'value': 'levels of management', 'location': [498, 59, 513, 164], 'tag': 'None'},
+                  'text_line19': {'value': 'Oversaw periodic safety inspections, patrol service and immediate', 'location': [515, 59, 529, 374], 'tag': 'None'},
+                  'text_line20': {'value': 'response to all safety-security situations', 'location': [531, 59, 545, 249], 'tag': 'None'},
+                  'text_line21': {'value': 'Employed effective time management when dealing with', 'location': [547, 59, 561, 331], 'tag': 'None'},
+                  'text_line22': {'value': 'coordination and accountability around personnel and security assets', 'location': [563, 59, 577, 389], 'tag': 'None'},
+                  'text_line23': {'value': 'Directed, provided guidance, and monitored the performance of less', 'location': [579, 59, 594, 384], 'tag': 'None'},
+                  'text_line24': {'value': 'experienced support engineers and in-house operational personnel', 'location': [595, 59, 609, 375], 'tag': 'None'},
+                  'text_line25': {'value': 'supporting customer deployment and operations', 'location': [612, 59, 626, 293], 'tag': 'None'},
+                  'text_line26': {'value': 'Charged with staffing, performance management, and reviews,', 'location': [627, 59, 642, 359], 'tag': 'None'},
+                  'text_line27': {'value': 'coaching, mentoring, salary development, and budget allocations', 'location': [644, 59, 658, 368], 'tag': 'None'},
+                  'text_line28': {'value': 'Maintained communication with management regarding the status of', 'location': [659, 59, 674, 389], 'tag': 'None'},
+                  'text_line29': {'value': 'assigned responsibilities', 'location': [676, 59, 690, 177], 'tag': 'None'},
+                  'text_line30': {'value': 'Kwang Sung Polymer TLD - HRIS Specialist', 'location': [713, 21, 727, 243], 'tag': 'None'}, 'text_line31': {'value': '2001 Rose St, California base', 'location': [730, 21, 744, 157], 'tag': 'None'}, 'text_line32': {'value': '01/2009 - 01/2014', 'location': [745, 21, 760, 102], 'tag': 'None'}, 'text_line33': {'value': 'Coordinated implementation of people-related services, policies, and', 'location': [765, 59, 779, 386], 'tag': 'None'}, 'text_line34': {'value': 'programs through departmental staff', 'location': [781, 59, 795, 237], 'tag': 'None'}, 'text_line35': {'value': 'Planned, monitored and appraised employee work results by training', 'location': [797, 59, 811, 390], 'tag': 'None'}, 'text_line36': {'value': 'managers to coach and discipline employees', 'location': [813, 59, 828, 271], 'tag': 'None'}, 'text_line37': {'value': 'coryha54@gmail.com', 'location': [163, 403, 177, 505], 'tag': 'None'}, 'text_line38': {'value': '(240) 537-8221', 'location': [179, 403, 193, 472], 'tag': 'None'}, 'text_line39': {'value': 'Frederick, MD 21703', 'location': [195, 403, 209, 506], 'tag': 'None'}, 'text_line40': {'value': 'Skills', 'location': [254, 403, 266, 438], 'tag': 'None'}, 'text_line41': {'value': 'Lead generation', 'location': [279, 416, 293, 494], 'tag': 'None'}, 'text_line42': {'value': 'Strategic planning and analysis', 'location': [295, 416, 309, 566], 'tag': 'None'}, 'text_line43': {'value': 'Reservations management', 'location': [311, 416, 325, 543], 'tag': 'None'}, 'text_line44': {'value': 'Safety and compliance', 'location': [327, 416, 341, 524], 'tag': 'None'}, 'text_line45': {'value': 'Conflict resolution', 'location': [343, 416, 358, 506], 'tag': 'None'}, 'text_line46': {'value': 'Recruitment', 'location': [359, 416, 373, 477], 'tag': 'None'}, 'text_line47': {'value': 'Human resources knowledge', 'location': [375, 416, 390, 557], 'tag': 'None'}, 'text_line48': {'value': 'Meeting preparation', 'location': [391, 416, 405, 516], 'tag': 'None'}, 'text_line49': {'value': 'Education', 'location': [488, 403, 500, 465], 'tag': 'None'}, 'text_line50': {'value': '10/2019', 'location': [513, 403, 527, 441], 'tag': 'None'}, 'text_line51': {'value': 'Universal College', 'location': [529, 403, 543, 493], 'tag': 'None'}, 'text_line52': {'value': 'Tampa, FL USA', 'location': [545, 403, 559, 481], 'tag': 'None'}, 'text_line53': {'value': 'Bachelor of Business: Operations', 'location': [561, 403, 575, 564], 'tag': 'None'}, 'text_line54': {'value': 'Management', 'location': [577, 403, 591, 470], 'tag': 'None'}, 'text_line55': {'value': 'Online (2019) Emphasis: Operation', 'location': [593, 403, 607, 570], 'tag': 'None'}, 'text_line56': {'value': 'Management & Organization (OMO)', 'location': [609, 403, 624, 579], 'tag': 'None'}, 'text_line57': {'value': 'Operation Strategy (OS)', 'location': [625, 403, 639, 519], 'tag': 'None'}, 'text_line58': {'value': 'Decision Making in Operations Management', 'location': [642, 403, 656, 617], 'tag': 'None'}, 'text_line59': {'value': '(DMOM) Product & Service Management', 'location': [657, 403, 672, 601], 'tag': 'None'}, 'text_line60': {'value': '(PSM) Operation & Supply Chain', 'location': [674, 403, 688, 563], 'tag': 'None'}, 'text_line61': {'value': 'Management (OSCM) Inventory', 'location': [690, 403, 704, 558], 'tag': 'None'}, 'text_line62': {'value': 'Management (IM) Operation Scheduling', 'location': [706, 403, 720, 596], 'tag': 'None'}, 'text_line63': {'value': '(OS) Management of Quality (MQ) Facilities', 'location': [722, 403, 736, 614], 'tag': 'None'}, 'text_line64': {'value': 'Planning & Management', 'location': [738, 403, 752, 526], 'tag': 'None'}, 'text_line65': {'value': 'Ashbourne University', 'location': [775, 403, 790, 514], 'tag': 'None'}, 'text_line66': {'value': 'London UK', 'location': [792, 403, 806, 464], 'tag': 'None'}, 'text_line67': {'value': 'MBA: Business Administration And', 'location': [808, 403, 822, 576], 'tag': 'None'}, 'text_line68': {'value': 'Improved office efficiency by effectively managing internal', 'location': [835, 59, 849, 339], 'tag': 'None'}, 'text_line69': {'value': 'communications and correspondence', 'location': [851, 59, 865, 237], 'tag': 'None'}, 'text_line70': {'value': 'Designed and introduced leadership development, coaching, and', 'location': [867, 59, 881, 368], 'tag': 'None'}, 'text_line71': {'value': 'team management model, resulting in a promotion of employees into', 'location': [883, 59, 897, 388], 'tag': 'None'}, 'text_line72': {'value': 'increased levels of responsibility', 'location': [899, 59, 914, 215], 'tag': 'None'}, 'text_line73': {'value': 'Recruited, hired and trained all staff, providing direct supervision,', 'location': [915, 59, 929, 375], 'tag': 'None'}, 'text_line74': {'value': 'ongoing staff development and continuing education to employees', 'location': [932, 59, 946, 377], 'tag': 'None'}, 'text_line75': {'value': 'Implemented employee engagement and development activities,', 'location': [947, 59, 962, 366], 'tag': 'None'}, 'text_line76': {'value': 'presentations and training to maximize productivity and, the', 'location': [964, 59, 978, 349], 'tag': 'None'}, 'text_line77': {'value': 'workforce', 'location': [979, 59, 994, 110], 'tag': 'None'}, 'text_line78': {'value': 'Executed integrated recruiting campaign across multiple media', 'location': [996, 59, 1010, 360], 'tag': 'None'}, 'text_line79': {'value': 'channels', 'location': [1012, 59, 1026, 103], 'tag': 'None'}, 'text_line80': {'value': 'Supported executive decision-making by reporting on metrics and', 'location': [1028, 59, 1042, 373], 'tag': 'None'}, 'text_line81': {'value': 'recommending actionable improvements', 'location': [1044, 59, 1058, 255], 'tag': 'None'}, 'text_line82': {'value': 'Worked with HR management to devise and update policies based', 'location': [1060, 59, 1075, 376], 'tag': 'None'}, 'text_line83': {'value': 'on changing the industry and social trends', 'location': [1076, 59, 1090, 262], 'tag': 'None'}, 'text_line84': {'value': 'Lotte Mark Vietnam LLC - HRIS Administrator', 'location': [1108, 21, 1123, 255], 'tag': 'None'}, 'text_line85': {'value': 'Saigon City, Vietnam', 'location': [1125, 21, 1139, 123], 'tag': 'None'}, 'text_line86': {'value': '01/2007 - 01/2009', 'location': [1140, 21, 1155, 102], 'tag': 'None'}, 'text_line87': {'value': 'Communicated with customers daily to request information and', 'location': [1160, 59, 1174, 364], 'tag': 'None'}, 'text_line88': {'value': 'ensure completion of paperwork', 'location': [1176, 59, 1191, 215], 'tag': 'None'}, 'text_line89': {'value': 'Maintained and repaired facilities, equipment and tools to ensure', 'location': [1192, 59, 1206, 368], 'tag': 'None'}, 'text_line90': {'value': 'operational readiness, safety ,and cleanliness', 'location': [1208, 59, 1223, 273], 'tag': 'None'}, 'text_line91': {'value': 'Charged with staffing, performance management, and reviews,', 'location': [1224, 59, 1238, 359], 'tag': 'None'}, 'text_line92': {'value': 'coaching, mentoring, salary development and budget allocations', 'location': [1241, 59, 1255, 366], 'tag': 'None'}, 'text_line93': {'value': 'Facilitated training for associates through daily coaching and regular', 'location': [1256, 59, 1271, 385], 'tag': 'None'}, 'text_line94': {'value': 'business partnerships and performance appraisals', 'location': [1273, 59, 1287, 298], 'tag': 'None'}, 'text_line95': {'value': 'Provided effective resolutions to issues and escalated problems with', 'location': [1289, 59, 1303, 383], 'tag': 'None'}, 'text_line96': {'value': 'knowledgeable support and quality service', 'location': [1305, 59, 1319, 265], 'tag': 'None'}, 'text_line97': {'value': 'Organized projects by delegating tasks to appropriate personnel and', 'location': [1321, 59, 1335, 383], 'tag': 'None'}, 'text_line98': {'value': 'overseeing quality control duties', 'location': [1337, 59, 1352, 216], 'tag': 'None'}, 'text_line99': {'value': 'Management', 'location': [835, 403, 849, 470], 'tag': 'None'}, 'text_line100': {'value': 'Online (2003) Emphasis on Human', 'location': [851, 403, 865, 570], 'tag': 'None'}, 'text_line101': {'value': 'Resources (HR) Administration, Project', 'location': [867, 403, 881, 591], 'tag': 'None'}, 'text_line102': {'value': 'Management, (APM) Managerial Economics', 'location': [883, 403, 897, 615], 'tag': 'None'}, 'text_line103': {'value': ',(ME) Strategic Planning, ( SP ) Production', 'location': [899, 403, 914, 608], 'tag': 'None'}, 'text_line104': {'value': 'Managerial ( PM) Operations Management', 'location': [915, 403, 929, 611], 'tag': 'None'}, 'text_line105': {'value': '(& Management Information Systems (MIS)', 'location': [932, 403, 946, 614], 'tag': 'None'}, 'text_line106': {'value': 'Ashbourne University', 'location': [969, 403, 983, 514], 'tag': 'None'}, 'text_line107': {'value': 'London UK', 'location': [985, 403, 1000, 464], 'tag': 'None'}, 'text_line108': {'value': 'BBA: Business Administration ( 2001)', 'location': [1001, 403, 1015, 583], 'tag': 'None'},
+                  'name': 'HR_Management_Operation_Management_Administration_office_1572835027.json'}
+    predicted = [{'name': 'tag_exp', 'value': ['record of success in policy development, program management, risk', 'compliance and correcting systemic issues in collaboration with business', 'Work History', 'CANDLE DAY SPA LLC - Management Intern', 'Frederick, MD United States', '01/2015 - Current', 'Recruited, hired and trained all staff, providing direct supervision,', 'ongoing staff development and continuing education to employees', 'Monitored service capabilities and collaborated cross-functionally to', 'ensure needs were met and escalated issues were resolved', 'Coordinated weekly meetings for internal and external groups,', 'including teleconferences and videoconferences, interacting with all', 'levels of management', 'Oversaw periodic safety inspections, patrol service and immediate', 'response to all safety-security situations', 'Employed effective time management when dealing with', 'coordination and accountability around personnel and security assets', 'Directed, provided guidance, and monitored the performance of less', 'experienced support engineers and in-house operational personnel', 'supporting customer deployment and operations', 'Charged with staffing, performance management, and reviews,', 'coaching, mentoring, salary development, and budget allocations', 'Maintained communication with management regarding the status of', 'assigned responsibilities', 'Kwang Sung Polymer TLD - HRIS Specialist', '2001 Rose St, California base', '01/2009 - 01/2014', 'Coordinated implementation of people-related services, policies, and', 'programs through departmental staff', 'Planned, monitored and appraised employee work results by training', 'managers to coach and discipline employees', 'Safety and compliance', 'Conflict resolution', 'Recruitment', 'Human resources knowledge', 'Meeting preparation', 'Bachelor of Business: Operations', 'Management', 'Online (2019) Emphasis: Operation', 'Management & Organization (OMO)', 'Operation Strategy (OS)', 'Decision Making in Operations Management', '(DMOM) Product & Service Management', '(PSM) Operation & Supply Chain', 'Management (OSCM) Inventory', 'Management (IM) Operation Scheduling', '(OS) Management of Quality (MQ) Facilities', 'Planning & Management', 'Improved office efficiency by effectively managing internal', 'communications and correspondence', 'Designed and introduced leadership development, coaching, and', 'team management model, resulting in a promotion of employees into', 'increased levels of responsibility', 'Recruited, hired and trained all staff, providing direct supervision,', 'ongoing staff development and continuing education to employees', 'Implemented employee engagement and development activities,', 'presentations and training to maximize productivity and, the', 'workforce', 'Executed integrated recruiting campaign across multiple media', 'channels', 'Supported executive decision-making by reporting on metrics and', 'recommending actionable improvements', 'Worked with HR management to devise and update policies based', 'on changing the industry and social trends', 'Lotte Mark Vietnam LLC - HRIS Administrator', 'Saigon City, Vietnam', '01/2007 - 01/2009', 'Communicated with customers daily to request information and', 'ensure completion of paperwork', 'Maintained and repaired facilities, equipment and tools to ensure', 'operational readiness, safety ,and cleanliness', 'Charged with staffing, performance management, and reviews,', 'coaching, mentoring, salary development and budget allocations', 'Facilitated training for associates through daily coaching and regular', 'business partnerships and performance appraisals', 'Provided effective resolutions to issues and escalated problems with', 'knowledgeable support and quality service', 'Organized projects by delegating tasks to appropriate personnel and', 'overseeing quality control duties', 'Management', 'Online (2003) Emphasis on Human', 'Resources (HR) Administration, Project', 'Management, (APM) Managerial Economics', ',(ME) Strategic Planning, ( SP ) Production', 'Managerial ( PM) Operations Management', '(& Management Information Systems (MIS)', 'London UK'], 'line': ['text_line3', 'text_line5', 'text_line8', 'text_line9', 'text_line10', 'text_line11', 'text_line12', 'text_line13', 'text_line14', 'text_line15', 'text_line16', 'text_line17', 'text_line18', 'text_line19', 'text_line20', 'text_line21', 'text_line22', 'text_line23', 'text_line24', 'text_line25', 'text_line26', 'text_line27', 'text_line28', 'text_line29', 'text_line30', 'text_line31', 'text_line32', 'text_line33', 'text_line34', 'text_line35', 'text_line36', 'text_line44', 'text_line45', 'text_line46', 'text_line47', 'text_line48', 'text_line53', 'text_line54', 'text_line55', 'text_line56', 'text_line57', 'text_line58', 'text_line59', 'text_line60', 'text_line61', 'text_line62', 'text_line63', 'text_line64', 'text_line68', 'text_line69', 'text_line70', 'text_line71', 'text_line72', 'text_line73', 'text_line74', 'text_line75', 'text_line76', 'text_line77', 'text_line78', 'text_line79', 'text_line80', 'text_line81', 'text_line82', 'text_line83', 'text_line84', 'text_line85', 'text_line86', 'text_line87', 'text_line88', 'text_line89', 'text_line90', 'text_line91', 'text_line92', 'text_line93', 'text_line94', 'text_line95', 'text_line96', 'text_line97', 'text_line98', 'text_line99', 'text_line100', 'text_line101', 'text_line102', 'text_line103', 'text_line104', 'text_line105', 'text_line107'], 'rect': [[202, 21, 218, 345], [234, 21, 250, 366], [327, 21, 339, 102], [350, 21, 366, 253], [367, 21, 382, 161], [383, 21, 398, 103], [402, 59, 417, 376], [418, 59, 434, 378], [434, 59, 449, 384], [451, 59, 466, 337], [466, 59, 482, 359], [483, 59, 498, 381], [498, 59, 514, 165], [515, 59, 530, 375], [531, 59, 546, 250], [547, 59, 562, 332], [563, 59, 578, 390], [579, 59, 595, 385], [595, 59, 610, 376], [612, 59, 627, 294], [627, 59, 643, 360], [644, 59, 659, 369], [659, 59, 675, 390], [676, 59, 691, 178], [713, 21, 728, 244], [730, 21, 745, 158], [745, 21, 761, 103], [765, 59, 780, 387], [781, 59, 796, 238], [797, 59, 812, 391], [813, 59, 829, 272], [327, 416, 342, 525], [343, 416, 359, 507], [359, 416, 374, 478], [375, 416, 391, 558], [391, 416, 406, 517], [561, 403, 576, 565], [577, 403, 592, 471], [593, 403, 608, 571], [609, 403, 625, 580], [625, 403, 640, 520], [642, 403, 657, 618], [657, 403, 673, 602], [674, 403, 689, 564], [690, 403, 705, 559], [706, 403, 721, 597], [722, 403, 737, 615], [738, 403, 753, 527], [835, 59, 850, 340], [851, 59, 866, 238], [867, 59, 882, 369], [883, 59, 898, 389], [899, 59, 915, 216], [915, 59, 930, 376], [932, 59, 947, 378], [947, 59, 963, 367], [964, 59, 979, 350], [979, 59, 995, 111], [996, 59, 1011, 361], [1012, 59, 1027, 104], [1028, 59, 1043, 374], [1044, 59, 1059, 256], [1060, 59, 1076, 377], [1076, 59, 1091, 263], [1108, 21, 1124, 256], [1125, 21, 1140, 124], [1140, 21, 1156, 103], [1160, 59, 1175, 365], [1176, 59, 1192, 216], [1192, 59, 1207, 369], [1208, 59, 1224, 274], [1224, 59, 1239, 360], [1241, 59, 1256, 367], [1256, 59, 1272, 386], [1273, 59, 1288, 299], [1289, 59, 1304, 384], [1305, 59, 1320, 266], [1321, 59, 1336, 384], [1337, 59, 1353, 217], [835, 403, 850, 471], [851, 403, 866, 571], [867, 403, 882, 592], [883, 403, 898, 616], [899, 403, 915, 609], [915, 403, 930, 612], [932, 403, 947, 615], [985, 403, 1001, 465]], 'graphcnn_confidence': [0.5407192, 0.9944035, 0.9998979, 0.99998003, 0.9999502, 0.9999224, 0.99998486, 0.99999774, 0.99997485, 0.9999996, 0.99989134, 0.94554627, 0.9076289, 0.96608245, 0.9937217, 0.9915842, 0.999711, 0.9985451, 0.99952906, 0.9999839, 0.99947065, 0.9998757, 0.9995812, 0.9998264, 0.9997977, 0.999902, 0.99704397, 0.99997693, 0.99985474, 0.9996672, 0.9963243, 0.99022394, 0.98942214, 0.47262707, 0.98441285, 0.9632825, 0.6180918, 0.9988649, 0.9999386, 0.99999315, 0.9999537, 0.9999988, 0.99999505, 0.9999986, 0.9999553, 0.99986684, 0.9997953, 0.9997958, 0.986272, 0.99124724, 0.9640217, 0.9894255, 0.9941866, 0.9920934, 0.99895865, 0.9999589, 0.99987155, 0.99903786, 0.9998994, 0.99993074, 0.999996, 0.99999386, 0.99994755, 0.9950565, 0.99976355, 0.99854547, 0.999173, 0.99999046, 0.9999922, 0.99999386, 0.99999964, 0.99990803, 0.99999875, 0.9998793, 0.9999966, 0.9999997, 0.99998665, 0.99999934, 0.9999999, 0.8446446, 0.98047906, 0.9965488, 0.9952657, 0.99817395, 0.991376, 0.9821589, 0.58064795]}, {'name': 'tag_info', 'value': ['coryha54@gmail.com', '(240) 537-8221', 'Frederick, MD 21703'], 'line': ['text_line37', 'text_line38', 'text_line39'], 'rect': [[163, 403, 178, 506], [179, 403, 194, 473], [195, 403, 210, 507]], 'graphcnn_confidence': [0.938284, 0.9990674, 0.9963951]}, {'name': 'tag_skill', 'value': ['Skills', 'Lead generation', 'Strategic planning and analysis', 'Reservations management'], 'line': ['text_line40', 'text_line41', 'text_line42', 'text_line43'], 'rect': [[254, 403, 267, 439], [279, 416, 294, 495], [295, 416, 310, 567], [311, 416, 326, 544]], 'graphcnn_confidence': [0.99992627, 0.9995075, 0.9967236, 0.8940983]}, {'name': 'tag_edu', 'value': ['Education', '10/2019', 'Universal College', 'Tampa, FL USA', 'Ashbourne University', 'London UK', 'MBA: Business Administration And', 'Ashbourne University', 'BBA: Business Administration ( 2001)'], 'line': ['text_line49', 'text_line50', 'text_line51', 'text_line52', 'text_line65', 'text_line66', 'text_line67', 'text_line106', 'text_line108'], 'rect': [[488, 403, 501, 466], [513, 403, 528, 442], [529, 403, 544, 494], [545, 403, 560, 482], [775, 403, 791, 515], [792, 403, 807, 465], [808, 403, 823, 577], [969, 403, 984, 515], [1001, 403, 1016, 584]], 'graphcnn_confidence': [0.9964821, 0.99377984, 0.9606176, 0.71402436, 0.7001102, 0.7810292, 0.9591805, 0.7609848, 0.97850686]}]
 
-    predicted = [{'name': 'tag_info',
-                  'value': ['LE MINH KHOI', 'Contact', 'Address', '1/40 Út tịch , Tân Bình, TP HCM', 'Phone',
-                            '0333619316', 'Email', 'khoi.kioto@gmail.com', 'Role: Middle Angular',
-                            'Technical: Angular 4, .net', '===================================================',
-                            'Duration: 06/2018 - 11/2018', 'Description: intranet management internal',
-                            'Role: Middle Angular'],
-                  'line': ['text_line0', 'text_line1', 'text_line2', 'text_line3', 'text_line4', 'text_line5',
-                           'text_line6', 'text_line7', 'text_line31', 'text_line33', 'text_line34', 'text_line36',
-                           'text_line37', 'text_line38'],
-                  'rect': [[1636, 26, 1671, 161], [1699, 26, 1722, 71], [1731, 26, 1747, 67], [1742, 26, 1760, 167],
-                           [1769, 26, 1785, 58], [1779, 26, 1797, 82], [1806, 26, 1822, 53], [1817, 26, 1835, 123],
-                           [1699, 227, 1717, 319], [1724, 227, 1742, 339], [1736, 227, 1754, 526],
-                           [1761, 227, 1779, 351], [1774, 227, 1792, 417], [1786, 227, 1804, 319]],
-                  'graphcnn_confidence': [0.9997182, 1.0, 0.99999905, 0.999999, 0.99961334, 0.9958968, 0.9534813,
-                                          0.70607454, 0.80059963, 0.66028535, 0.997563, 0.88083464, 0.9810001,
-                                          0.5574493]}, {'name': 'tag_skill',
-                                                        'value': ['Additional Skills', '- Javascript, HTML5, CSS',
-                                                                  '- Reactjs, Angular', '- Karma , Jasmine',
-                                                                  '- Git , Bitbuket etc', 'Team Size: 4',
-                                                                  'Technical: Angular 4, .net core',
-                                                                  '===================================================',
-                                                                  'Project Name : PngClaims',
-                                                                  'Duration: 11/2018 - 02/2019',
-                                                                  'Description: insurance management from claims of vehicle victims',
-                                                                  'Role: Middle Angular', 'Team Size: 4',
-                                                                  'Technical: Angular 7, .net core',
-                                                                  '===================================================',
-                                                                  'Duration: 02/2019 - 09/2019',
-                                                                  'Description: network intranet management',
-                                                                  'Role: Middle Reactjs', 'Team Size: 14',
-                                                                  'Technical: Reactjs, .net core'],
-                                                        'line': ['text_line8', 'text_line9', 'text_line10',
-                                                                 'text_line11', 'text_line12', 'text_line39',
-                                                                 'text_line40', 'text_line41', 'text_line42',
-                                                                 'text_line43', 'text_line44', 'text_line45',
-                                                                 'text_line46', 'text_line47', 'text_line48',
-                                                                 'text_line50', 'text_line51', 'text_line52',
-                                                                 'text_line53', 'text_line54'],
-                                                        'rect': [[1865, 26, 1888, 117], [1896, 26, 1914, 142],
-                                                                 [1908, 26, 1926, 105], [1921, 26, 1939, 106],
-                                                                 [1933, 26, 1951, 105], [1799, 227, 1817, 286],
-                                                                 [1811, 227, 1829, 360], [1824, 227, 1842, 526],
-                                                                 [1836, 227, 1854, 343], [1849, 227, 1867, 351],
-                                                                 [1861, 227, 1879, 513], [1874, 227, 1892, 319],
-                                                                 [1886, 227, 1904, 286], [1899, 227, 1917, 360],
-                                                                 [1911, 227, 1929, 526], [1936, 227, 1954, 351],
-                                                                 [1949, 227, 1967, 411], [1961, 227, 1979, 318],
-                                                                 [1974, 227, 1992, 291], [1986, 227, 2004, 352]],
-                                                        'graphcnn_confidence': [0.9999893, 0.99714565, 0.9848419,
-                                                                                0.6617623, 0.9597608, 0.4376095,
-                                                                                0.6837044, 0.46027902, 0.50470597,
-                                                                                0.78493416, 0.80477893, 0.9671947,
-                                                                                0.6457647, 0.79243153, 0.72059464,
-                                                                                0.7900065, 0.60830784, 0.5027242,
-                                                                                0.5655905, 0.38045758]},
-                 {'name': 'tag_exp',
-                  'value': ['Work Experience', '11/2016 - 11/2017', 'FPT Software', 'Project Name : Organ transplant',
-                            'Duration: 01/2016 - 11/2017',
-                            'Description: viscera management and store information of patient', 'Role: Junior Angular',
-                            'Team Size: 4', 'Technical: Angular 2+, .net', '3/2018 - Now',
-                            'Saigon Technology Solution (STS)', 'Project Name : IdealPos', 'Duration: 03/2018 - 6/2018',
-                            'Description: POS machine management project for Australian customers', 'Team Size: 6',
-                            'Project Name : STS Internal', '===================================================',
-                            'Duration: 09/2019 - now', 'Description: 3d management',
-                            'Role: Middle Reactjs , Teamleader of FE', 'Team Size: 16',
-                            'Technical: Reactjs, .net core , 3D BIM', '11/2016 - 11 /2017'],
-                  'line': ['text_line17', 'text_line18', 'text_line19', 'text_line20', 'text_line21', 'text_line22',
-                           'text_line23', 'text_line24', 'text_line25', 'text_line26', 'text_line27', 'text_line28',
-                           'text_line29', 'text_line30', 'text_line32', 'text_line35', 'text_line55', 'text_line57',
-                           'text_line58', 'text_line59', 'text_line60', 'text_line61', 'text_line63'],
-                  'rect': [[1500, 221, 1523, 319], [1524, 467, 1542, 548], [1538, 227, 1554, 294],
-                           [1549, 227, 1567, 369], [1561, 227, 1579, 351], [1574, 227, 1592, 510],
-                           [1586, 227, 1604, 316], [1599, 227, 1617, 286], [1611, 227, 1629, 345],
-                           [1636, 489, 1654, 548], [1651, 227, 1667, 394], [1661, 227, 1679, 333],
-                           [1674, 227, 1692, 345], [1686, 227, 1704, 542], [1711, 227, 1729, 286],
-                           [1749, 227, 1767, 350], [1999, 227, 2017, 526], [2024, 227, 2042, 333],
-                           [2036, 227, 2054, 353], [2049, 227, 2067, 404], [2061, 227, 2079, 291],
-                           [2074, 227, 2092, 392], [3538, 464, 3556, 548]],
-                  'graphcnn_confidence': [0.9932571, 0.9809362, 0.9998238, 0.9763044, 0.99979645, 0.99783987,
-                                          0.99171907, 0.9982861, 0.9970355, 0.92995375, 0.9947841, 0.94255704,
-                                          0.81758475, 0.9911829, 0.5398605, 0.6124498, 0.60720307, 0.6128311,
-                                          0.64040065, 0.49991196, 0.4700611, 0.5211835, 0.75744236]},
-                 {'name': 'tag_edu', 'value': ['Education', 'FPT Aptech'], 'line': ['text_line62', 'text_line64'],
-                  'rect': [[2116, 221, 2139, 279], [3552, 227, 3569, 285]],
-                  'graphcnn_confidence': [0.97158694, 0.69205636]}]
 
     tag = rules(json_input, predicted)
     for t in tag:
