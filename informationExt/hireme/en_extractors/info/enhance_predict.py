@@ -6,7 +6,7 @@ from functools import reduce
 from hireme.validation import date_parsing
 
 val_func = {
-    'dob':lambda x: date_parsing(x),
+    #'dob':lambda x: date_parsing(x),
 }
 
 
