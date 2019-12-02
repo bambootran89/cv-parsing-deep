@@ -3,6 +3,11 @@ import os
 from hireme.vn_extractors.edu.tag_model import TaggerModel
 from hireme.preprocessing_data.ner_data import parsing_to_predict
 from functools import reduce
+from hireme.validation import date_parsing
+
+val_func = {
+    'year': lambda x: date_parsing(x),
+}
 
 
 def info_extraction(ps_and_slots, text_input ,keys = ['year', 'school','major'], add_keys=['level', 'degree'],threshold=3): # threshold for keys should be together
@@ -21,7 +26,11 @@ def info_extraction(ps_and_slots, text_input ,keys = ['year', 'school','major'],
             end = p
 
         if ((k not in block or k not in keys or (k in keys and p-end<2)) and p-end<threshold) or k in add_keys:
-            block[k] = block.get(k,[]) + [ps[0][1]]
+            v_ps_0_1 = val_func.get(k, lambda x: [x])(ps[0][1])
+            if len(v_ps_0_1) == 0:
+                pass
+            else:
+                block[k] = block.get(k, []) + [v_ps_0_1[0]]
             if k in keys and k not in add_keys:
                 end = p
 
@@ -31,7 +40,11 @@ def info_extraction(ps_and_slots, text_input ,keys = ['year', 'school','major'],
                 blocks.append(block)
                 block = {}
             #start new block
-            block[k] = block.get(k, []) + [ps[0][1]]
+            v_ps_0_1 = val_func.get(k, lambda x: [x])(ps[0][1])
+            if len(v_ps_0_1)==0:
+                pass
+            else:
+                block[k] = block.get(k, []) + [v_ps_0_1[0]]
             if k in keys:
                 end = p
 
