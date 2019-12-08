@@ -72,13 +72,11 @@ def en_get_edu_block(model, input, params):
     return info_extraction(ps_and_slots, text_input)
 
 
-def en_get_edu_model():
+def en_get_edu_model(model_path, embedding=None):
     params = get_params()
 
     params.update({
-        'model_path': os.path.join(params['root_dir'],
-                                   os.path.join('data', os.path.join('model', os.path.join('edu', 'models')))),
-    })
+        'model_path': model_path})
 
     model = TaggerModel(params)
 

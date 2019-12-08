@@ -8,7 +8,7 @@ if __name__ == '__main__':
     params = get_params()
 
     params.update({
-        'model_path': os.path.join(params['root_dir'],
+        'model_path': os.path.join("../",
                                    os.path.join('data', os.path.join('model', os.path.join('edu', 'models')))),
         'data_file': "../../../../ner_data/english/edu_ner.txt"
     })

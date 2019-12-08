@@ -6,12 +6,12 @@ from hireme.vn_extractors.tagger_utils import acc_f1, levenshtein_acc_f1
 import re
 if __name__ == '__main__':
     params = get_params()
-    print(os.path.join(params['root_dir']))
 
     params.update({
-        'model_path': os.path.join(params['root_dir'],
+        'model_path': os.path.join("../",
                                    os.path.join('data', os.path.join('model', os.path.join('info', 'models')))),
-        'data_file': "../../../../ner_data/vietnamese/info_ner.txt"
+        'data_file': "../../../../ner_data/vietnamese/info_ner.txt",
+        'vn_embedding': "../../../../embedding/baomoi.window2.vn.model.magnitude"
     })
     ner_limit = set(
         [re.sub("B-|I-|O", "", s) for s in params['id_to_iob'].values() if len(re.sub("B-|I-|O", "", s)) > 0])

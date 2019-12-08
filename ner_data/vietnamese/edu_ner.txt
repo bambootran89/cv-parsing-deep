@@ -1119,3 +1119,1136 @@
 {"id": 3573, "text": "Tốt nghiệp loại: Giỏi", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "level"]]}
 {"id": 3574, "text": "Bằng tiếng anh: TOEIC 660 ẨM CHẤT CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": [[20, 29, "cert"]]}
 {"id": 3575, "text": "KỸ NĂNG – PHẨM CHẤT CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10095, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10096, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10097, "text": "05/2017 - 09/2017", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10098, "text": "08/2012 - 06/2016", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10099, "text": "Đại học Khoa Học Tự Nhiên- ĐH QGHN", "meta": {}, "annotation_approver": null, "labels": [[0, 40, "school"]]}
+{"id": 10100, "text": "- Cử nhân Sinh học", "meta": {}, "annotation_approver": null, "labels": [[2, 12, "degree"], [13, 22, "major"]]}
+{"id": 10101, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10102, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10103, "text": "09/2013 - 06/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10104, "text": "ĐẠI HỌC XÂY DỰNG", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "school"]]}
+{"id": 10105, "text": "Chuyên ngành: Kỹ thuật hệ thống mạng và mạng máy tính", "meta": {}, "annotation_approver": null, "labels": [[16, 67, "major"]]}
+{"id": 10106, "text": "Điểm trung bình tích lũy hiện tại: 2.69", "meta": {}, "annotation_approver": null, "labels": [[0, 47, "level"]]}
+{"id": 10107, "text": "ĐẠI HỌC XÂY DỰNG", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "school"]]}
+{"id": 10108, "text": "Đồ án phân tích thiết kế hệ thống thông tin", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10109, "text": "Phần mềm quản lý thành viên và hoạt động của đội SVTN trường", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10110, "text": "Đại học Xây Dựng.", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "school"]]}
+{"id": 10111, "text": "HỌC VIỆN NIIT", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "org"]]}
+{"id": 10112, "text": "Khóa học: Kiểm thử phần mềm", "meta": {}, "annotation_approver": null, "labels": [[12, 37, "course"]]}
+{"id": 10113, "text": "Chứng chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10114, "text": "2016", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 10115, "text": "Giải Ba Sinh viên giỏi Tiếng Anh, Đại học Xây", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10116, "text": "Dựng.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10117, "text": "Hoàn thành khóa học Kiểm thử phần mềm tại 2017", "meta": {}, "annotation_approver": null, "labels": [[13, 49, "course"], [55, 59, "year"]]}
+{"id": 10118, "text": "Học viện NIIT, Việt Nam.", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "org"]]}
+{"id": 10119, "text": "Học võ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10120, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10121, "text": "II. ỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10122, "text": "09/2013- 09/2017 Đại học kinh doanh và công nghệ Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "year"], [17, 64, "school"]]}
+{"id": 10123, "text": "• Khoa Công ngh ệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[2, 31, "major"]]}
+{"id": 10124, "text": "11/2018 – 12/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10125, "text": "• Khóa H ọc Tester tại TesterHN", "meta": {}, "annotation_approver": null, "labels": [[2, 20, "course"], [26, 34, "org"]]}
+{"id": 10126, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10127, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10128, "text": "ĐẠI HỌC KINH DOANH VÀ CÔNG NGHỆ HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 47, "school"]]}
+{"id": 10129, "text": "08/2014 - 082018", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "year"]]}
+{"id": 10130, "text": "Chuyên ngành: Công Nghệ Thông Tin", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10131, "text": "HỌC TẬP VÀ THỰC HÀNH DỰ ÁN TẠI TESTER TOP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10132, "text": "Học về kĩ thuật", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10133, "text": "HỌC TẬP VÀ LÀM VIỆC TẠI NEXTECH GROUP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10134, "text": "THÁNG 10 - THÁNG 12", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "year"]]}
+{"id": 10135, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10136, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10137, "text": "ĐẠI HỌC KINH TẾ QUỐC DÂN", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "school"]]}
+{"id": 10138, "text": "09/2015 - NAY", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "year"]]}
+{"id": 10139, "text": "Chuyên ngành: Kinh tế phát triển", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10140, "text": "GPA: 3.1/4", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "level"]]}
+{"id": 10141, "text": "+ Tốt nghiệp hệ chính quy Đại Học", "meta": {}, "annotation_approver": null, "labels": [[17, 42, "degree"]]}
+{"id": 10142, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10143, "text": "Tổng cục Hải quan", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10144, "text": "phối hợp với", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10145, "text": "Phòng thương mại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10146, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10147, "text": "nhất, trường Đại học Ngoại Thương, chuyên Đã tham gia khóa học Photoshop", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10148, "text": "GIÁO DỤC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10149, "text": "TRƯỜNG TRUNG HỌC PHỔ THÔNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10150, "text": "Trường THPT Ngô Quyền | 2015 - 2018", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "school"], [30, 41, "year"]]}
+{"id": 10151, "text": "Điểm tốt nghiệp môn Toán: 7.8", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10152, "text": "Điểm tốt nghiệp môn Tiếng Anh: 9.0", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10153, "text": "Điểm tốt nghiệp môn Ngữ Văn: 8.5", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10154, "text": "TRƯỜNG ĐẠI HỌC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10155, "text": "Trường Đại học Ngoại Thương | 2018 - 2022", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "school"], [38, 49, "year"]]}
+{"id": 10156, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10157, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10158, "text": "CHUYÊN NGÀNH: KINH TẾ ĐẦU TƯ", "meta": {}, "annotation_approver": null, "labels": [[16, 35, "major"]]}
+{"id": 10159, "text": "Đại học Kinh tế Quốc dân", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "school"]]}
+{"id": 10160, "text": "9/2015 - nay", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "year"]]}
+{"id": 10161, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10162, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10163, "text": "Đại học Tài nguyên và Môi trường Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 51, "school"]]}
+{"id": 10164, "text": "Chuyên ngành: Công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10165, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10166, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10167, "text": "ĐẠI HỌC CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG 09/2013 - 06/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 53, "school"], [54, 71, "year"]]}
+{"id": 10168, "text": "Chuyên ngành: Công nghệ và thiết bị di động", "meta": {}, "annotation_approver": null, "labels": [[16, 54, "major"]]}
+{"id": 10169, "text": "Điểm trong 4 năm : 3.1/thang điểm 4", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"]]}
+{"id": 10170, "text": "TRUNG TÂM ĐÀO TẠO TEST MASTER", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "org"]]}
+{"id": 10171, "text": "06/2018 - HIỆN NAY", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "year"]]}
+{"id": 10172, "text": "Đang học tester tại trung tâm đào tạo test master", "meta": {}, "annotation_approver": null, "labels": [[22, 54, "org"], [5, 16, "course"]]}
+{"id": 10173, "text": "Chứng Chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10174, "text": "- Chứng chỉ IC3 do IIG", "meta": {}, "annotation_approver": null, "labels": [[2, 18, "cert"]]}
+{"id": 10175, "text": "28/8/2016", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 10176, "text": "Chứng Nhận", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10177, "text": "2015-2016", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 10178, "text": "2016-2017", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 10179, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10180, "text": "QUÁ TRÌNH HỌC TẬP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10181, "text": "2014-2019 Học viên trường Học Viện Kỹ Thuật Mật Mã", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"], [10, 64, "school"]]}
+{"id": 10182, "text": "Ngành: Công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[8, 31, "major"]]}
+{"id": 10183, "text": "Chuyên ngành: An toàn thông tin", "meta": {}, "annotation_approver": null, "labels": [[16, 35, "major"]]}
+{"id": 10184, "text": "12/2018 Học viên Tester tại trung tâm đào tạo Tester Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"], [31, 68, "org"]]}
+{"id": 10185, "text": "Khóa học kiểm thử viên cơ bản", "meta": {}, "annotation_approver": null, "labels": [[0, 38, "course"]]}
+{"id": 10186, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10187, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10188, "text": "09/2015 - Hiện tại", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "year"]]}
+{"id": 10189, "text": "Đại học Thương mại", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 10190, "text": "Chuyên ngành: Quản trị hệ thống thông tin kinh tế", "meta": {}, "annotation_approver": null, "labels": [[16, 60, "major"]]}
+{"id": 10191, "text": "Sinh viên năm cuối", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10192, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10193, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10194, "text": "09/2013 - 09/2017 Học Viện Công nghệ Bưu chính Viễn thông", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [18, 68, "school"]]}
+{"id": 10195, "text": "Chuyên ngành : Điện tử truyền thông", "meta": {}, "annotation_approver": null, "labels": [[17, 44, "major"]]}
+{"id": 10196, "text": "25/5/2016 – 05/7/2016 Chứng chỉ Java", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "year"], [22, 39, "cert"]]}
+{"id": 10197, "text": "Trung tâm đào tạo CDIT của trường", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10198, "text": "10/07/2016 – 30/09/2016 Chứng chỉ Android", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "year"], [24, 44, "cert"]]}
+{"id": 10199, "text": "Thuộc chương trình ươm mầm tài năng SAMSUNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10200, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10201, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10202, "text": " Đại học tài nguyên môi trường 10/2012 -07/2016", "meta": {}, "annotation_approver": null, "labels": [[2, 39, "school"], [40, 56, "year"]]}
+{"id": 10203, "text": "Chuyên ngành: Công Nghệ Thông Tin", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10204, "text": "Tốt nghiệp loại Khá, điểm trung bình 7.3", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [27, 49, "level"]]}
+{"id": 10205, "text": " Trung tâm tester Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[2, 29, "org"]]}
+{"id": 10206, "text": "4/1/2017- 24/01/2017", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "year"]]}
+{"id": 10207, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10208, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10209, "text": "10/2009 - 07/2013", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10210, "text": "Đại học công nghiêp̣ Hà Nôi", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "school"]]}
+{"id": 10211, "text": "Chuyên ngành: Khoa hoc ̣ máy tính", "meta": {}, "annotation_approver": null, "labels": [[16, 37, "major"]]}
+{"id": 10212, "text": "Bằng: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "level"]]}
+{"id": 10213, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10214, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10215, "text": "2015 2019", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 10216, "text": "C HUY Ê N", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10217, "text": "CHỨNG CHỈ TOEIC: 785", "meta": {}, "annotation_approver": null, "labels": [[13, 23, "cert"]]}
+{"id": 10218, "text": "TIN HỌC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10219, "text": "CHỨNG CHỈ MOS - WORLD 2013", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "cert"]]}
+{"id": 10220, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10221, "text": "// HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10222, "text": "10/2005 - 05/2011", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10223, "text": "Học viện Công Nghệ Bưu Chính Viễn Thông", "meta": {}, "annotation_approver": null, "labels": [[0, 50, "school"]]}
+{"id": 10224, "text": "Chuyên ngành: Công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10225, "text": "Tốt nghiệp loại Khá, điểm trung bình 7.85", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [27, 50, "level"]]}
+{"id": 10226, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10227, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10228, "text": "Học viện Nông nghiệp Việt Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "school"]]}
+{"id": 10229, "text": "Chuyên ngành: Quản trị Marketing.", "meta": {}, "annotation_approver": null, "labels": [[16, 36, "major"]]}
+{"id": 10230, "text": "GPA: 2.5/4.0 (Tốt nghiệp tháng 9/2018)", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "level"]]}
+{"id": 10231, "text": "KINH NGHIỆM LÀM VIỆC NKID CORPATIONS – Khu vui chơi giải trí phức hợp", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10232, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10233, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10234, "text": "Đại học Thăng Long", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "school"]]}
+{"id": 10235, "text": "10/2014 - 03/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10236, "text": "Chuyên ngành: Kế toán", "meta": {}, "annotation_approver": null, "labels": [[16, 26, "major"]]}
+{"id": 10237, "text": "Tốt nghiệp loại Khá, điểm trung bình 7.8", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [27, 49, "level"]]}
+{"id": 10238, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10239, "text": "ọc vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10240, "text": "ốt nghiệp khoa Công Nghệ Thông Tin - trường Đại học Công Nghiệp Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[14, 42, "major"], [44, 89, "school"]]}
+{"id": 10241, "text": "Kinh nghi ệm làm việc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10242, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10243, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10244, "text": "Hệ thống đào tạo lập trình viên quốc tế Aprotrain Aptech", "meta": {}, "annotation_approver": null, "labels": [[0, 70, "org"]]}
+{"id": 10245, "text": "Chuyên ngành: Công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10246, "text": "Các môn học và bài tập lớn đã hoàn thành:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10247, "text": "Chuyên ngành: Tester", "meta": {}, "annotation_approver": null, "labels": [[16, 22, "course"]]}
+{"id": 10248, "text": "Tiếng Nhật", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10249, "text": "Tham gia khóa học tiếng nhật sơ cấp", "meta": {}, "annotation_approver": null, "labels": [[9, 44, "course"]]}
+{"id": 10250, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10251, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10252, "text": "09/2013 - 06/2017 Đã tốt nghiệp Đại học Công Nghiệp Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [37, 71, "school"]]}
+{"id": 10253, "text": "Chuyên ngành: Khoa Học Máy Tính", "meta": {}, "annotation_approver": null, "labels": [[16, 36, "major"]]}
+{"id": 10254, "text": "Xếp loại: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "level"]]}
+{"id": 10255, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10256, "text": "Quá trình học tập", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10257, "text": "2007–2010 Cấp 3, Trường THPT Tân Yên 1, tỉnh Bắc Giang.", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"], [19, 45, "school"]]}
+{"id": 10258, "text": "2011–2015 Học viện, Trường Học viện Ngân hàng, TP. Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"], [23, 56, "school"]]}
+{"id": 10259, "text": "Loại: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "level"]]}
+{"id": 10260, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10261, "text": "CÁC KHÓA ĐÀO TẠO", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10262, "text": " Trường đại học : Đại học Công nghệ - Đại học quốc gia Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[24, 79, "school"]]}
+{"id": 10263, "text": " Bằng cấp : cử nhân công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[17, 27, "degree"], [28, 51, "level"]]}
+{"id": 10264, "text": "2013-2017", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 10265, "text": " Điểm tích lũy : 2.8", "meta": {}, "annotation_approver": null, "labels": [[2, 25, "level"]]}
+{"id": 10266, "text": " Website: http://uet.vnu.edu.vn/", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10267, "text": " Tham gia khóa học “Kiểm thử và đảm bảo chất lượng phần mềm”", "meta": {}, "annotation_approver": null, "labels": [[11, 79, "course"]]}
+{"id": 10268, "text": "của trung tâm đào tạo T3H.", "meta": {}, "annotation_approver": null, "labels": [[5, 29, "org"]]}
+{"id": 10269, "text": " Xếp loại : Giỏi", "meta": {}, "annotation_approver": null, "labels": [[2, 21, "level"]]}
+{"id": 10270, "text": " Xếp loại : Khá", "meta": {}, "annotation_approver": null, "labels": [[2, 20, "level"]]}
+{"id": 10271, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10272, "text": "QUÁ TRÌNH HỌC TẬP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10273, "text": "9/2013 - 6/2017", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "year"]]}
+{"id": 10274, "text": "Trường Đại học Giao Thông Vận Tải.", "meta": {}, "annotation_approver": null, "labels": [[9, 42, "school"]]}
+{"id": 10275, "text": "• Chuyên ngành : Công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[19, 42, "major"]]}
+{"id": 10276, "text": "• Số điểm tổng kết : 3.18/4", "meta": {}, "annotation_approver": null, "labels": [[2, 35, "level"]]}
+{"id": 10277, "text": "8/2017 - Hiện tại", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "year"]]}
+{"id": 10278, "text": "Hệ thống đào tạo CNTT T3H", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "org"]]}
+{"id": 10279, "text": "• Đang tham gia khóa học Tester chuyên nghiệp tại Hệ", "meta": {}, "annotation_approver": null, "labels": [[16, 50, "course"], [56, 60, "org"]]}
+{"id": 10280, "text": "thống đào tạo CNTT T3H – Cơ sở Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[0, 47, "org"]]}
+{"id": 10281, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10282, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10283, "text": "2014 - 2018 Đại học Thương Mại", "meta": {}, "annotation_approver": null, "labels": [[12, 35, "school"], [0, 11, "year"]]}
+{"id": 10284, "text": "Chuyên ngành: Quản trị hệ thống thông tin kinh tế", "meta": {}, "annotation_approver": null, "labels": [[16, 60, "major"]]}
+{"id": 10285, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10286, "text": " BẰNG CẤP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10287, "text": "- Cử nhân công nghệ thông tin của trường Học Viện Quản Lý Giáo Dục", "meta": {}, "annotation_approver": null, "labels": [[2, 12, "degree"], [52, 84, "school"], [13, 36, "major"]]}
+{"id": 10288, "text": "- Chứng chỉ Software Testing của trung tâm Tester Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[2, 31, "cert"]]}
+{"id": 10289, "text": " CÁC DỰ ÁN ĐÃ THAM GIA", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10290, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10291, "text": "ỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10292, "text": "Đào tạo lập trình viên quốc tế AiTi - Aptech", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10293, "text": "ải qua một khóa học lập trình với những ngôn ngữ như: C, Java, .Net", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10294, "text": "Trung tâm đào tạo BKI", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10295, "text": "ểm thử phần mềm", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10296, "text": "ải qua một khóa học ngắn hạn về kiểm thử và có tham gia dự án của", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10297, "text": "– 4/2017 Trung tâm đào tạo Tester Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[2, 8, "year"], [9, 46, "org"]]}
+{"id": 10298, "text": "Tr ải qua một khóa học ngắn hạn về chứng chỉ kiểm thử ISTQB", "meta": {}, "annotation_approver": null, "labels": [[45, 76, "course"]]}
+{"id": 10299, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10300, "text": "TRÌNH ĐỘ HỌC VẤN & QUÁ TRÌNH CÔNG TÁC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10301, "text": "09/2009 – 01/2014 Kỹ sư công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [18, 25, "degree"], [26, 49, "major"]]}
+{"id": 10302, "text": "Loại tốt nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "level"]]}
+{"id": 10303, "text": "Khoa: Công Nghệ Phần Mềm", "meta": {}, "annotation_approver": null, "labels": [[6, 31, "major"]]}
+{"id": 10304, "text": "Trường: Đại học Điện Lực", "meta": {}, "annotation_approver": null, "labels": [[11, 33, "school"]]}
+{"id": 10305, "text": "06/2016 – 01/2017 Tham gia khóa học Lập trình android: Bách khoa Aptech", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [27, 58, "course"], [60, 77, "org"]]}
+{"id": 10306, "text": "03/2014 – 05/2017: Lập trình viên tại công ty cổ phần công nghệ ATO", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10307, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10308, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10309, "text": "Đại học Kinh Tế Kỹ Thuật Công Kỹ sư công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "school"], [46, 69, "major"]]}
+{"id": 10310, "text": "Nghiệp", "meta": {}, "annotation_approver": null, "labels": [[0, 8, "school"]]}
+{"id": 10311, "text": "Tốt nghiệp loại Khá, điểm trung bình 7.28", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [27, 50, "level"]]}
+{"id": 10312, "text": "2008 - 2012", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10313, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10314, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10315, "text": "Năm Trình độ Xếp loại Trường học/Trung tâm", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10316, "text": "2010 - 2014", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10317, "text": "Cử nhân công nghệ thông", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"], [11, 30, "major"]]}
+{"id": 10318, "text": "tin", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "major"]]}
+{"id": 10319, "text": "Khá Đại học Tây Bắc", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "level"], [5, 25, "school"]]}
+{"id": 10320, "text": "2016 Chứng chỉ Tester Basic Khá Trung tâm Digitest VN", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "year"], [18, 30, "cert"], [36, 58, "org"]]}
+{"id": 10321, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10322, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10323, "text": "6/2014 - Hiê ̣n tại Học Viện Nông Nghiệp Việt Nam", "meta": {}, "annotation_approver": null, "labels": [[22, 59, "school"], [0, 22, "year"]]}
+{"id": 10324, "text": "Khoa Công Nghê ̣ Thông Tin", "meta": {}, "annotation_approver": null, "labels": [[5, 29, "major"]]}
+{"id": 10325, "text": "Chuyên Nghành Quản Lý Thông Tin", "meta": {}, "annotation_approver": null, "labels": [[16, 36, "major"]]}
+{"id": 10326, "text": "Sinh viên năm 5", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10327, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10328, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10329, "text": "Học tại Học viện Công nghệ", "meta": {}, "annotation_approver": null, "labels": [[10, 34, "school"]]}
+{"id": 10330, "text": "Bưu Chính Viễn thông", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 10331, "text": "Khoa Công nghệ Đa phương tiện", "meta": {}, "annotation_approver": null, "labels": [[5, 36, "major"]]}
+{"id": 10332, "text": "Chuyên ngành Thiết kế", "meta": {}, "annotation_approver": null, "labels": [[15, 27, "major"]]}
+{"id": 10333, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10334, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10335, "text": "CHUYÊN NGÀNH:CÔNG NGHỆ THÔNG TIN ĐẠI HỌC TÀI NGUYÊN VÀ MÔI TRƯỜNG HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[15, 38, "major"], [39, 90, "school"]]}
+{"id": 10336, "text": "9/2015 - 05/2019", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "year"]]}
+{"id": 10337, "text": "- Đạt điểm A các môn chuyên ngành như : Lập trình hướng đối", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10338, "text": "CHUYÊN NGÀNH: LẬP TRÌNH WEB", "meta": {}, "annotation_approver": null, "labels": [[16, 32, "major"]]}
+{"id": 10339, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10340, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10341, "text": "- 14/06/2017: T ốt nghiệp loại Khá, khoa Hệ Thống Thông Tin", "meta": {}, "annotation_approver": null, "labels": [[2, 12, "year"], [14, 40, "level"], [47, 70, "major"]]}
+{"id": 10342, "text": "Kinh T ế, Trường Đại Học Thương Mại.", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "major"], [12, 45, "school"]]}
+{"id": 10343, "text": "https://tmu.edu.vn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10344, "text": "Điểm tích lũy: 2.82", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "level"]]}
+{"id": 10345, "text": "- Tháng 7/2016", "meta": {}, "annotation_approver": null, "labels": [[2, 15, "year"]]}
+{"id": 10346, "text": "– T8/2016: Tham gia khóa học Tester.", "meta": {}, "annotation_approver": null, "labels": [[2, 9, "year"], [20, 37, "course"]]}
+{"id": 10347, "text": "Skype: hongvo69", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10348, "text": "SĐT: 0167 407 5258", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10349, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10350, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10351, "text": "8/2013 - 12/2017", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "year"]]}
+{"id": 10352, "text": "Đại học Thương Mại", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 10353, "text": "Chuyên ngành: Hệ Thống thông tin Quản lý", "meta": {}, "annotation_approver": null, "labels": [[16, 49, "major"]]}
+{"id": 10354, "text": "Tốt nghiệp 12/2017", "meta": {}, "annotation_approver": null, "labels": [[15, 22, "year"]]}
+{"id": 10355, "text": "Trung tâm đào tạo Tester TOP", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "org"]]}
+{"id": 10356, "text": "Chuyên môn: kiểm thử phần mềm", "meta": {}, "annotation_approver": null, "labels": [[14, 39, "major"]]}
+{"id": 10357, "text": "- Đã được Đào tạo về Tester.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10358, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10359, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10360, "text": "- Học tại khoa Điện T ử Viễn T hông- Viện Đại Học Mở Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[17, 44, "major"], [46, 77, "school"]]}
+{"id": 10361, "text": "- T ốt nghiệp loại Khá với điểm trung bình 7.0/10", "meta": {}, "annotation_approver": null, "labels": [[2, 28, "level"], [35, 60, "level"]]}
+{"id": 10362, "text": "- Đã nhận được chứng chỉ hoàn thành khóa học PHP cơ bản và nâng cao tại Vietpro", "meta": {}, "annotation_approver": null, "labels": [[47, 84, "course"], [90, 97, "org"]]}
+{"id": 10363, "text": "- Đã nhận được chứng chỉ hoàn thành khóa học Laravel 5x tại Vietpro", "meta": {}, "annotation_approver": null, "labels": [[47, 68, "course"], [74, 81, "org"]]}
+{"id": 10364, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10365, "text": "Trình độ ngoại ngữ : Anh văn sơ cấp", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10366, "text": "Trình độ học vấn : Cử nhân công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10367, "text": "Trình độ chuyên môn : Đạt chứng chỉ testing software tại bachkhoa-aptech", "meta": {}, "annotation_approver": null, "labels": [[32, 82, "cert"]]}
+{"id": 10368, "text": "Tự giới thiệu", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10369, "text": "Để chuẩn bị cho những bước tiến xa hơn trong sự nghiệp, tôi đã trang bị cho mình những kỹ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10370, "text": "năng sống thiết thực như tham gia công tác xã hội và trải nghiệm cuộc sống thực tế với đa dạng công", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10371, "text": "việc làm thêm chuyen và không chuyên ngành. Chính những hoạt động này đã giúp tôi có cái nhìn bao", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10372, "text": "quát hơn về nhiều khía cạnh cuộc sống, tích lũy thêm kinh nghiệm quy báu, học cách sống và chia sẻ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10373, "text": "thành công.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10374, "text": "Mục tiêu nghề nghiệp", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10375, "text": "Muốn được làm việc trong một công ty trẻ để trẻ với nhiệt huyết và đam mê của mình.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10376, "text": "Luôn nỗ lực từng ngày để hoàn thiện bản thân, trau dồi kiến thức và kĩ năng trong công", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10377, "text": "việc và có thể để bản thân hết mình với công việc .", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10378, "text": "Xác định được đúng mục tiêu phấn đấu là sẽ trở thành một test leader giỏi và là công việc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10379, "text": "tôi sẽ gắn bó lâu dài.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10380, "text": "Quá trình học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10381, "text": "- Từ 2003-2006 học trường THPT Tống Văn Trân – Ý Yên – Nam Định", "meta": {}, "annotation_approver": null, "labels": [[7, 16, "year"], [32, 76, "school"]]}
+{"id": 10382, "text": "- Từ 2006-2010 học trường Đại học Sư Phạm Kỹ Thuật Nam Định", "meta": {}, "annotation_approver": null, "labels": [[7, 16, "year"], [32, 73, "school"]]}
+{"id": 10383, "text": "- Từ 2010-2015 làm việc tại công ty phần mềm công nghệ Thiên An", "meta": {}, "annotation_approver": null, "labels": [[7, 16, "year"]]}
+{"id": 10384, "text": "- Từ T5/2016- T11/2016: Tham gia khóa học tester tại Bachkhoa-aptech", "meta": {}, "annotation_approver": null, "labels": [[7, 24, "year"], [58, 73, "org"], [35, 52, "course"]]}
+{"id": 10385, "text": "- Từ T5/2017 – Nay: Tham gia khóa học Automation Test tại Testmaster.", "meta": {}, "annotation_approver": null, "labels": [[7, 20, "year"], [31, 57, "course"], [63, 73, "org"]]}
+{"id": 10386, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10387, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10388, "text": "09/2018 - 09/2022 Đại học Ngoại thương", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [18, 43, "school"]]}
+{"id": 10389, "text": "Chuyên ngành: Quản trị Kinh doanh", "meta": {}, "annotation_approver": null, "labels": [[16, 37, "major"]]}
+{"id": 10390, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10391, "text": "VIỆN ĐẠI HỌC MỞ HÀ NỘI - KHOA: TÀI CHÍNH NGÂN HÀNG", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "school"], [40, 63, "major"]]}
+{"id": 10392, "text": "Chuyên ngành: Tài chính doanh nghiệp", "meta": {}, "annotation_approver": null, "labels": [[16, 42, "major"]]}
+{"id": 10393, "text": "- Xếp loại tốt nghiệp: Khá.", "meta": {}, "annotation_approver": null, "labels": [[2, 34, "major"]]}
+{"id": 10394, "text": "- Điểm trung bình tốt nghiệp: 7,4.", "meta": {}, "annotation_approver": null, "labels": [[2, 40, "major"]]}
+{"id": 10395, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10396, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10397, "text": "KHOA QUỐC TẾ - ĐẠI HỌC QUỐC GIA HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 49, "school"]]}
+{"id": 10398, "text": "2015 - 2019", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10399, "text": "Chuyên ngành: Phân tích - Kế toán - Kiểm toán", "meta": {}, "annotation_approver": null, "labels": [[16, 55, "major"]]}
+{"id": 10400, "text": "ĐẠI HỌC QUỐC GIA HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "school"]]}
+{"id": 10401, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10402, "text": "Trình độ học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10403, "text": "- Tốt nghiêp trường : Đại Học Sư Phạm Kỹ thuật Hưng Yên", "meta": {}, "annotation_approver": null, "labels": [[28, 70, "school"]]}
+{"id": 10404, "text": "- Chuyên ngành : Kế Toán", "meta": {}, "annotation_approver": null, "labels": [[19, 29, "major"]]}
+{"id": 10405, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10406, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10407, "text": "THPT CHUYÊN LƯƠNG VĂN TỤY - NINH BÌNH", "meta": {}, "annotation_approver": null, "labels": [[0, 43, "school"]]}
+{"id": 10408, "text": "09/2012 - 05/2015", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10409, "text": "Lớp Chuyên Toán", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10410, "text": "ĐẠI HỌC NGOẠI THƯƠNG", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 10411, "text": "09/2015 - 2019", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "year"]]}
+{"id": 10412, "text": "Khoa Quản trị kinh doanh", "meta": {}, "annotation_approver": null, "labels": [[5, 26, "major"]]}
+{"id": 10413, "text": "Chuyên ngành Quản trị kinh doanh quốc tế", "meta": {}, "annotation_approver": null, "labels": [[15, 48, "major"]]}
+{"id": 10414, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10415, "text": "Nguyễn Ngọc Thúy", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10416, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10417, "text": "HỌC VIỆN BÁO CHÍ VÀ TUYÊN TRUYỀN", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "school"]]}
+{"id": 10418, "text": "9/2015 - NAY", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "year"]]}
+{"id": 10419, "text": "Chuyên ngành: Biên tập Xuất Bản", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10420, "text": "ĐẠI HỌC THĂNG LONG", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "school"]]}
+{"id": 10421, "text": "9/2016 - NAY", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "year"]]}
+{"id": 10422, "text": "Chuyên ngành: Quản trị Marketing", "meta": {}, "annotation_approver": null, "labels": [[16, 36, "major"]]}
+{"id": 10423, "text": "uy280797", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10424, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10425, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10426, "text": "Trường Đại học Kinh t Quốc dân: Khóa 58 (2016-2020)", "meta": {}, "annotation_approver": null, "labels": [[10, 38, "school"], [50, 59, "year"]]}
+{"id": 10427, "text": "Chuyê h: T ch h Tiên ti n Đ ểm GPA hiện tại: 2.97/4.0", "meta": {}, "annotation_approver": null, "labels": [[35, 60, "level"]]}
+{"id": 10428, "text": "THPT Đan Phư ng: Niên khóa 2013-2016", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10429, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10430, "text": "ĐẠI HỌC MỎ- ĐỊA CHẤT HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "school"]]}
+{"id": 10431, "text": "Chuyên ngành: Kế toán", "meta": {}, "annotation_approver": null, "labels": [[16, 26, "major"]]}
+{"id": 10432, "text": "Cử nhân kế toán", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"], [11, 21, "major"]]}
+{"id": 10433, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10434, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10435, "text": "09/2014 - 09/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10436, "text": "Trường Đại học Kiểm sát Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "school"]]}
+{"id": 10437, "text": "Chuyên ngành Luật", "meta": {}, "annotation_approver": null, "labels": [[15, 21, "major"]]}
+{"id": 10438, "text": "Xếp loại Trung bình khá", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "level"]]}
+{"id": 10439, "text": "Tin Học (Đạt Chứng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10440, "text": "chỉ Tin học văn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10441, "text": "phòng)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10442, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10443, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10444, "text": "2012 - 2016 Đại học Tài Nguyên và Môi Trường Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [12, 63, "school"]]}
+{"id": 10445, "text": "Ngành Quản lý Tài Nguyên và Môi trường", "meta": {}, "annotation_approver": null, "labels": [[7, 48, "major"]]}
+{"id": 10446, "text": "Chuyên ngành Quản lý Môi trường", "meta": {}, "annotation_approver": null, "labels": [[15, 39, "major"]]}
+{"id": 10447, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10448, "text": "QUÁ TRÌNH HỌC TẬP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10449, "text": "- Chuyên ngành: Hạch toán kế toán", "meta": {}, "annotation_approver": null, "labels": [[18, 40, "major"]]}
+{"id": 10450, "text": "- Trung bình TN: 8.9 Xếp loại TN: Giỏi", "meta": {}, "annotation_approver": null, "labels": [[2, 21, "level"], [22, 43, "level"]]}
+{"id": 10451, "text": "Năm 2008 - 2012", "meta": {}, "annotation_approver": null, "labels": [[5, 16, "year"]]}
+{"id": 10452, "text": "28 - 06 - 1990", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10453, "text": "VIỆN ĐẠI HỌC MỞ HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "school"]]}
+{"id": 10454, "text": "- Khoa : CN Điện tử - Thông tin", "meta": {}, "annotation_approver": null, "labels": [[9, 36, "major"]]}
+{"id": 10455, "text": "- Ngành đào tạo : Điện tử - Viễn thông", "meta": {}, "annotation_approver": null, "labels": [[21, 48, "major"]]}
+{"id": 10456, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10457, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10458, "text": "2011-2014", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 10459, "text": "- Trường : Đại học Giao Thông Tây Nam – Tứ", "meta": {}, "annotation_approver": null, "labels": [[14, 44, "school"]]}
+{"id": 10460, "text": "Xuyên – Thành Đô - Trung Quốc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10461, "text": "- Khoa - Ngành : Tiếng Hán – Hán Ngữ", "meta": {}, "annotation_approver": null, "labels": [[18, 43, "major"]]}
+{"id": 10462, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10463, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10464, "text": "Học viện Ngân Hàng", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 10465, "text": "08/2017 - 05/2021", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10466, "text": "Sinh viên năm 3", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10467, "text": "Chuyên ngành Tài chính - Ngân Hàng", "meta": {}, "annotation_approver": null, "labels": [[15, 40, "major"]]}
+{"id": 10468, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10469, "text": "PHẦN MỀM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10470, "text": "NGOẠI NGỮ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10471, "text": "Tiếng Anh IELTS 7.0", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "cert"]]}
+{"id": 10472, "text": "EDUCATIONS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10473, "text": "DIPLOMATIC ACADEMY OF VIETNAM", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "school"]]}
+{"id": 10474, "text": "(2013-2017)", "meta": {}, "annotation_approver": null, "labels": [[1, 10, "year"]]}
+{"id": 10475, "text": "Bachelor of International Relationship & Diplomatic", "meta": {}, "annotation_approver": null, "labels": [[0, 8, "degree"], [12, 51, "major"]]}
+{"id": 10476, "text": "IELTS 7.0", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "cert"]]}
+{"id": 10477, "text": "Italian Level B1", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "cert"]]}
+{"id": 10478, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10479, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10480, "text": "2014 - 2018", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10481, "text": "Đại học Ngoại thương", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 10482, "text": "Chuyên ngành: Kinh doanh quốc tế", "meta": {}, "annotation_approver": null, "labels": [[16, 38, "major"]]}
+{"id": 10483, "text": "GPA: 3.31/4 7.99/10", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "level"], [12, 19, "level"]]}
+{"id": 10484, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10485, "text": "HỌC VẤN ĐẠI HỌC NORTHEASTERN - BOSTON", "meta": {}, "annotation_approver": null, "labels": [[11, 42, "school"]]}
+{"id": 10486, "text": "Cử nhân - Quản trị kinh doanh Quốc tế", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"], [13, 46, "major"]]}
+{"id": 10487, "text": "ĐẠI HỌC NGOẠI THƯƠNG - HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 10488, "text": "Cử nhân - Quản trị kinh doanh", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"], [13, 34, "major"]]}
+{"id": 10489, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10490, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10491, "text": "TRƯỜNG THPT CHU VĂN AN", "meta": {}, "annotation_approver": null, "labels": [[10, 26, "school"]]}
+{"id": 10492, "text": "2010 - 2013", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10493, "text": "HỌC VIỆN NGÂN HÀNG", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 10494, "text": "2013 - 2017", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10495, "text": "Chuyên ngành: Tiếng anh Tài chính - Ngân hàng.", "meta": {}, "annotation_approver": null, "labels": [[15, 53, "major"]]}
+{"id": 10496, "text": "Tốt nghiệp loại Khá.", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"]]}
+{"id": 10497, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10498, "text": "Chứng Chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10499, "text": "0963616428", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10500, "text": "Tốt nghiệp loại giỏi khóa đào tạo Kế toán tại Trung tâm đào tạo 15/09/2016", "meta": {}, "annotation_approver": null, "labels": [[27, 53, "course"], [59, 79, "org"], [80, 90, "year"]]}
+{"id": 10501, "text": "liên tục - Đại học Kinh tế quốc dân.", "meta": {}, "annotation_approver": null, "labels": [[13, 44, "org"]]}
+{"id": 10502, "text": "Tốt nghiệp khóa đào tạo Ứng dụng công nghệ thông tin cơ bản tại 27/11/2017", "meta": {}, "annotation_approver": null, "labels": [[15, 75, "course"], [81, 91, "year"]]}
+{"id": 10503, "text": "Trung tâm Ngoại ngữ - Tin học HDIU - Đại học Đông Đô.", "meta": {}, "annotation_approver": null, "labels": [[0, 61, "org"]]}
+{"id": 10504, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10505, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10506, "text": "2014-2018 Đại học Công Đoàn", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"], [10, 31, "school"]]}
+{"id": 10507, "text": "Chuyên ngành: Công tác xã hội", "meta": {}, "annotation_approver": null, "labels": [[16, 36, "major"]]}
+{"id": 10508, "text": "KINH NGHIỆM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10509, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10510, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10511, "text": "Đại học Thương Mại", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 10512, "text": "(8/2016 > nay)", "meta": {}, "annotation_approver": null, "labels": [[1, 13, "year"]]}
+{"id": 10513, "text": "Chuyên ngành: Marketing Thương mại", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10514, "text": "Sinh viên năm cuối, điểm tích luỹ hiện tại xếp loại Khá.", "meta": {}, "annotation_approver": null, "labels": [[54, 70, "level"]]}
+{"id": 10515, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10516, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10517, "text": "KỸ SƯ CÔNG NGHỆ THÔNG TIN", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "degree"], [8, 31, "major"]]}
+{"id": 10518, "text": "Đại Học Điện Lực", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "school"]]}
+{"id": 10519, "text": "GPA 6.8", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "level"]]}
+{"id": 10520, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10521, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10522, "text": "09. 2015 - 06.2019 Trường Đại học Bách Khoa Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[19, 59, "school"], [0, 18, "year"]]}
+{"id": 10523, "text": "KINH NGHIỆM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10524, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10525, "text": "Tôi theo học và tốt nghiệp chuyên nghành thiết kế đồ họa. Trường", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10526, "text": "XIN CHÀO !", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10527, "text": "ĐHSP Nghệ thuật Trung Ương ( khóa học 2011 - 2016 ). Ngoài ra,", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10528, "text": "Tôi tên là: LÊ THỊ HUYỀN TRANG tôi còn tham gia một số khóa học về tư duy và phần mềm thiết kế", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10529, "text": "Sinh ngày: 30.07.1993", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10530, "text": "đồ họa tại các trung tâm đồ họa.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10531, "text": "Tôi tốt nghiệp chuyên nghành SKILLS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10532, "text": "thiết kế đồ họa, trường ĐHSP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10533, "text": "Kỹ năng mềm", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10534, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10535, "text": "Trình độ học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10536, "text": "TRƯỜNG CAO ĐẲNG CÔNG NGHỆ VÀ KINH TẾ CÔNG NGHIỆP", "meta": {}, "annotation_approver": null, "labels": [[0, 62, "school"]]}
+{"id": 10537, "text": "2012", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 10538, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10539, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10540, "text": "09/2014 - 08/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10541, "text": "Đại học Kinh tế Quốc dân", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "school"]]}
+{"id": 10542, "text": "Cử nhân Kinh tế", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "degree"]]}
+{"id": 10543, "text": "Chuyên ngành: Kinh tế Đầu tư", "meta": {}, "annotation_approver": null, "labels": [[16, 35, "major"]]}
+{"id": 10544, "text": "Xếp loại: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "level"]]}
+{"id": 10545, "text": "Hình thức đào tạo: Chính quy, Chương trình Chất lượng cao", "meta": {}, "annotation_approver": null, "labels": [[24, 34, "degree"], [36, 71, "degree"]]}
+{"id": 10546, "text": "(Dạy& học bằng Tiếng anh).", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10547, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10548, "text": "10-2011 - 06-2013", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10549, "text": "CAO ĐẲNG KINH TẾ KỸ THUẬT VIỆT TRÌ", "meta": {}, "annotation_approver": null, "labels": [[0, 44, "school"]]}
+{"id": 10550, "text": "Chuyên ngành: Kế toán", "meta": {}, "annotation_approver": null, "labels": [[16, 26, "major"]]}
+{"id": 10551, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10552, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10553, "text": "HỌC VIỆN BÁO CHÍ VÀ TUYÊN TRUYỀN 2016-2019", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "school"], [42, 51, "year"]]}
+{"id": 10554, "text": "KHOA QUAN HỆ CÔNG CHÚNG VÀ QUẢNG CÁO", "meta": {}, "annotation_approver": null, "labels": [[5, 43, "major"]]}
+{"id": 10555, "text": "CHỨNG CHỈ TIẾNG ANH B2", "meta": {}, "annotation_approver": null, "labels": [[13, 27, "cert"]]}
+{"id": 10556, "text": "CHỨNG CHỈ TIN HỌC", "meta": {}, "annotation_approver": null, "labels": [[13, 21, "cert"]]}
+{"id": 10557, "text": "KHOÁ HỌC PHOTOSHOP - CORLOR ME", "meta": {}, "annotation_approver": null, "labels": [[11, 32, "course"]]}
+{"id": 10558, "text": "KHOÁ HỌC INDESIGN - COLOR ME", "meta": {}, "annotation_approver": null, "labels": [[11, 30, "course"]]}
+{"id": 10559, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10560, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10561, "text": "09-2009 - 07-2013", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10562, "text": "ĐẠI HỌC KINH DOANH & CÔNG NGHỆ HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 45, "school"]]}
+{"id": 10563, "text": "Chuyên ngành: Kế toán", "meta": {}, "annotation_approver": null, "labels": [[16, 26, "major"]]}
+{"id": 10564, "text": "TIN HỌC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10565, "text": "Bằng cấp: Cử nhân Kế toán", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "degree"], [25, 35, "major"]]}
+{"id": 10566, "text": "Loại Tốt Nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "level"]]}
+{"id": 10567, "text": "11-2011 - 07-2015", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10568, "text": "Excel", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10569, "text": "ĐẠI HỌC NGOẠI NGỮ - ĐẠI HỌC QUỐC GIA HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 55, "school"]]}
+{"id": 10570, "text": "Chuyên ngành: Tiếng Anh", "meta": {}, "annotation_approver": null, "labels": [[16, 27, "major"]]}
+{"id": 10571, "text": "PowerPoint", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10572, "text": "Bằng cấp: Cử nhân Ngoại ngữ", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "degree"]]}
+{"id": 10573, "text": "Outlook", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10574, "text": "Loại Tốt Nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "level"]]}
+{"id": 10575, "text": "11-2014 - 12-2014", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10576, "text": "CÔNG TY ĐẦU TƯ VÀ THƯƠNG MẠI THẾ NAM", "meta": {}, "annotation_approver": null, "labels": [[0, 46, "org"]]}
+{"id": 10577, "text": "Chuyên ngành: Kỹ năng đàm phán, ký kết hợp đồng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10578, "text": "Bằng cấp: Chứng nhận tham gia khóa đào tạo nâng cao kỹ", "meta": {}, "annotation_approver": null, "labels": [[38, 67, "course"]]}
+{"id": 10579, "text": "năng quản trị doanh nghiệp", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "course"]]}
+{"id": 10580, "text": "Loại Tốt Nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "level"]]}
+{"id": 10581, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10582, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10583, "text": "Trường đại học Luật Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 36, "school"]]}
+{"id": 10584, "text": "Khoa Luật Học Chuyên ngành Luật Dân sự.", "meta": {}, "annotation_approver": null, "labels": [[5, 48, "major"]]}
+{"id": 10585, "text": "2015 - 2019", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10586, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10587, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10588, "text": "ốt Nghiệp: Đại họcThương Mại", "meta": {}, "annotation_approver": null, "labels": [[15, 37, "school"]]}
+{"id": 10589, "text": "( 2014 - 2018)", "meta": {}, "annotation_approver": null, "labels": [[2, 13, "year"]]}
+{"id": 10590, "text": "Chuyên ngành: K", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10591, "text": "ếp loại tốt nghiệp : Khá", "meta": {}, "annotation_approver": null, "labels": [[5, 32, "level"]]}
+{"id": 10592, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10593, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10594, "text": "Trường ĐH Kinh Doanh và Công Nghệ Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 50, "school"]]}
+{"id": 10595, "text": "Khoa Kế toán", "meta": {}, "annotation_approver": null, "labels": [[5, 15, "major"]]}
+{"id": 10596, "text": "Tốt nghiệp loại Giỏi, điểm trung bình 8.1/10", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "level"], [28, 53, "level"]]}
+{"id": 10597, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10598, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10599, "text": "09/2014 - 11/2017 Học Viện Tài Chính", "meta": {}, "annotation_approver": null, "labels": [[18, 41, "school"], [0, 17, "year"]]}
+{"id": 10600, "text": "- Chuyên ngành: Kiểm toán", "meta": {}, "annotation_approver": null, "labels": [[18, 30, "major"]]}
+{"id": 10601, "text": "- Sinh viên năm cuối, điểm trung bình 7.59/10", "meta": {}, "annotation_approver": null, "labels": [[26, 52, "level"]]}
+{"id": 10602, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10603, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10604, "text": "ĐẠI HỌC MỎ - ĐỊA CHẤT HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "school"]]}
+{"id": 10605, "text": "08/2013 - 09/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10606, "text": "- Chuyên ngành: Quản lí đất đai", "meta": {}, "annotation_approver": null, "labels": [[18, 37, "major"]]}
+{"id": 10607, "text": "- Tốt nghiệp loại : Khá", "meta": {}, "annotation_approver": null, "labels": [[2, 29, "level"]]}
+{"id": 10608, "text": "Chứng Chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10609, "text": "- Chứng chỉ Tin Học ứng dụng của Bộ Giáo Dục.", "meta": {}, "annotation_approver": null, "labels": [[15, 56, "cert"]]}
+{"id": 10610, "text": "2018", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 10611, "text": "- Chứng chỉ Ngoại Ngữ của Bộ Giáo Dục.", "meta": {}, "annotation_approver": null, "labels": [[15, 48, "cert"]]}
+{"id": 10612, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10613, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10614, "text": "HỌC VIỆN BÁO CHÍ VÀ TUYÊN TRUYỀN", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "school"]]}
+{"id": 10615, "text": "Ngành học: Báo in", "meta": {}, "annotation_approver": null, "labels": [[12, 20, "major"]]}
+{"id": 10616, "text": "Hiện tại là sinh viên năm 4", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10617, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10618, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10619, "text": "Chuyên ngành: Dược sỹ", "meta": {}, "annotation_approver": null, "labels": [[16, 27, "major"]]}
+{"id": 10620, "text": "Xếp loại: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "level"]]}
+{"id": 10621, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10622, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10623, "text": "Đại học Kinh tế quốc dân", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "school"]]}
+{"id": 10624, "text": "09/2014 - 08/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10625, "text": "Bằng cấp: Cử nhân kinh tế", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "degree"]]}
+{"id": 10626, "text": "Chuyên ngành: Kế toán tổng hợp", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10627, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10628, "text": "behance.net/susuu9668", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10629, "text": "2014-2018: Đại học Hòa Bình", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"], [11, 31, "school"]]}
+{"id": 10630, "text": "Là trường đại học dân lập, thành lập từ năm", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10631, "text": "2008.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10632, "text": "Môi trường năng động, sáng tạo, lý thuyết", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10633, "text": "song song với thực hành ngay tại giảng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10634, "text": "quả.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10635, "text": "Được trang bị những kiến thức cùng với thực", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10636, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10637, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10638, "text": "ĐẠI HỌC NÔNG NGHIỆP VIỆT NAM", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "school"]]}
+{"id": 10639, "text": "Khoa: Quản trị kinh doanh", "meta": {}, "annotation_approver": null, "labels": [[6, 27, "major"]]}
+{"id": 10640, "text": "Chuyên ngành: Quản trị tài chính", "meta": {}, "annotation_approver": null, "labels": [[16, 38, "major"]]}
+{"id": 10641, "text": "Kinh Nghiệm Làm Việc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10642, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10643, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10644, "text": "2008-2013 Tốt nghiệp Đại học Xây Dựng", "meta": {}, "annotation_approver": null, "labels": [[25, 46, "school"], [0, 9, "year"]]}
+{"id": 10645, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10646, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10647, "text": "2011 – 7/2015 Đại học Điện Lực", "meta": {}, "annotation_approver": null, "labels": [[14, 36, "school"], [0, 13, "year"]]}
+{"id": 10648, "text": "Chuyên ngành: Điện tử Viễn thông", "meta": {}, "annotation_approver": null, "labels": [[16, 41, "major"]]}
+{"id": 10649, "text": "18/10 – 18/11 Trung tâm Đào tạo SkyGate", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "year"], [14, 42, "org"]]}
+{"id": 10650, "text": "Học SEO", "meta": {}, "annotation_approver": null, "labels": [[0, 8, "course"]]}
+{"id": 10651, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10652, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10653, "text": "09-2013 - 06-2016", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10654, "text": "CAO ĐẲNG TRUYỀN HÌNH", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 10655, "text": "Chuyên ngành: Báo chí Đa phương tiện", "meta": {}, "annotation_approver": null, "labels": [[16, 44, "major"]]}
+{"id": 10656, "text": "Bằng cấp: Cử nhân Báo Chí", "meta": {}, "annotation_approver": null, "labels": [[14, 34, "major"]]}
+{"id": 10657, "text": "Loại Tốt Nghiệp: Trung bình khá", "meta": {}, "annotation_approver": null, "labels": [[0, 38, "level"]]}
+{"id": 10658, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10659, "text": "HỌC TẬP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10660, "text": "Cử nhân công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"], [11, 34, "major"]]}
+{"id": 10661, "text": "Học Viện Kỹ Thuật Quân Sự | 10/ 2015 11/ 2017", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "school"], [37, 54, "year"]]}
+{"id": 10662, "text": "Xếp loại học lực: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "level"]]}
+{"id": 10663, "text": "Chứng chỉ lập trình viên web", "meta": {}, "annotation_approver": null, "labels": [[13, 35, "cert"]]}
+{"id": 10664, "text": "Cử Nhân Công Nghệ Thông Tin | 10/ 2015 11/ 2017", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"], [37, 54, "year"], [11, 34, "major"]]}
+{"id": 10665, "text": "Php, Javascript, html, css, Mysql", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10666, "text": "Laravel framework, Vuejs", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10667, "text": "2015 03/ 2019", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10668, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10669, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10670, "text": "Đại học Thủy Lợi", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "school"]]}
+{"id": 10671, "text": "Chuyên ngành: Kỹ thuật tài nguyên nước", "meta": {}, "annotation_approver": null, "labels": [[16, 48, "major"]]}
+{"id": 10672, "text": "Tốt nghiệp loại Khá, điểm trung bình 8.0", "meta": {}, "annotation_approver": null, "labels": [[27, 49, "level"], [0, 25, "level"]]}
+{"id": 10673, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10674, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10675, "text": "HỌC VIỆN CÔNG NGHỆ BC -VT", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "school"]]}
+{"id": 10676, "text": "Chuyên ngành: Quản trị marketing", "meta": {}, "annotation_approver": null, "labels": [[16, 36, "major"]]}
+{"id": 10677, "text": "Tốt nghiệp loại Khá, điểm trung bình 2.7", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [27, 49, "level"]]}
+{"id": 10678, "text": "Kinh Nghiệm Làm Việc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10679, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10680, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10681, "text": "9/2015", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "year"]]}
+{"id": 10682, "text": "Đại học Ngoại Ngữ - Đại học Quốc gia Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 55, "school"]]}
+{"id": 10683, "text": "Chuyên Ngành: Tiếng Anh (Biên phiên dịch)", "meta": {}, "annotation_approver": null, "labels": [[16, 27, "major"]]}
+{"id": 10684, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10685, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10686, "text": "CHUYÊN NGÀNH: KẾ TOÁN - KIỂM TOÁN", "meta": {}, "annotation_approver": null, "labels": [[16, 41, "major"]]}
+{"id": 10687, "text": "Đại học Thương Mại", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 10688, "text": "09/2015 - 04/2019", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10689, "text": "Tốt nghiệp loại Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"]]}
+{"id": 10690, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10691, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10692, "text": "Chương trình tình nguyê ̣n \"Mùa gió", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10693, "text": "THPT Chuyên Bắc Giang [ 8/2013 - 5/2016 ]", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "school"], [27, 42, "year"]]}
+{"id": 10694, "text": "ấm\" [ 2016 ]", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10695, "text": "Chuyên Văn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10696, "text": "Chứng chỉ Toeic [ 2018 ]", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "cert"], [20, 25, "year"]]}
+{"id": 10697, "text": "Đại học Ngoa ̣i thương [ 10/2016 - nay ]", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "school"], [29, 42, "year"]]}
+{"id": 10698, "text": "Chuyên ngành: Kinh tế và Phát triển quốc tế", "meta": {}, "annotation_approver": null, "labels": [[16, 55, "major"]]}
+{"id": 10699, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10700, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10701, "text": "Chương trình tình nguyê ̣n \"Mùa gió", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10702, "text": "THPT Chuyên Bắc Giang [ 8/2013 - 5/2016 ]", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "school"], [27, 42, "year"]]}
+{"id": 10703, "text": "ấm\" [ 2016 ]", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10704, "text": "Chuyên Văn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10705, "text": "Chứng chỉ Toeic [ 2018 ]", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "cert"]]}
+{"id": 10706, "text": "Đại học Ngoa ̣i thương [ 10/2016 - nay ]", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "school"], [29, 42, "year"]]}
+{"id": 10707, "text": "Chuyên ngành: Kinh tế và Phát triển quốc tế", "meta": {}, "annotation_approver": null, "labels": [[16, 55, "major"]]}
+{"id": 10708, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10709, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10710, "text": "10/2012 - 06/2016", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10711, "text": "Viện Đại Học Mở Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "school"]]}
+{"id": 10712, "text": "Chuyên ngành: Tài Chính Ngân Hàng", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 10713, "text": "Tốt nghiệp loại Khá, điểm trung bình 7.27", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [27, 50, "level"]]}
+{"id": 10714, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10715, "text": "QUÁ TRÌNH HỌC TẬP:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10716, "text": "9/2014 – 6/2018: Học chuyên ngành Quản trị kinh doanh tại Đại", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "year"], [17, 58, "major"], [64, 68, "school"]]}
+{"id": 10717, "text": "học Kinh Tế - Đại học Quốc Gia Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[0, 47, "school"]]}
+{"id": 10718, "text": "✓ GPA : 3.36/4_ Loại Giỏi.", "meta": {}, "annotation_approver": null, "labels": [[2, 14, "level"], [16, 27, "level"]]}
+{"id": 10719, "text": "✓ TOEIC: 685/990.", "meta": {}, "annotation_approver": null, "labels": [[2, 16, "cert"]]}
+{"id": 10720, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10721, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10722, "text": "TRƯỜNG ĐẠI HỌC THƯƠNG MẠI", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "school"]]}
+{"id": 10723, "text": "06/2019", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"]]}
+{"id": 10724, "text": "Chuyên ngành: Quản trị kinh doanh", "meta": {}, "annotation_approver": null, "labels": [[16, 37, "major"]]}
+{"id": 10725, "text": "TRƯỜNG CAO ĐẲNG Y TẾ HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "school"]]}
+{"id": 10726, "text": "09/2009 - 08/2012", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10727, "text": "Chuyên ngành: Kỹ thuật viên hình ảnh", "meta": {}, "annotation_approver": null, "labels": [[16, 44, "major"]]}
+{"id": 10728, "text": "Tốt nghiệp loại Khá, điểm trung bình 7.2", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [27, 49, "level"]]}
+{"id": 10729, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10730, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10731, "text": "08/2011 - 08/2015 Viện Đại học Mở Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [18, 49, "school"]]}
+{"id": 10732, "text": "Chuyên ngành: Luật kinh tế", "meta": {}, "annotation_approver": null, "labels": [[16, 32, "major"]]}
+{"id": 10733, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10734, "text": "Quá trình đào tạo", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10735, "text": "2008-2012: Cử nhân chuyên ngành Tài chính – Ngân hàng", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"], [11, 21, "degree"], [37, 62, "major"]]}
+{"id": 10736, "text": "Đại học kinh doanh và Công nghệ Hà Nội. Xếp loại: Khá.", "meta": {}, "annotation_approver": null, "labels": [[0, 47, "school"], [49, 66, "level"]]}
+{"id": 10737, "text": "Phẩm chất cá nhân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10738, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10739, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10740, "text": "HỆ THỐNG ĐÀO TẠO CNTT QUỐC TẾ BACHKHOA-APTECH 09/2011 - 06/2014", "meta": {}, "annotation_approver": null, "labels": [[0, 55, "school"], [56, 73, "year"]]}
+{"id": 10741, "text": "Lập trình viên Quốc tế", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10742, "text": "Tốt nghiệp loại Khá ngành Lập trình viên Quốc tế. Học thêm chuyên ngành thiết kế đồ họa.", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [33, 63, "major"]]}
+{"id": 10743, "text": "Kinh Nghiệm Làm Việc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10744, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10745, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10746, "text": "09/2017 - Hiện nay", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "year"]]}
+{"id": 10747, "text": "Đại học Thăng Long", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "school"]]}
+{"id": 10748, "text": "Chuyên ngành: Quản trị Marketing", "meta": {}, "annotation_approver": null, "labels": [[16, 36, "major"]]}
+{"id": 10749, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10750, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10751, "text": "CỬ NHÂN | KHOA QUỐC TẾ - ĐẠI HỌC QUỐC GIA HÀ NỘI | 2014 - 2018", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"], [13, 29, "major"], [32, 62, "school"], [65, 76, "year"]]}
+{"id": 10752, "text": "· Chuyên ngành: Kinh doanh quốc tế", "meta": {}, "annotation_approver": null, "labels": [[18, 40, "major"]]}
+{"id": 10753, "text": "· Ngành phụ: Marketing", "meta": {}, "annotation_approver": null, "labels": [[15, 24, "major"]]}
+{"id": 10754, "text": "· GPA: 3.57/4", "meta": {}, "annotation_approver": null, "labels": [[2, 13, "level"]]}
+{"id": 10755, "text": "· Học bổng loại Giỏi các năm học 2015 – 2016, 2016 – 2017, & 2017 – 2018.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10756, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10757, "text": "ĐẠI HỌC KHOA HỌC TỰ NHIÊN - ĐHQGHN", "meta": {}, "annotation_approver": null, "labels": [[0, 40, "school"]]}
+{"id": 10758, "text": "Chuyên ngành: Cử nhân Khoa học Tài năng Vật lý", "meta": {}, "annotation_approver": null, "labels": [[16, 57, "major"]]}
+{"id": 10759, "text": "Tốt nghiệp loại Xuất sắc, GPA: 3.69", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "level"], [35, 44, "level"]]}
+{"id": 10760, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10761, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10762, "text": "2017-2021 Đại học Ngoại Thương", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"], [10, 35, "school"]]}
+{"id": 10763, "text": "Chuyên ngành: Thương mại quốc tế", "meta": {}, "annotation_approver": null, "labels": [[16, 41, "major"]]}
+{"id": 10764, "text": "2014-2017 THPT Nhã Nam – Bắc Giang", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"], [10, 37, "school"]]}
+{"id": 10765, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10766, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10767, "text": "ĐẠI HỌC LUẬT HÀ NỘI CHUYÊN NGÀNH: LUẬT HỌC", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "school"], [43, 54, "major"]]}
+{"id": 10768, "text": "09/2017 - HIỆN TẠI", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "year"]]}
+{"id": 10769, "text": "GPA học kỳ I: 2.8/4.0", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "level"]]}
+{"id": 10770, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10771, "text": "2017", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 10772, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10773, "text": "góp cho công ty và hoàn thiện bản thân.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10774, "text": "ỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10775, "text": "2016", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 10776, "text": "– hiện tại Đại học Bách Khoa Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[14, 44, "school"]]}
+{"id": 10777, "text": "Chuyên ngành: Sư phạm kĩ thuật - Công nghệ Thông tin", "meta": {}, "annotation_approver": null, "labels": [[16, 37, "major"], [40, 63, "major"]]}
+{"id": 10778, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10779, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10780, "text": "Khóa 8", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10781, "text": "9/2013 — Hiện tại", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "year"]]}
+{"id": 10782, "text": "Đại học Công Nghiệp Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "school"]]}
+{"id": 10783, "text": "Sinh viên năm 4 chuyên ngành: Khoa học máy tính", "meta": {}, "annotation_approver": null, "labels": [[34, 54, "major"]]}
+{"id": 10784, "text": "Đại học Công Nghiệp Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "school"]]}
+{"id": 10785, "text": "9/2013 — Hiện tại", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "year"]]}
+{"id": 10786, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10787, "text": "03/2016 - 12/2016", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10788, "text": "Công ty Lotteria Việt Nam", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10789, "text": "Nhân viên bán hàng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10790, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10791, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10792, "text": "9/2013 - 6/2017 Đại học Thương Mại", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "year"], [16, 39, "school"]]}
+{"id": 10793, "text": "Chuyên ngành: Quản trị hệ thống thông tin", "meta": {}, "annotation_approver": null, "labels": [[16, 50, "major"]]}
+{"id": 10794, "text": "Khoa: Hệ thống thông tin kinh tế - Thương mại điện tử", "meta": {}, "annotation_approver": null, "labels": [[6, 39, "major"], [42, 67, "major"]]}
+{"id": 10795, "text": "Tại trường Đại học thương mại được học về:", "meta": {}, "annotation_approver": null, "labels": [[15, 38, "school"]]}
+{"id": 10796, "text": "+Thiết kế cơ sở dữ liệu", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10797, "text": "07/2016 - 08/21016 Là học viên của Trung tâm Tester Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "year"], [39, 66, "org"]]}
+{"id": 10798, "text": "Tham gia khóa học Tester", "meta": {}, "annotation_approver": null, "labels": [[9, 26, "course"]]}
+{"id": 10799, "text": "Nội dung: Tạo test plan, Viết test case, Test bugs, Viết báo cáo, Quản lí", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10800, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10801, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10802, "text": "ĐẠI HỌC THƯƠNG MẠI HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "school"]]}
+{"id": 10803, "text": "Chuyên ngành: Quản trị nguồn nhân lực | Loại tốt nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[16, 46, "major"], [49, 75, "level"]]}
+{"id": 10804, "text": "2016 - 2019", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10805, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10806, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10807, "text": "HỌC VIỆN TÀI CHÍNH", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 10808, "text": "8/2014 - 8/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "year"]]}
+{"id": 10809, "text": "Chuyên ngành : Tài chính doanh nghiệp", "meta": {}, "annotation_approver": null, "labels": [[17, 43, "major"]]}
+{"id": 10810, "text": "Tốt nghiệp loại : khá", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "level"]]}
+{"id": 10811, "text": "Đông Ngạc, Bắc Từ Liêm", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10812, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10813, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10814, "text": "2017", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 10815, "text": "Học viện Nông nghiệp Việt Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "school"]]}
+{"id": 10816, "text": "2019", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 10817, "text": "(Đại Học)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10818, "text": "Kế t oán - T ốt nghiệp loại Khá hệ", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "major"], [15, 40, "level"]]}
+{"id": 10819, "text": "chính quy", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10820, "text": "2013 Trường Đại học Kinh tế Quốc", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"], [5, 41, "school"]]}
+{"id": 10821, "text": "2013", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 10822, "text": "dân (Chứng chỉ chuyên ngành)", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "school"]]}
+{"id": 10823, "text": "Kế t oán viên - T ốt nghiệp loại Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "major"], [20, 46, "level"]]}
+{"id": 10824, "text": "2013 Trung tâm kế toán Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"], [5, 36, "org"]]}
+{"id": 10825, "text": "2013", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 10826, "text": "(Chứng chỉ chuyên ngành)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10827, "text": "Kế t oán t ổng hợp - T ốt nghiệp loại", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "major"], [28, 49, "level"]]}
+{"id": 10828, "text": "Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "level"]]}
+{"id": 10829, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10830, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10831, "text": "Đại học Ngoại thương", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 10832, "text": "Chuyên ngành: Ngân hàng", "meta": {}, "annotation_approver": null, "labels": [[16, 27, "major"]]}
+{"id": 10833, "text": "Năm thứ 3", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10834, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10835, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10836, "text": "Đại học Ngoại Thương [ 10/2017 - 05/2022 ]", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"], [28, 45, "year"]]}
+{"id": 10837, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10838, "text": "• Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10839, "text": " Đam mê viết lách;", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10840, "text": " Yêu thích và có định hướng theo nghề", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10841, "text": "Học viện Ngân hàng", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 10842, "text": "Chuyên ngành: Ngôn ngữ Anh", "meta": {}, "annotation_approver": null, "labels": [[16, 31, "major"]]}
+{"id": 10843, "text": "Content Marketing;", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10844, "text": " Nguyên tắc làm việc: Phải làm mới được", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10845, "text": "Chuyên ngành: Quản trị marketing nói.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10846, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10847, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10848, "text": "ĐẠI HỌC KINH TẾ QUỐC DÂN", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "school"]]}
+{"id": 10849, "text": "2011 - 2015", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10850, "text": "Cử nhân- Kinh Tế Phát Triển", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"], [12, 35, "major"]]}
+{"id": 10851, "text": "2016 - 2018", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10852, "text": "HIGHLIGHT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10853, "text": "Cử Nhân Kinh Tế đại học", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"]]}
+{"id": 10854, "text": "Kinh Tế Quốc dân", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "school"]]}
+{"id": 10855, "text": "Tố nghiệp Master of", "meta": {}, "annotation_approver": null, "labels": [[14, 20, "degree"]]}
+{"id": 10856, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10857, "text": "HỌC TẬP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10858, "text": "2011 - 2015 Đại học Văn Hóa Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [12, 41, "school"]]}
+{"id": 10859, "text": "Khoa Viết văn - Báo chí", "meta": {}, "annotation_approver": null, "labels": [[5, 28, "major"]]}
+{"id": 10860, "text": "CHỨNG CHỈ, GIẢI THƯỞNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10861, "text": "Bằng Cử nhân ngành Viết văn - Báo chí (loại Khá)", "meta": {}, "annotation_approver": null, "labels": [[7, 17, "degree"], [50, 60, "level"]]}
+{"id": 10862, "text": "Chứng chỉ Nhiếp ảnh cơ bản", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "cert"]]}
+{"id": 10863, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10864, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10865, "text": "09/2010 - 06/2014 Đại học Văn hóa Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [18, 46, "school"]]}
+{"id": 10866, "text": "Chuyên ngành: Văn hóa học", "meta": {}, "annotation_approver": null, "labels": [[16, 30, "major"]]}
+{"id": 10867, "text": "Tốt nghiệp loại Giỏi", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "level"]]}
+{"id": 10868, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10869, "text": "GIÁO DỤC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10870, "text": "2012 – 2016: Đại học Sư phạm Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [13, 42, "school"]]}
+{"id": 10871, "text": "Chuyên ngành: Cử nhân Văn học", "meta": {}, "annotation_approver": null, "labels": [[16, 36, "major"]]}
+{"id": 10872, "text": "Khoa: Ngữ văn", "meta": {}, "annotation_approver": null, "labels": [[6, 16, "major"]]}
+{"id": 10873, "text": "2012 – 2013: Khóa học Hán ngữ trình độ Sơ cấp và Trung cấp.", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [24, 72, "course"]]}
+{"id": 10874, "text": "2013 – 2014: Khoá học chứng chỉ TOEIC.", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [13, 42, "course"]]}
+{"id": 10875, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10876, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10877, "text": "ĐẠI HỌC ĐÔNG ĐÔ", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "school"]]}
+{"id": 10878, "text": "Chuyên ngành: Tài chính - Ngân hàng", "meta": {}, "annotation_approver": null, "labels": [[16, 41, "major"]]}
+{"id": 10879, "text": "Tốt nghiệp loại Trung bình - Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 39, "level"]]}
+{"id": 10880, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10881, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10882, "text": "6/2016 - 2018 Bachkhoa-Aptech", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "year"], [14, 29, "school"]]}
+{"id": 10883, "text": "Chuyên ngành: Lập trình viên", "meta": {}, "annotation_approver": null, "labels": [[16, 34, "major"]]}
+{"id": 10884, "text": "Loại tốt nghiệp: Giỏi", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "level"]]}
+{"id": 10885, "text": "6/2012 - 09/2014 Đại Học Giao Thông Vận Tải", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "year"], [17, 49, "school"]]}
+{"id": 10886, "text": "Chuyên ngành: Công nghệ KTXD", "meta": {}, "annotation_approver": null, "labels": [[16, 33, "major"]]}
+{"id": 10887, "text": "Loại tốt nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "level"]]}
+{"id": 10888, "text": "09/2008 - 09/2011 Đại Học Công Nghệ Giao Thông Vận Tải", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [18, 63, "school"]]}
+{"id": 10889, "text": "Chuyên ngành: Công nghệ KTXD", "meta": {}, "annotation_approver": null, "labels": [[16, 33, "major"]]}
+{"id": 10890, "text": "Loại tốt nghiệp: Trung bình", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "level"]]}
+{"id": 10891, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10892, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10893, "text": "Thời gian", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10894, "text": "Trường đào tạo", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10895, "text": "Trường cao đẳng công nghiệp Nam Định", "meta": {}, "annotation_approver": null, "labels": [[10, 45, "school"]]}
+{"id": 10896, "text": "2011 - 2014", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"]]}
+{"id": 10897, "text": "Chuyên ngành: Thiết kế đồ họa", "meta": {}, "annotation_approver": null, "labels": [[16, 38, "major"]]}
+{"id": 10898, "text": "Xếp loại: khá", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "level"]]}
+{"id": 10899, "text": "Bằng cấp khác", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10900, "text": "Thi tay nghề giỏi do Bộ công thương tổ chức", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10901, "text": "01 - 2014", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 10902, "text": "Chuyên ngành: Thiết kế đồ họa", "meta": {}, "annotation_approver": null, "labels": [[16, 38, "major"]]}
+{"id": 10903, "text": "Đoạt giải: ba", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10904, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10905, "text": "04/2015", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"]]}
+{"id": 10906, "text": "05/2013 ANDY TRINITY IELTS", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"], [8, 26, "school"]]}
+{"id": 10907, "text": "05/2015", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"]]}
+{"id": 10908, "text": "Chuyên ngành: IELTS", "meta": {}, "annotation_approver": null, "labels": [[16, 21, "major"]]}
+{"id": 10909, "text": "IELTS 5.5", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "cert"]]}
+{"id": 10910, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10911, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10912, "text": "10/2013 ĐẠI HỌC CÔNG ĐOÀN", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"], [8, 29, "school"]]}
+{"id": 10913, "text": "Chuyên ngành: Quản trị Kinh Doanh", "meta": {}, "annotation_approver": null, "labels": [[16, 37, "major"]]}
+{"id": 10914, "text": "10/2017", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"]]}
+{"id": 10915, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10916, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10917, "text": "ĐẠI HỌC THƯƠNG MẠI", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 10918, "text": "08/2013 - 06/2017", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10919, "text": "HỌC VIỆN IT PLUS", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "org"]]}
+{"id": 10920, "text": "03/2016 - 11/2016", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10921, "text": "Thiết kế đồ họa 2D", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10922, "text": "CHỨNG CHỈ - GIẢI THƯỞNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10923, "text": "Chứng nhận nghiên cứu khoa học về Social Wifi Marketing.", "meta": {}, "annotation_approver": null, "labels": [[15, 65, "cert"]]}
+{"id": 10924, "text": "Chứng chỉ thiết kế đồ họa IT Plus", "meta": {}, "annotation_approver": null, "labels": [[0, 43, "cert"]]}
+{"id": 10925, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10926, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10927, "text": "09/2013 - 06/2017 Đại học Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [18, 37, "school"]]}
+{"id": 10928, "text": "Chuyên ngành: Ngôn ngữ Tây Ban Nha", "meta": {}, "annotation_approver": null, "labels": [[16, 40, "major"]]}
+{"id": 10929, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10930, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10931, "text": "Tháng 8/2006 - Tháng 8/2010", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "year"]]}
+{"id": 10932, "text": "Mar ket ing Mar ket ing", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "major"], [12, 23, "major"]]}
+{"id": 10933, "text": "Cử nhân - Đại học Kinh tế Quốc Dân", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"], [13, 44, "school"]]}
+{"id": 10934, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10935, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10936, "text": "- Học viên Ngân hàng (2015 – 2017)", "meta": {}, "annotation_approver": null, "labels": [[2, 24, "school"], [26, 37, "year"]]}
+{"id": 10937, "text": "Khoa Tài chính – Ngân hàng", "meta": {}, "annotation_approver": null, "labels": [[5, 30, "major"]]}
+{"id": 10938, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10939, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10940, "text": "Đại học Công Nghiệp Sao Đỏ Chuyên ngành: Điện", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "school"], [49, 55, "major"]]}
+{"id": 10941, "text": "07/2005 - 08/2007 Kỹ thuật viên", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10942, "text": "Đại học Ngoại Thương Hà Nội Chuyên ngành: Thương Mại Điện Tử", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "school"], [52, 77, "major"]]}
+{"id": 10943, "text": "04/2010 - 05/2012 Marketing online", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 10944, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10945, "text": "Đại học Kinh tế quốc dân Hà Nội: 2004 - 2008", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "school"], [43, 54, "year"]]}
+{"id": 10946, "text": "Cử nhân Quản trị kinh doanh", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"]]}
+{"id": 10947, "text": "Tiếng anh thương mại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10948, "text": "Quản trị truyền thông & Marketing", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10949, "text": "Chiến lược kinh doanh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10950, "text": "Những thông tin khác:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10951, "text": "Có kiến thức và kỹ năng sử dụng máy tính tốt, sử dụng thành thạo các", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10952, "text": "phần mềm văn phòng (Office, Internet software) có thể sử dụng các", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10953, "text": "phần mềm đồ họa Photoshop and Adobe Illustration.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10954, "text": "Kỹ năng chụp ảnh tốt.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10955, "text": "Am hiểu sâu sắc về ngành công nghiệp xe máy tại Việt Nam.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10956, "text": "Các chứng chỉ nghiệp vụ quản lý: Nhân sự, tài chính, đàm phán,...", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10957, "text": "Ngoại ngữ:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10958, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10959, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10960, "text": "NĂM ĐƠN VỊ ĐÀO TẠO", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10961, "text": "CHUYÊN NGHÀNH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10962, "text": "2018 Đại học Kinh tế Quốc dân", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "year"], [5, 36, "school"]]}
+{"id": 10963, "text": "Quản trị Kinh doanh", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "major"]]}
+{"id": 10964, "text": "2018 Vinalink Educate", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "year"], [5, 21, "school"]]}
+{"id": 10965, "text": "Internet Marketing", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "major"]]}
+{"id": 10966, "text": "2008 Đại học Kinh tế Quốc dân Quản lý Sàn giao dịch & Môi giới Bất động sản", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "year"], [5, 36, "school"], [37, 94, "major"]]}
+{"id": 10967, "text": "2003 - 2005 Viện toán học Việt Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [12, 40, "school"]]}
+{"id": 10968, "text": "Quản trị hệ thống Mạng", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "major"]]}
+{"id": 10969, "text": "2002 - 2007 Đại học Quốc gia TP. HCM", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [12, 40, "school"]]}
+{"id": 10970, "text": "Công nghệ Thông tin", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "major"]]}
+{"id": 10971, "text": "2001 Đại học Dân lập Đông Đô", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "year"], [5, 35, "school"]]}
+{"id": 10972, "text": "Tin học Văn phòng", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "major"]]}
+{"id": 10973, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10974, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10975, "text": "8/2015 TRƯỜNG ĐẠI HỌC THƯƠNG MẠI", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "year"], [7, 40, "school"]]}
+{"id": 10976, "text": "Ngành: Hệ thống thông tin kinh tế và Thương mại điện tử", "meta": {}, "annotation_approver": null, "labels": [[8, 71, "major"]]}
+{"id": 10977, "text": "06/2019 Tốt nghiệp bằng Khá chuyên ngành Thương Mại Điện Tử", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"], [23, 34, "level"], [50, 75, "major"]]}
+{"id": 10978, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10979, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10980, "text": "KHOA KẾ HOẠCH VÀ PHÁT TRIÊN", "meta": {}, "annotation_approver": null, "labels": [[5, 33, "major"]]}
+{"id": 10981, "text": "Đại học Kinh tế Quốc dân 08/2012 06/2016", "meta": {}, "annotation_approver": null, "labels": [[32, 47, "year"], [0, 31, "school"]]}
+{"id": 10982, "text": "Tốt nghiệp loại Khá, điểm trung bình 7.64", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [27, 50, "level"]]}
+{"id": 10983, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10984, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10985, "text": "NIỀ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10986, "text": "TRONG MỌI", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10987, "text": "Đã tốt nghiệp: MÔI TRƯỜ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10988, "text": "THIẾT KẾ DOGTAG & POSTER", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10989, "text": "Trường ĐH Kiến Trúc Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 35, "school"]]}
+{"id": 10990, "text": "Chuyên ngành - Thiết kế đồ họa - 6/2018", "meta": {}, "annotation_approver": null, "labels": [[18, 39, "major"], [42, 48, "year"]]}
+{"id": 10991, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10992, "text": "HỌC VẤN HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10993, "text": "CAO ĐẲNG THỰC HÀNH FPT POLYTECHNIC CAO ĐẲNG THỰC HÀNH FPT POLYTECHNIC 05/2015 - 09/2017", "meta": {}, "annotation_approver": null, "labels": [[0, 39, "school"], [40, 79, "school"], [80, 97, "year"]]}
+{"id": 10994, "text": "TRỰC THUỘC ĐẠI HỌC FPT TRỰC THUỘC ĐẠI HỌC FPT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10995, "text": "Chuyên ngành: Ứng Dụng Phần Mềm", "meta": {}, "annotation_approver": null, "labels": [[16, 40, "major"]]}
+{"id": 10996, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10997, "text": "BẰNG CẤP - CHỨNG CHỈ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10998, "text": "Cao Đẳng", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"]]}
+{"id": 10999, "text": "- Đơn vị đào tạo: Cao Đẳng Công Nghiệp Hưng Yên", "meta": {}, "annotation_approver": null, "labels": [[22, 58, "school"]]}
+{"id": 11000, "text": "- Thời gian: Từ tháng 10/2009 đến 03/2012", "meta": {}, "annotation_approver": null, "labels": [[15, 48, "year"]]}
+{"id": 11001, "text": "- Chuyên ngành: Kế Toán", "meta": {}, "annotation_approver": null, "labels": [[18, 28, "major"]]}
+{"id": 11002, "text": "- Loại tốt nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[2, 28, "level"]]}
+{"id": 11003, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11004, "text": "Chuyên ngành : Kế toán", "meta": {}, "annotation_approver": null, "labels": [[17, 27, "major"]]}
+{"id": 11005, "text": "Xếp loại : Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "level"]]}
+{"id": 11006, "text": "CPA hiện tại : 2.82/4.00", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "level"]]}
+{"id": 11007, "text": "ĐIỂM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11008, "text": "MẠNH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11009, "text": "CHỨNG CHỈ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11010, "text": "TOEIC 545", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "cert"]]}
+{"id": 11011, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11012, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11013, "text": "10/2014 - 05/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 11014, "text": "Đại học Thương mại, cơ sở hà nội", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"]]}
+{"id": 11015, "text": "Chuyên ngành: Hệ thống thông tin Quản lý", "meta": {}, "annotation_approver": null, "labels": [[16, 49, "major"]]}
+{"id": 11016, "text": "Đã tốt nghiệp.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11017, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11018, "text": "Trình độ cao nhất: Đại học", "meta": {}, "annotation_approver": null, "labels": [[24, 33, "degree"]]}
+{"id": 11019, "text": "BẰNG CẤP - CHỨNG CHỈ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11020, "text": "Cử Nhân Kinh Tế", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"]]}
+{"id": 11021, "text": "- Đơn vị đào tạo: Học Viện Tài Chính", "meta": {}, "annotation_approver": null, "labels": [[22, 45, "school"]]}
+{"id": 11022, "text": "- Thời gian: Từ tháng 05/2015 đến 02/2018", "meta": {}, "annotation_approver": null, "labels": [[15, 48, "year"]]}
+{"id": 11023, "text": "- Chuyên ngành: Quản Trị Doanh Nghiệp", "meta": {}, "annotation_approver": null, "labels": [[18, 43, "major"]]}
+{"id": 11024, "text": "- Loại tốt nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[2, 28, "level"]]}
+{"id": 11025, "text": "Cử Nhân Kinh Tế", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"]]}
+{"id": 11026, "text": "- Đơn vị đào tạo: Cd Tài Chính - Qtkd", "meta": {}, "annotation_approver": null, "labels": [[22, 43, "school"]]}
+{"id": 11027, "text": "- Thời gian: Từ tháng 09/2010 đến 05/2013", "meta": {}, "annotation_approver": null, "labels": [[15, 48, "year"]]}
+{"id": 11028, "text": "- Chuyên ngành: Quản Trị Kinh Doanh", "meta": {}, "annotation_approver": null, "labels": [[18, 39, "major"]]}
+{"id": 11029, "text": "- Loại tốt nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[2, 28, "level"]]}
+{"id": 11030, "text": "Kế Toán", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "major"]]}
+{"id": 11031, "text": "- Đơn vị đào tạo: Kế Toán Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[22, 42, "school"]]}
+{"id": 11032, "text": "- Thời gian: Từ tháng 09/2013 đến 12/2013", "meta": {}, "annotation_approver": null, "labels": [[15, 48, "year"]]}
+{"id": 11033, "text": "- Chuyên ngành: Kế Toán", "meta": {}, "annotation_approver": null, "labels": [[18, 28, "major"]]}
+{"id": 11034, "text": "- Loại tốt nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[2, 28, "level"]]}
+{"id": 11035, "text": "Tin học văn phòng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11036, "text": "- MS Word: Khá", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11037, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11038, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11039, "text": "09/2016 - 06/2020", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 11040, "text": "Đại học Ngoại thương", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 11041, "text": "Chuyên ngành: Kinh tế Đối ngoại", "meta": {}, "annotation_approver": null, "labels": [[16, 38, "major"]]}
+{"id": 11042, "text": "Sinh viên năm 3", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11043, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11044, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11045, "text": "09/2016 - 06/2020", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 11046, "text": "Đại học Ngoại thương", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 11047, "text": "Chuyên ngành: Kinh tế Đối ngoại", "meta": {}, "annotation_approver": null, "labels": [[16, 38, "major"]]}
+{"id": 11048, "text": "Sinh viên năm 3", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11049, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11050, "text": "MOS - Microsoft Office Specialist", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11051, "text": "2016", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 11052, "text": "2019", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 11053, "text": "2016-2018", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 11054, "text": "2017-2018", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 11055, "text": "2017-2018", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 11056, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11057, "text": "ĐẠI HỌC THĂNG LONG", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "school"]]}
+{"id": 11058, "text": "Chuyên ngành: Kế Toán", "meta": {}, "annotation_approver": null, "labels": [[15, 26, "major"]]}
+{"id": 11059, "text": "Hiện tại đã hoàn thành xong chương trình của trường Đại học Thăng Long.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11060, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11061, "text": "HỌC TẬP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11062, "text": "09/2009 - 07/2013 Đại Học Đại Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [18, 36, "school"]]}
+{"id": 11063, "text": "Chuyên Ngành: Tài Chính - Ngân Hàng", "meta": {}, "annotation_approver": null, "labels": [[16, 41, "major"]]}
+{"id": 11064, "text": "CHỨNG CHỈ, GIẢI THUỞNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11065, "text": "09/2015", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"]]}
+{"id": 11066, "text": "Chứng chỉ TOEIC 685", "meta": {}, "annotation_approver": null, "labels": [[13, 22, "cert"]]}
+{"id": 11067, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11068, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11069, "text": "ĐẠI HỌC ĐIỆN LỰC", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "school"]]}
+{"id": 11070, "text": "09/2011 - 01/2016", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 11071, "text": "Chuyên ngành: Kế toán doanh nghiệp", "meta": {}, "annotation_approver": null, "labels": [[16, 41, "major"]]}
+{"id": 11072, "text": "Tốt nghiệp loại Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"]]}
+{"id": 11073, "text": "Chứng Chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11074, "text": "Chứng chỉ thực hành môn học kế toán tổng hợp kế toán thuế trong", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11075, "text": "2019", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 11076, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11077, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11078, "text": "9/2015 - 09/2020", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "year"]]}
+{"id": 11079, "text": "Đại Học Ngoại ngữ - Đại Học Quốc Gia Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "school"], [24, 55, "school"]]}
+{"id": 11080, "text": "Chuyên ngành: Kinh tế - Tài chính", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 11081, "text": "Chứng chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11082, "text": "- Chứng chỉ đánh giá năng lực ngoại ngữ B2", "meta": {}, "annotation_approver": null, "labels": [[2, 53, "cert"]]}
+{"id": 11083, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11084, "text": "ỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11085, "text": "9/2014", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "year"]]}
+{"id": 11086, "text": "– 6/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 8, "year"]]}
+{"id": 11087, "text": "ọc viện Ngoại giao", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "school"]]}
+{"id": 11088, "text": "Kinh t ế quốc tế", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "major"]]}
+{"id": 11089, "text": "11/2014", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"]]}
+{"id": 11090, "text": "– 12/2018 Slide Factory", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "year"]]}
+{"id": 11091, "text": "Design Slide PowerPoint", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11092, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11093, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11094, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11095, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11096, "text": "Học viện Ngân hàng Từ 09/2014 đến 06/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"], [24, 50, "year"]]}
+{"id": 11097, "text": "• Khoa Tài chính – Ngân hàng", "meta": {}, "annotation_approver": null, "labels": [[7, 32, "major"]]}
+{"id": 11098, "text": "• Chuyên ngành Tài trợ thương mại", "meta": {}, "annotation_approver": null, "labels": [[17, 41, "major"]]}
+{"id": 11099, "text": "• Tốt nghiệp loại Khá", "meta": {}, "annotation_approver": null, "labels": [[2, 27, "level"]]}
+{"id": 11100, "text": "KINH NGHIỆM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11101, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11102, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11103, "text": "Đại học Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "school"]]}
+{"id": 11104, "text": "10/2015 - 10/2019", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 11105, "text": "Chuyên ngành: Quản trị Kinh Doanh", "meta": {}, "annotation_approver": null, "labels": [[16, 37, "major"]]}
+{"id": 11106, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11107, "text": "ỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11108, "text": "05/2014 - 05/2018 Đại học Thăng Long", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"], [18, 39, "school"]]}
+{"id": 11109, "text": "Qu ản trị Marketing", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "major"]]}
+{"id": 11110, "text": "Chuyên ngành PR, Qu ảng Cáo", "meta": {}, "annotation_approver": null, "labels": [[15, 31, "major"]]}
+{"id": 11111, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11112, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11113, "text": "10/2015 TRƯỜNG THPT CHUYÊN ĐẠI HỌC VINH", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"], [8, 45, "school"]]}
+{"id": 11114, "text": "Chuyên Anh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11115, "text": "05/2018 Hạng Nhì HSG Tiếng Anh cấp Tỉnh Nghệ An năm 2017", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"]]}
+{"id": 11116, "text": "9.5 điểm môn Ngữ Văn trong kì thi THPT Quốc Gia 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11117, "text": "10/2015 ĐẠI HỌC NGOẠI THƯƠNG", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"], [8, 33, "school"]]}
+{"id": 11118, "text": "Chuyên ngành: Thương Mại Quốc Tế", "meta": {}, "annotation_approver": null, "labels": [[16, 41, "major"]]}
+{"id": 11119, "text": "05/2018 GPA : 3.45/4.0", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"], [8, 22, "level"]]}
+{"id": 11120, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11121, "text": "▪ Trở thành chuyên viên C&B", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11122, "text": "▪ Có chứng chỉ về Nhân sự", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11123, "text": "HỌC VẤN 2014 - 2018 ĐẠI HỌC HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[11, 22, "year"], [23, 42, "school"]]}
+{"id": 11124, "text": "Chuyên ngành: Quốc tế học", "meta": {}, "annotation_approver": null, "labels": [[16, 32, "major"]]}
+{"id": 11125, "text": "2018 TRUNG TÂM NIIT", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"], [5, 20, "org"]]}
+{"id": 11126, "text": "Khóa học C&B", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "course"]]}
+{"id": 11127, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11128, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11129, "text": "Đại học kỹ thuật công nghiệp Chuyên ngành: Tin Học Công nghiệp", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "school"], [53, 76, "major"]]}
+{"id": 11130, "text": "Thái Nguyên", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "school"]]}
+{"id": 11131, "text": "Tốt nghiệp loại: Khá, điểm trung bình 2.60 (Hệ 4)", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "level"], [28, 51, "level"]]}
+{"id": 11132, "text": "09/2011 - 07/2016", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 11133, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11134, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11135, "text": "08/2016 - 06/2020", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "year"]]}
+{"id": 11136, "text": "Trường đại học Luật Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "degree"]]}
+{"id": 11137, "text": "Khoa Luật kinh tế", "meta": {}, "annotation_approver": null, "labels": [[5, 21, "major"]]}
+{"id": 11138, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11139, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11140, "text": "Đại học Thương mại [ 09/2015 - 06/2019 ]", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "school"], [26, 43, "year"]]}
+{"id": 11141, "text": "Chuyên ngành: Quản trị Dịch vụ Du lịch và Lữ hành", "meta": {}, "annotation_approver": null, "labels": [[16, 60, "major"]]}
+{"id": 11142, "text": "Tốt nghiệp loại Khá, điểm trung bình 7.74", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "level"], [27, 50, "level"]]}
+{"id": 11143, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11144, "text": "Học Vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11145, "text": "THPT CHUYÊN LAM SƠN - THANH HÓA", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "school"]]}
+{"id": 11146, "text": "09/2010 - 5/2013", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "year"]]}
+{"id": 11147, "text": "Học sinh khối Chuyên Văn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11148, "text": "ĐẠI HỌC NGOẠI THƯƠNG - HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 11149, "text": "8/2013 - 2/2018", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "year"]]}
+{"id": 11150, "text": "athientho", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11151, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11152, "text": "05-2018", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"]]}
+{"id": 11153, "text": "TRƯỜNG ĐẠI HỌC THƯƠNG MẠI", "meta": {}, "annotation_approver": null, "labels": [[10, 33, "school"]]}
+{"id": 11154, "text": "Chuyên ngành: Luật Thương Mại", "meta": {}, "annotation_approver": null, "labels": [[16, 36, "major"]]}
+{"id": 11155, "text": "Bằng cấp: Đại Học", "meta": {}, "annotation_approver": null, "labels": [[14, 23, "degree"]]}
+{"id": 11156, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11157, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11158, "text": "8/2014 - 5/2017", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "year"]]}
+{"id": 11159, "text": "THPT Đào Duy Từ", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "school"]]}
+{"id": 11160, "text": "Chuyên ban D", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11161, "text": "8/2017 - 8/2020", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "year"]]}
+{"id": 11162, "text": "Chuyên ngành: Thiết kế đồ họa", "meta": {}, "annotation_approver": null, "labels": [[16, 38, "major"]]}
+{"id": 11163, "text": "Hiện đã bảo vệ xong học kì II tại khóa đào tạo dài hạn.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11164, "text": "Porfolio: https://docs.google.com/presentation/d/1eHWfpcuJth6Z", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11165, "text": "FBH-", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11166, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11167, "text": "Học vấn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11168, "text": "Thường Tín - Hà Nội", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11169, "text": "FPT Arena Multimedia [ [ 07/2017 - 07/2020 ]", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "school"], [25, 42, "year"]]}
+{"id": 11170, "text": "Chứng chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11171, "text": "Chuyên ngành: Thiết kế đồ họa", "meta": {}, "annotation_approver": null, "labels": [[16, 38, "major"]]}
+{"id": 11172, "text": "Qua Kỳ Thiết Kế Đồ Họa [ 2017 ]", "meta": {}, "annotation_approver": null, "labels": [[33, 37, "year"]]}
+{"id": 11173, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11174, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11175, "text": "Cao đẳng nghề Bách Khoa Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 38, "school"]]}
+{"id": 11176, "text": "Chuyên ngành: Thiết kế đồ họa", "meta": {}, "annotation_approver": null, "labels": [[16, 38, "major"]]}
+{"id": 11177, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11178, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11179, "text": "Đại học Ngoại Thương", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "school"]]}
+{"id": 11180, "text": "Chuyên ngành: Tài chính quốc tế", "meta": {}, "annotation_approver": null, "labels": [[16, 39, "major"]]}
+{"id": 11181, "text": "Xếp loại: Đang trong quá trình học tập", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11182, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11183, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11184, "text": "07/2018: Tốt nghiệp trường Đại học Kinh tế quốc dân chuyên ngành Kinh tế và", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "year"], [34, 65, "school"], [81, 94, "major"]]}
+{"id": 11185, "text": "Quản lý đô thị", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "major"]]}
+{"id": 11186, "text": "Điểm GPA 3.11/4.0", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "level"]]}
+{"id": 11187, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11188, "text": "EDUCATION", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11189, "text": "2007 - 2012 Bachelor of Economy Bachelor of Economy", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [12, 20, "degree"], [24, 51, "school"]]}
+{"id": 11190, "text": "(Business Management)", "meta": {}, "annotation_approver": null, "labels": [[1, 20, "major"]]}
+{"id": 11191, "text": "(Business Management)", "meta": {}, "annotation_approver": null, "labels": [[1, 20, "major"]]}
+{"id": 11192, "text": "2011", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "year"]]}
+{"id": 11193, "text": "Foreign Trade University in Hanoi Foreign Trade University in Hanoi", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "school"], [34, 58, "school"]]}
+{"id": 11194, "text": "2012 - 2014 IELTS 7.0 IELTS 7.0", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [12, 21, "cert"], [22, 31, "cert"]]}
+{"id": 11195, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11196, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11197, "text": "09/2016 – nay: Đại học Thương Mại", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "year"], [15, 38, "school"]]}
+{"id": 11198, "text": "Chuyên ngành: Kinh Tế - Luật", "meta": {}, "annotation_approver": null, "labels": [[16, 34, "major"]]}
+{"id": 11199, "text": "(Sinh viên năm thứ tư)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11200, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11201, "text": "BẰNG CẤP - CHỨNG CHỈ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11202, "text": "ADMIN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11203, "text": "- Đơn vị đào tạo: Fpt Arena", "meta": {}, "annotation_approver": null, "labels": [[22, 31, "school"]]}
+{"id": 11204, "text": "- Thời gian: Từ tháng 07/2010 đến 05/2013", "meta": {}, "annotation_approver": null, "labels": [[15, 48, "year"]]}
+{"id": 11205, "text": "- Chuyên ngành: Thiết kế đồ họa", "meta": {}, "annotation_approver": null, "labels": [[18, 40, "major"]]}
+{"id": 11206, "text": "- Loại tốt nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": [[2, 28, "level"]]}
+{"id": 11207, "text": "Cử nhân", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "degree"]]}
+{"id": 11208, "text": "- Đơn vị đào tạo: Dh Công Nghiệp Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[22, 49, "school"]]}
+{"id": 11209, "text": "- Chuyên ngành: Công nghệ thông tin", "meta": {}, "annotation_approver": null, "labels": [[18, 41, "major"]]}
+{"id": 11210, "text": "- Loại tốt nghiệp: Trung bình khá", "meta": {}, "annotation_approver": null, "labels": [[2, 40, "level"]]}
+{"id": 11211, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11212, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11213, "text": "2015 – 2018, tốt nghiệp trường THPT Hiệp Hòa số 3, tỉnh Bắc Giang", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "year"], [28, 61, "degree"]]}
+{"id": 11214, "text": ". Đạt Á khoa đầu vào kì thi tuyển sinh lớp 10 năm 2015.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11215, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11216, "text": "HỌC TẬP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11217, "text": "Xây dựng cầu đường", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "major"]]}
+{"id": 11218, "text": "09/ 2013 - 08/ 2017", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "year"]]}
+{"id": 11219, "text": "ại Học Giao Thông Vận Tải Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "degree"]]}
+{"id": 11220, "text": "Xếp loại học lực: Khá", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "level"]]}
+{"id": 11221, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 11222, "text": "Từ năm 2014 – 2019 : Học tập tại trường Đại học Thăng Long", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "year"], [50, 71, "school"]]}
+{"id": 11223, "text": "Ngành học : Kế toán", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "major"]]}
+{"id": 11224, "text": "Chuyên ngành: Kế toán", "meta": {}, "annotation_approver": null, "labels": [[16, 26, "major"]]}
+{"id": 11225, "text": "Hình thức đào tạo: Chính quy", "meta": {}, "annotation_approver": null, "labels": [[24, 34, "degree"]]}
+{"id": 11226, "text": "Tốt nghiệp loại: Giỏi", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "level"]]}
+{"id": 11227, "text": "Bằng tiếng anh: TOEIC 660", "meta": {}, "annotation_approver": null, "labels": [[20, 29, "cert"]]}

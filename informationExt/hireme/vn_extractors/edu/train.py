@@ -8,9 +8,10 @@ if __name__ == '__main__':
     params = get_params()
 
     params.update({
-        'model_path': os.path.join(params['root_dir'],
+        'model_path': os.path.join("../",
                                    os.path.join('data', os.path.join('model', os.path.join('edu', 'models')))),
-        'data_file': "../../../../ner_data/vietnamese/edu_ner.txt"
+        'data_file': "../../../../ner_data/vietnamese/edu_ner.txt",
+        'vn_embedding': "../../../../embedding/baomoi.window2.vn.model.magnitude"
     })
 
     data_inputs_test, data_inputs = create_data(params)

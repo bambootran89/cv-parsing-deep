@@ -44,12 +44,13 @@ def vn_get_info_slot(model, input, params):
     return info_extraction(ps_and_slots, text_input)
 
 
-def vn_get_info_model():
+def vn_get_info_model(model_path, embedding=None):
     params = get_params()
 
     params.update({
-        'model_path': os.path.join(params['root_dir'],
-                                   os.path.join('data', os.path.join('model', os.path.join('info', 'models')))),
+        'model_path': model_path,
+        'vn_embedding': embedding
+
     })
 
     model = TaggerModel(params)

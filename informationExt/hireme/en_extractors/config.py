@@ -1,7 +1,4 @@
-import os
-
-root_dir = os.path.dirname(os.path.realpath(__file__))
-params = {   
+params = {
            'optim': 'wadam',
             'lr': 1e-3,
             'beta1': 0.5,
@@ -10,8 +7,6 @@ params = {
             'model_num':-1,
             'epochs': 300,
             'batchsize':32,
-            'wv_path': os.path.join(root_dir, os.path.join('data', os.path.join('embedding', 'wiki.vi.model.bin'))),
-            'root_dir': root_dir,
         }
 params.update({"dropout": 0.35,
                 "layer_num": 1,

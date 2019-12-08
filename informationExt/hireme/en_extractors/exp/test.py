@@ -6,10 +6,9 @@ from hireme.en_extractors.tagger_utils import acc_f1, levenshtein_acc_f1
 import re
 if __name__ == '__main__':
     params = get_params()
-    print(os.path.join(params['root_dir']))
 
     params.update({
-        'model_path': os.path.join(params['root_dir'],
+        'model_path': os.path.join("../",
                                    os.path.join('data', os.path.join('model', os.path.join('exp', 'models')))),
         'data_file': "../../../../ner_data/english/exp_ner.txt"
     })

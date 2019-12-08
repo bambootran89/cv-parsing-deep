@@ -37,7 +37,7 @@ def date_parsing(value, end=None, get_text = False):
         end_date = end_date[0].strftime("%d/%m/%Y")
 
     value_low= unicodedata.normalize("NFD", " ".join(value).lower())
-    if len(re.findall('present|now|hiện tại|nay|current', value_low)) > 0:
+    if len(re.findall('present|now|hiện tại|nay|current|ongoing', value_low)) > 0:
         if end_date == start_date and start_date != "":
             if end is None:
                 end_date = datetime.now().strftime("%d/%m/%Y")

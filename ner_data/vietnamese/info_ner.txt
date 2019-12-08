@@ -2452,3 +2452,1518 @@
 {"id": 2452, "text": "Thụ, Hoàng Mai, Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "address"]]}
 {"id": 2453, "text": "SĐT: 0985056508", "meta": {}, "annotation_approver": null, "labels": [[5, 15, "phone"]]}
 {"id": 2454, "text": "Email: Anhtuyet020795@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 31, "email"]]}
+{"id": 8580, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8581, "text": "Nguyễn Thị Liên", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 8582, "text": "30/08/1994", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8583, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8584, "text": "01659712803", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "phone"]]}
+{"id": 8585, "text": "nguyenlien30894@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "email"]]}
+{"id": 8586, "text": "Xuân Đỉnh, Từ Liêm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "address"]]}
+{"id": 8587, "text": "https://www.facebook.com/profile.php?", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8588, "text": "id=100004932909161", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8589, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8590, "text": "Nguyễn Thị Tươi", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 8591, "text": "THỰC TẬP TESTER", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "title"]]}
+{"id": 8592, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8593, "text": "Ngày sinh 10/04/1995", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 8594, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 8595, "text": "Điện thoại 01678252397", "meta": {}, "annotation_approver": null, "labels": [[13, 25, "phone"]]}
+{"id": 8596, "text": "Email tuoi58nuce@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 26, "email"]]}
+{"id": 8597, "text": "Địa chỉ Kí túc xá Đại học Xây", "meta": {}, "annotation_approver": null, "labels": [[10, 37, "address"]]}
+{"id": 8598, "text": "Dựng, 72 Trần Đại", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "address"]]}
+{"id": 8599, "text": "Nghĩa, Đồng Tâm, Hai", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "address"]]}
+{"id": 8600, "text": "Bà Trưng, Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "address"]]}
+{"id": 8601, "text": "Website https://www.facebook.co", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8602, "text": "m/Toet.nuce", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8603, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8604, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8605, "text": "ọ & Tên Đỗ Phương Mai", "meta": {}, "annotation_approver": null, "labels": [[10, 27, "name"]]}
+{"id": 8606, "text": "Ngày sinh 25/01/1995", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 8607, "text": "Gi ới tính", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8608, "text": "ữ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8609, "text": "Địa chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8610, "text": "46/399 đường Âu Cơ, quận Tây Hồ, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 52, "address"]]}
+{"id": 8611, "text": "ức khỏe", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8612, "text": "ốt", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8613, "text": "ố điện thoại 0969.002.495", "meta": {}, "annotation_approver": null, "labels": [[18, 30, "phone"]]}
+{"id": 8614, "text": "Email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8615, "text": "phuongmai25195@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 8616, "text": "ị trí", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8617, "text": "TESTER", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "title"]]}
+{"id": 8618, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8619, "text": "10/05/1996", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8620, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 8621, "text": "0772230709", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8622, "text": "hungphan0709@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 8623, "text": "Số 37 Đại Đồng Hoàng Mai, Hà", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "address"]]}
+{"id": 8624, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 8625, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8626, "text": "ĐỖ THỊ THU HUYỀN", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 8627, "text": "31/01/1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8628, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8629, "text": "0359629012", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8630, "text": "dohuyenktpt@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 8631, "text": "Trưng, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "address"]]}
+{"id": 8632, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8633, "text": "Thông tin liên hệ:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8634, "text": "Ngày sinh: 24/11/1997", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 8635, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 8636, "text": "Số điện thoại: 0334.459.591", "meta": {}, "annotation_approver": null, "labels": [[20, 32, "phone"]]}
+{"id": 8637, "text": "Email: nguyennga24111997@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 34, "email"]]}
+{"id": 8638, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8639, "text": "THÔNG TIN LIÊN LẠC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8640, "text": "Di động: 0963.871.708", "meta": {}, "annotation_approver": null, "labels": [[11, 23, "phone"]]}
+{"id": 8641, "text": "Email: trangnhung7900@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 31, "email"]]}
+{"id": 8642, "text": "Địa chỉ: 46/91/185 Chùa Láng, Láng Thượng,", "meta": {}, "annotation_approver": null, "labels": [[11, 50, "address"]]}
+{"id": 8643, "text": "Đống Đa, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "address"]]}
+{"id": 8644, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8645, "text": "Vũ Thị Hiền", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 8646, "text": "hjenphuong266@gmail.com 0948170665", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"], [24, 34, "phone"]]}
+{"id": 8647, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8648, "text": "https://www.facebook.com/hjen.v Số 2 ngõ 29 Hồng Mai, phường", "meta": {}, "annotation_approver": null, "labels": [[32, 68, "address"]]}
+{"id": 8649, "text": "u.587", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8650, "text": "Bạch Mai, quận Hai Bà Trưng, Hà", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "address"]]}
+{"id": 8651, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 8652, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8653, "text": "Tạ Huy Hiếu", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 8654, "text": "Ngày sinh: 08/11/1995", "meta": {}, "annotation_approver": null, "labels": [[11, 22, "dob"]]}
+{"id": 8655, "text": "Điện thoại: 0968928530", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 8656, "text": "Email: tatahieu@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 25, "email"]]}
+{"id": 8657, "text": "Địa chỉ: Mê Linh, Mê Linh, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 40, "address"]]}
+{"id": 8658, "text": "Website: http://fb.com/trailamhoa", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8659, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8660, "text": "28/02/1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8661, "text": "nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8662, "text": "0986348313", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8663, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8664, "text": "SƠ YẾU LÝ LỊCH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8665, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8666, "text": "Họ và tên: Linh Thúy Thạo", "meta": {}, "annotation_approver": null, "labels": [[14, 30, "name"]]}
+{"id": 8667, "text": "Số điện thoại: 0383159087", "meta": {}, "annotation_approver": null, "labels": [[20, 30, "phone"]]}
+{"id": 8668, "text": "Ngày sinh: 13/03/1996", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 8669, "text": "Địa chỉ : Chi Lăng- Lạng Sơn", "meta": {}, "annotation_approver": null, "labels": [[12, 33, "address"]]}
+{"id": 8670, "text": "Giới tính : Nữ", "meta": {}, "annotation_approver": null, "labels": [[15, 19, "sex"]]}
+{"id": 8671, "text": "Email: thuythaolinh.010614@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 36, "email"]]}
+{"id": 8672, "text": "Thời gian: full-time", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8673, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8674, "text": "Nguyễn Thị Mến", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 8675, "text": "THÔNG TIN LIÊN HỆ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8676, "text": "15/09/1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8677, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8678, "text": "098 108 00 54", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"]]}
+{"id": 8679, "text": "nguyenmen1591997@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 8680, "text": "Số 3 dãy G4C ngõ 12, Nguyên Hồng, Thành Công, Ba", "meta": {}, "annotation_approver": null, "labels": [[0, 57, "address"]]}
+{"id": 8681, "text": "Đình, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "address"]]}
+{"id": 8682, "text": "https://www.facebook.com/nguyenmen", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8683, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8684, "text": "NGUYỄN THỊ PHƯƠNG THẢO", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "name"]]}
+{"id": 8685, "text": "Nhân viên Kiểm thử Phần mềm", "meta": {}, "annotation_approver": null, "labels": [[12, 37, "title"]]}
+{"id": 8686, "text": "Ngày sinh 09/12/1995", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 8687, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 8688, "text": "Điện thoại 01675450220", "meta": {}, "annotation_approver": null, "labels": [[14, 25, "phone"]]}
+{"id": 8689, "text": "Email thaontp.la@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 26, "email"]]}
+{"id": 8690, "text": "Địa chỉ 143 Trần Phú, Hà Đông,HN", "meta": {}, "annotation_approver": null, "labels": [[10, 39, "address"]]}
+{"id": 8691, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8692, "text": "Họ và tên : Nguyễn Thị Thu Thảo", "meta": {}, "annotation_approver": null, "labels": [[15, 38, "name"]]}
+{"id": 8693, "text": "Công việc:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8694, "text": "Ngày sinh : 31/03/1994", "meta": {}, "annotation_approver": null, "labels": [[13, 23, "dob"]]}
+{"id": 8695, "text": "Nơi sinh : Nam Hải, Nam Trực, Nam Định", "meta": {}, "annotation_approver": null, "labels": [[12, 43, "address"]]}
+{"id": 8696, "text": "Giới tính : Nữ", "meta": {}, "annotation_approver": null, "labels": [[15, 19, "sex"]]}
+{"id": 8697, "text": "Tình trạng : Độc thân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8698, "text": "Địa chỉ : Nhân Mỹ- Mỹ Đình- Từ Liêm- Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[12, 55, "address"]]}
+{"id": 8699, "text": "Điện thoại : 0979875138", "meta": {}, "annotation_approver": null, "labels": [[16, 26, "phone"]]}
+{"id": 8700, "text": "Email : thaotrang94nd@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 31, "email"]]}
+{"id": 8701, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8702, "text": "LÊ THỊ THU", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "name"]]}
+{"id": 8703, "text": "06/02/1990", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8704, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8705, "text": "0977500365", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8706, "text": "lethithu12a7@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 8707, "text": "Đông ngạc-Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 8708, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8709, "text": "NGUYỄN XUÂN THƯƠNG", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "name"]]}
+{"id": 8710, "text": "ỨNG TUYỂN THỰC TẬP SINH KHỐI QUẢN TRỊ DỰ Á ỨNG TUYỂN VỊ TRÍ PROJECT MANAGER PARTIME", "meta": {}, "annotation_approver": null, "labels": [[14, 57, "title"], [81, 104, "title"]]}
+{"id": 8711, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8712, "text": "24/02/1997 0964548926", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"], [11, 21, "phone"]]}
+{"id": 8713, "text": "Ngõ C hùa Nền, Đường vcass.0908@ gmail.com nxthuong2402@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "address"], [28, 49, "email"], [50, 72, "email"]]}
+{"id": 8714, "text": "Láng, Đống Đa, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "address"]]}
+{"id": 8715, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8716, "text": "02/09/1987", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8717, "text": "Nguyễn Hoàng Minh", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 8718, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8719, "text": "0915375368", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8720, "text": "Nhân viên Kiểm thử phần mềm", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "title"]]}
+{"id": 8721, "text": "minhnh587@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 8722, "text": "Rice City Linh Đàm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 8723, "text": "google.com/+MinhNguyễn29", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8724, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8725, "text": "ĐẶNG THỊ VÂN ANH", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 8726, "text": "Điện thoại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8727, "text": "(+84) 397 28 6466", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "phone"]]}
+{"id": 8728, "text": "Ngày sinh 19/02/1996", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 8729, "text": "Email vananhdang1902@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 30, "email"]]}
+{"id": 8730, "text": "Địa chỉ Số 10, ngõ 71 Phú Viên, Phường Bồ Đề,", "meta": {}, "annotation_approver": null, "labels": [[10, 59, "address"]]}
+{"id": 8731, "text": "Quận Long Biên, Thành phố Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "address"]]}
+{"id": 8732, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8733, "text": "Nguyễn Thị Thu Thảo", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "name"]]}
+{"id": 8734, "text": "Thôn 7 xã Kim Lan, huyện Gia Lâm, thành phố Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 61, "address"]]}
+{"id": 8735, "text": "0348387996  thuthao96.tlu@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"], [13, 36, "email"]]}
+{"id": 8736, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8737, "text": "Lê Th ị Dung", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 8738, "text": "Fresher tester fulltime", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "title"]]}
+{"id": 8739, "text": "Ngày sinh: 23/12/1995", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 8740, "text": "Gi ới tính: ữ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8741, "text": "Điện thoại: 0969653760", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 8742, "text": "Email: dunglethi.haui@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 31, "email"]]}
+{"id": 8743, "text": "Địa chỉ: ố 12 ngách 116, ngõ xóm Cả, Nguyên", "meta": {}, "annotation_approver": null, "labels": [[15, 52, "address"]]}
+{"id": 8744, "text": "Xá, B ắc Từ Liêm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "address"]]}
+{"id": 8745, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8746, "text": "Đồng Thị Dương", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 8747, "text": "TESTER", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "title"]]}
+{"id": 8748, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8749, "text": "Ngày sinh 01/05/1997", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 8750, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 8751, "text": "Điện thoại 01662216150", "meta": {}, "annotation_approver": null, "labels": [[14, 25, "phone"]]}
+{"id": 8752, "text": "Email d.duong.1597@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 28, "email"]]}
+{"id": 8753, "text": "Địa chỉ Hồ Tùng Mậu - Cầu Giấy", "meta": {}, "annotation_approver": null, "labels": [[10, 41, "address"]]}
+{"id": 8754, "text": "- Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "address"]]}
+{"id": 8755, "text": "Website https://www.facebook.c", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8756, "text": "om/profile.php?", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8757, "text": "id=100005150388994", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8758, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8759, "text": "Hà Thị Sơn", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"]]}
+{"id": 8760, "text": "Chuyên viên Kiểm thử Phần mềm", "meta": {}, "annotation_approver": null, "labels": [[0, 39, "title"]]}
+{"id": 8761, "text": "Ngày sinh: 10/09/1995", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 8762, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 8763, "text": "Điện thoại: 01652480395", "meta": {}, "annotation_approver": null, "labels": [[15, 26, "phone"]]}
+{"id": 8764, "text": "Email: hathison10091995@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 33, "email"]]}
+{"id": 8765, "text": "Địa chỉ: Văn trì - Minh Khai - Từ Liêm - Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 57, "address"]]}
+{"id": 8766, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8767, "text": "Nguyễn Thị Nhung", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 8768, "text": "H (+84) 1667466810", "meta": {}, "annotation_approver": null, "labels": [[2, 18, "phone"]]}
+{"id": 8769, "text": "Nhân viên kiểm thử phần mềm B nhungnt1702@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "title"], [40, 61, "email"]]}
+{"id": 8770, "text": "Thông tin cá nhân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8771, "text": "Họ và tên Nguyễn Thị Nhung", "meta": {}, "annotation_approver": null, "labels": [[13, 32, "name"]]}
+{"id": 8772, "text": "Ngày sinh 24-01-1992", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 8773, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 8774, "text": "Tình trạng hôn Độc thân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8775, "text": "nhân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8776, "text": "Phố Tân Hoà, Thị trấn Nhã Nam, huyện Tân Yên, tỉnh Bắc Giang", "meta": {}, "annotation_approver": null, "labels": [[0, 75, "address"]]}
+{"id": 8777, "text": "Địa chỉ Số 8/121 Vương Thừa Vũ, phường Khương Trung, quận Thanh Xuân, TP. Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 100, "address"]]}
+{"id": 8778, "text": "Điện thoại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8779, "text": "(+84) 1667466810", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "phone"]]}
+{"id": 8780, "text": "Email nhungnt1702@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 27, "email"]]}
+{"id": 8781, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8782, "text": "Nhân viên kiểm thử phần mềm", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "title"]]}
+{"id": 8783, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8784, "text": "Họ và tên: Phan Thị Thanh Hải", "meta": {}, "annotation_approver": null, "labels": [[14, 34, "name"]]}
+{"id": 8785, "text": "Ngày sinh: 15-08-1994", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 8786, "text": "Nơi sinh: Diễn Thái - Diễn Châu - Nghệ An", "meta": {}, "annotation_approver": null, "labels": [[11, 50, "address"]]}
+{"id": 8787, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 8788, "text": "Tình trạng: Độc thân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8789, "text": "Chỗ ở hiện nay: 175 Xuân Thủy, Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[22, 62, "address"]]}
+{"id": 8790, "text": "Điện thoại: 01658283547", "meta": {}, "annotation_approver": null, "labels": [[15, 26, "phone"]]}
+{"id": 8791, "text": "Email: Pthanhhai94@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 28, "email"]]}
+{"id": 8792, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8793, "text": "VÕ THỊ HUỆ", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 8794, "text": "TESTER", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "title"]]}
+{"id": 8795, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8796, "text": "28/07/1994", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8797, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8798, "text": "0162718104", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8799, "text": "vothihue2807@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 8800, "text": "https://www.facebook.com/htlozi", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8801, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8802, "text": "Hồ Thị Thanh Hằng", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "name"]]}
+{"id": 8803, "text": "NHÂN VIÊN KIỂM THỬ PHẦN MỀM", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "title"]]}
+{"id": 8804, "text": "Ngày sinh: 02/10/1996", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 8805, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 8806, "text": "Điện thoại: 0868200929", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 8807, "text": "Email: hanghtt.tmu@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 28, "email"]]}
+{"id": 8808, "text": "Địa chỉ: Đơn Nguyên 5, Đường Nguyễn Cơ Thạch, Nam", "meta": {}, "annotation_approver": null, "labels": [[11, 60, "address"]]}
+{"id": 8809, "text": "Từ Liêm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 8810, "text": "Website: https://www.facebook.com/thanhhang.ho.0210", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8811, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8812, "text": "GIỚI THIỆU", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8813, "text": "Họ tên: Nguyễn Thu Trang", "meta": {}, "annotation_approver": null, "labels": [[10, 28, "name"]]}
+{"id": 8814, "text": "Ngày sinh: 24/05/1990", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 8815, "text": "Địa chỉ: B6A, Trung Hòa, Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 51, "address"]]}
+{"id": 8816, "text": "Điện thoại: 0164.3580.484", "meta": {}, "annotation_approver": null, "labels": [[15, 28, "phone"]]}
+{"id": 8817, "text": "Email: nguyenthutrang2405@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 35, "email"]]}
+{"id": 8818, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8819, "text": "Đỗ Thị Thu Thảo", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 8820, "text": "ới tính: ữ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8821, "text": "Điện thoại:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8822, "text": "Địa chỉ: Thường Tín - Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 37, "address"]]}
+{"id": 8823, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8824, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8825, "text": "Họ tên: Nguyễn Thị Duyên", "meta": {}, "annotation_approver": null, "labels": [[10, 30, "name"]]}
+{"id": 8826, "text": "Ngày sinh: 22/01/1991", "meta": {}, "annotation_approver": null, "labels": [[11, 22, "dob"]]}
+{"id": 8827, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 8828, "text": "Địa chỉ: Liên Hồng – Đan Phượng – Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 51, "address"]]}
+{"id": 8829, "text": "Di động: 0981266236", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "phone"]]}
+{"id": 8830, "text": "E-mail: duyen2291@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 27, "email"]]}
+{"id": 8831, "text": "Mức lương yêu cầu: 700$", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8832, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8833, "text": "Phạm Thị Bình", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 8834, "text": "Nhân Viên Kiểm Thử Phần Mềm", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "title"]]}
+{"id": 8835, "text": "phambinh.ptb7889@gmail.com  0979 449 421  Số 121, Đường Làng Trung Văn, Từ Liêm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"], [29, 41, "phone"], [44, 102, "address"]]}
+{"id": 8836, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8837, "text": "Họ tên : Chu Thị Sinh", "meta": {}, "annotation_approver": null, "labels": [[11, 24, "name"]]}
+{"id": 8838, "text": "Ứng tuyển : Tester", "meta": {}, "annotation_approver": null, "labels": [[16, 22, "title"]]}
+{"id": 8839, "text": "Giới tính : Nữ", "meta": {}, "annotation_approver": null, "labels": [[15, 19, "sex"]]}
+{"id": 8840, "text": "Ngày sinh : 12/09/1991", "meta": {}, "annotation_approver": null, "labels": [[13, 23, "dob"]]}
+{"id": 8841, "text": "Nơi Sinh : Nho Quan – Ninh Bình", "meta": {}, "annotation_approver": null, "labels": [[12, 33, "address"]]}
+{"id": 8842, "text": "Tình trạng : Độc thân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8843, "text": "Địa chỉ hiện : Bùi Xương Trạch – Khương Đình – Thanh", "meta": {}, "annotation_approver": null, "labels": [[19, 63, "address"]]}
+{"id": 8844, "text": "tại Xuân – HN", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "address"]]}
+{"id": 8845, "text": "SĐT : 0973.869.918", "meta": {}, "annotation_approver": null, "labels": [[6, 18, "phone"]]}
+{"id": 8846, "text": "Email : Chusinh2001@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 29, "email"]]}
+{"id": 8847, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8848, "text": "Hoàng Thi ̣ Ngọc", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "name"]]}
+{"id": 8849, "text": "Nhân Viên Kiểm Thử Phần Mềm", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "title"]]}
+{"id": 8850, "text": "Ngày sinh: 10/10/1996", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 8851, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 8852, "text": "Điện thoại: 0332831127", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 8853, "text": "Email: ngochoang.cnttb@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 32, "email"]]}
+{"id": 8854, "text": "Địa chỉ: Thiê ̣u Đô- Thiê ̣u Hóa- Thanh Hóa", "meta": {}, "annotation_approver": null, "labels": [[11, 50, "address"]]}
+{"id": 8855, "text": "Website: https://www.facebook.com/sakuakurasakura96", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8856, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8857, "text": "BÙI HIỀN fb.com/hien.bui394", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8858, "text": "039 880 6945", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 8859, "text": "buihienmultimedia3@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "email"]]}
+{"id": 8860, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8861, "text": "Nguyễn Hà Phương", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 8862, "text": "0377500258", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8863, "text": "n.phuong2508@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 8864, "text": "64 Đội Cấn, Ba Đình, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "address"]]}
+{"id": 8865, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8866, "text": "ọ tên:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8867, "text": "Nguy ễn Thị Nhật", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 8868, "text": "Ngày sinh:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8869, "text": "03/12/1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8870, "text": "Email:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8871, "text": "nhathd95@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "email"]]}
+{"id": 8872, "text": "Điện thoại:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8873, "text": "0167 844 2716.", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"]]}
+{"id": 8874, "text": "Địa chỉ:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8875, "text": "Ngõ 58 Tr ần Bình, Cầu Giấy, Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[0, 47, "address"]]}
+{"id": 8876, "text": "Quê quán:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8877, "text": "Quy", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8878, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8879, "text": "Nguyễn Thị Sáu", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "name"]]}
+{"id": 8880, "text": "ỨNG TUYỂN VỊ TRÍ NHÂN VIÊN KIỂM THỬ PHẦN MỀM", "meta": {}, "annotation_approver": null, "labels": [[23, 60, "title"]]}
+{"id": 8881, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8882, "text": "Ngày sinh 18/01/1995", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 8883, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 8884, "text": "Điện thoại 0966628216", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "phone"]]}
+{"id": 8885, "text": "Email nguyenthisau1801@gmail.", "meta": {}, "annotation_approver": null, "labels": [[6, 28, "email"]]}
+{"id": 8886, "text": "com", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "email"]]}
+{"id": 8887, "text": "Địa chỉ Số 61 nghách 36 ngõ", "meta": {}, "annotation_approver": null, "labels": [[10, 33, "address"]]}
+{"id": 8888, "text": "105 Doãn Kế Thiện- Mai", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "address"]]}
+{"id": 8889, "text": "Dịch, Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 8890, "text": "Website https://www.facebook.co", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8891, "text": "m/sau.nguyen.52493499", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8892, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8893, "text": "31/10/1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8894, "text": "HÀ QUANG HUY", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"]]}
+{"id": 8895, "text": "5 Nguyễn Đức Cảnh- Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "address"]]}
+{"id": 8896, "text": "01638968993", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "phone"]]}
+{"id": 8897, "text": "Fresher", "meta": {}, "annotation_approver": null, "labels": [[0, 7, "title"]]}
+{"id": 8898, "text": "haquanghuy3110@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 8899, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8900, "text": "Họ Tên : Ninh Thị Thủy", "meta": {}, "annotation_approver": null, "labels": [[11, 26, "name"]]}
+{"id": 8901, "text": "Địa chỉ : Số 37A – ngách 42 – ngõ 278 Thái Hà – Đống Đa – Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[12, 77, "address"]]}
+{"id": 8902, "text": "Email : ninhthuy16121988@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 34, "email"]]}
+{"id": 8903, "text": "Liên hệ : 0983.951.445", "meta": {}, "annotation_approver": null, "labels": [[13, 25, "phone"]]}
+{"id": 8904, "text": "Thông tin cá nhân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8905, "text": "Ngày sinh : 16/12/1988 Nơi sinh : Nam Định Giới tính : Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 23, "dob"], [36, 45, "address"], [61, 65, "sex"]]}
+{"id": 8906, "text": "Dân tộc : Kinh Tôn giáo : Không Tình trạng hôn nhân : Đã kết", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8907, "text": "hôn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8908, "text": "Số CMND : 192966194 Cấp ngày : 13/02/2006 Tại : Nam Định", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8909, "text": "Địa chỉ thường trú : Số 37A-ngách 42-ngõ 278 Thái Hà-Đống Đa-HN", "meta": {}, "annotation_approver": null, "labels": [[27, 77, "address"]]}
+{"id": 8910, "text": "Địa chỉ liên lạc : Số 37A-ngách 42-ngõ 278 Thái Hà-Đống Đa-HN", "meta": {}, "annotation_approver": null, "labels": [[23, 73, "address"]]}
+{"id": 8911, "text": "Trình độ ngoại ngữ : Anh văn sơ cấp", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8912, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8913, "text": "Bùi Bích Ngọc", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 8914, "text": "Ngày sinh: 07/05/2000", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 8915, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 8916, "text": "Điện thoại: 0929164591", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 8917, "text": "Email: buibichngoc7520@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 32, "email"]]}
+{"id": 8918, "text": "Địa chỉ: Số 26 ngõ 898 đường Láng, Láng Thượng, Đống Đa, Hà", "meta": {}, "annotation_approver": null, "labels": [[11, 75, "address"]]}
+{"id": 8919, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 8920, "text": "Website: https://www.facebook.com/mon.ji.39", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8921, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8922, "text": "BÙI MẠNH LINH", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 8923, "text": "Designer, Photographer", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 8924, "text": "0333 701 600", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 8925, "text": "buimanhlinh140993@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "email"]]}
+{"id": 8926, "text": "Số 36/18/464 Âu Cơ - Nhật Tân -", "meta": {}, "annotation_approver": null, "labels": [[0, 38, "address"]]}
+{"id": 8927, "text": "Tây Hồ - Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 8928, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8929, "text": "Nhân viên Vận hành", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "title"]]}
+{"id": 8930, "text": "20-01-1996", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8931, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8932, "text": "0915748622", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8933, "text": "thuytrang96hp@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 8934, "text": "205, Nguyễn Ngọc Vũ, Cầu Giấy,", "meta": {}, "annotation_approver": null, "labels": [[0, 38, "address"]]}
+{"id": 8935, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 8936, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8937, "text": "Nguyễn Thị Ngọc Anh Nguyễn Thị Ngọc Anh", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "name"], [24, 47, "name"]]}
+{"id": 8938, "text": "THƯ KÝ/ TRỢ LÝ", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "title"]]}
+{"id": 8939, "text": "04/12/1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8940, "text": "NỮ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8941, "text": "0936423198", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8942, "text": "nguyenngocanh041295@gmai", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 8943, "text": "l.com", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "email"]]}
+{"id": 8944, "text": "Số 2, ngõ 195 Đội Cấn, Ba", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "address"]]}
+{"id": 8945, "text": "Đình, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "address"]]}
+{"id": 8946, "text": "https://www.facebook.com/h", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8947, "text": "© topcv.vn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8948, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8949, "text": "Thông tin cá nhân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8950, "text": "Họ và tên ứng viên: BÙI THỊ DOAN Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[26, 40, "name"], [55, 59, "sex"]]}
+{"id": 8951, "text": "Ngày sinh : 27/03/1994.", "meta": {}, "annotation_approver": null, "labels": [[13, 23, "dob"]]}
+{"id": 8952, "text": "Nơi sinh : Đoàn Đào – Phù Cừ - Hưng Yên.", "meta": {}, "annotation_approver": null, "labels": [[12, 47, "address"]]}
+{"id": 8953, "text": "Quốc tịch : Việt Nam", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8954, "text": "Số CMND : 145543569", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8955, "text": "Ngày cấp : 30/03/2009", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8956, "text": "Nơi cấp : tại C/A tỉnh Hưng Yên", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8957, "text": "Địa chỉ thường trú : Đông Ngạc – Từ Liêm – Hà Nội Số điện thoại liên lạc: 0344 473 863", "meta": {}, "annotation_approver": null, "labels": [[27, 63, "address"], [94, 107, "phone"]]}
+{"id": 8958, "text": "Địa chỉ liên hệ : Đông Ngạc – Từ Liêm – Hà Nội Emai: doanbuihy@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[23, 59, "address"], [66, 85, "email"]]}
+{"id": 8959, "text": "Tình trạng gia đình: Độc thân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8960, "text": "Chiều cao : 1.58m", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8961, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8962, "text": "BÙI MỸ LINH", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"]]}
+{"id": 8963, "text": "19/09/1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8964, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8965, "text": "0912 879 218", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 8966, "text": "linhbm.tec@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 8967, "text": "Ngõ 79, Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "address"]]}
+{"id": 8968, "text": "https://www.facebook.com/linh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8969, "text": ".so.750", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8970, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8971, "text": "NHÂN VIÊN MARKETING", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "title"]]}
+{"id": 8972, "text": "28/07/1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8973, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8974, "text": "0942392364", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8975, "text": "nguyenngocthuy280797@gma", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 8976, "text": "il.com", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "email"]]}
+{"id": 8977, "text": "3B1 ngõ 274 Trương Định, Hà", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "address"]]}
+{"id": 8978, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 8979, "text": "facebook.com/nguyenngocth", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8980, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8981, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8982, "text": "Họ và tên: Nguy n Qu c Trung Ngày sinh: 01/12/1998", "meta": {}, "annotation_approver": null, "labels": [[14, 31, "name"], [44, 54, "dob"]]}
+{"id": 8983, "text": "Giới tính: Nam", "meta": {}, "annotation_approver": null, "labels": [[14, 17, "sex"]]}
+{"id": 8984, "text": "Quốc tịch: Việt Nam", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8985, "text": "Địa chỉ: 63/2 Ph Phư Tr , Th tr n Ph , huyệ Đan", "meta": {}, "annotation_approver": null, "labels": [[11, 52, "address"]]}
+{"id": 8986, "text": "Phư , th h ph H N", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "address"]]}
+{"id": 8987, "text": "Điện thoại: 0977788082 Email: trungnq.yec16@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"], [33, 56, "email"]]}
+{"id": 8988, "text": "Website: https://www.facebook.com/quoctrung.nguyen.7106", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8989, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8990, "text": "NGUYỄN THỊ THẢO", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 8991, "text": "KẾ TÓAN", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "title"]]}
+{"id": 8992, "text": "15/01/1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 8993, "text": "NỮ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 8994, "text": "0981784414", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 8995, "text": "Nguyenthithao150197@gmail.co", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "email"]]}
+{"id": 8996, "text": "Phố Chùa Hà, Phuờng Dịch", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "address"]]}
+{"id": 8997, "text": "Vọng, Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 8998, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 8999, "text": "Lò Văn Hạnh", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 9000, "text": "Nhân viên kinh doanh", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 9001, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9002, "text": "15/10/1996", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9003, "text": "0965598082", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9004, "text": "Bossjk66@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "email"]]}
+{"id": 9005, "text": "Hà Đông, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "address"]]}
+{"id": 9006, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9007, "text": "LÊ THANH THẢO", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 9008, "text": "Ngày sinh: 05/07/1994", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9009, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9010, "text": "Điện thoại: 0353158557", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9011, "text": "Email: ltthao.5794@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 28, "email"]]}
+{"id": 9012, "text": "Địa chỉ: Số 49 Xuân La, Tây Hồ, Hà", "meta": {}, "annotation_approver": null, "labels": [[11, 43, "address"]]}
+{"id": 9013, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 9014, "text": "Website: https://www.facebook.com/thao.le.3152", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9015, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9016, "text": "NGUYỄN THỊ ÚT LINH", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "name"]]}
+{"id": 9017, "text": "NHÂN VIÊN TESTER", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "title"]]}
+{"id": 9018, "text": "Số 2 Ngõ 189/93 Tổ 23 Trung Hòa -", "meta": {}, "annotation_approver": null, "labels": [[0, 39, "address"]]}
+{"id": 9019, "text": "Q. Cầu Giấy - TP. Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "address"]]}
+{"id": 9020, "text": "(+84)97 566 0 566", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "phone"]]}
+{"id": 9021, "text": "Linhnt.tx@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 9022, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9023, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9024, "text": "ới tính:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9025, "text": "SĐT:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9026, "text": "Ứng viên : NGUYỄN HOÀNG ANH", "meta": {}, "annotation_approver": null, "labels": [[14, 33, "name"]]}
+{"id": 9027, "text": "SĐT : 0964.64.1747", "meta": {}, "annotation_approver": null, "labels": [[6, 18, "phone"]]}
+{"id": 9028, "text": "Email : hoangtu886@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 28, "email"]]}
+{"id": 9029, "text": " Bi", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9030, "text": "Địa chỉ : 26 Lý Thường Kiệt – Hàng Bài – Hoàn Kiếm – Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[12, 75, "address"]]}
+{"id": 9031, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9032, "text": "Nguyễn Thị Ngọc Huyền", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "name"]]}
+{"id": 9033, "text": "Nhân Viên Bán Hàng", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 9034, "text": "Ngày sinh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9035, "text": "30/05/1999", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9036, "text": "Giới tính", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9037, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9038, "text": "Điện thoại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9039, "text": "0378126398", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9040, "text": "Email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9041, "text": "ngochuyen3005ntnh@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "email"]]}
+{"id": 9042, "text": "Địa chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9043, "text": "167 Tây Sơn, Đống Đa, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "address"]]}
+{"id": 9044, "text": "Website", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9045, "text": "https://www.facebook.com/lenyeo", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9046, "text": "lbias", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9047, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9048, "text": "Resume/ CV", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9049, "text": "GIỚI THIỆU", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9050, "text": "truong.ha.my.295@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 9051, "text": "Tôi là một designer luôn tìm kiếm sự cải tiến trong từng thiết kế của", "meta": {}, "annotation_approver": null, "labels": [[15, 24, "title"]]}
+{"id": 9052, "text": "+84 39 518 7298", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "phone"]]}
+{"id": 9053, "text": "mình và tôn trọng các yêu cầu của khách hàng và đối tác. Theo tôi,", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9054, "text": "126/62, ngõ 20, Phan Kế Bính", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "address"]]}
+{"id": 9055, "text": "sản phẩm tốt là một sản phẩm hiệu quả và không có giới hạn trong", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9056, "text": "Ba Đình, Hà Nội, 10000", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "address"]]}
+{"id": 9057, "text": "sáng tạo. Tôi có kinh nghiệm về thiết kế các sản phẩm truyền thông", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9058, "text": "như logo, bộ nhận thương hiệu, poster, brochure, tem nhãn, tờ rơi,...", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9059, "text": "KỸ NĂNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9060, "text": "và vẽ hình minh hoạ.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9061, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9062, "text": "HỌC VIỆN NGOẠI GIAO", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9063, "text": "(2013-2017)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9064, "text": "KINH NGHIỆM LÀM VIỆC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9065, "text": "Tiếng Ý Chứng chỉ B1", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9066, "text": "SỞ THÍCH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9067, "text": "HOẠT ĐỘNG KHÁC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9068, "text": "Điện ảnh, âm nhạc, vẽ,", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9069, "text": "du lịch, viết văn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9070, "text": "Resume/ CV", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9071, "text": "truong.ha.my.295@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 9072, "text": "+84 39 518 7298", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "phone"]]}
+{"id": 9073, "text": "126/62, Lane 20, Phan Ke Binh St.", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "address"]]}
+{"id": 9074, "text": "Ba Dinh St., Hanoi 10000, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "address"]]}
+{"id": 9075, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9076, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9077, "text": "Họ và tên: Trần Thị Ngọc Mai", "meta": {}, "annotation_approver": null, "labels": [[14, 35, "name"]]}
+{"id": 9078, "text": "Ngày sinh: 21/04/1995", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9079, "text": "Địa chỉ: Tổ 14, Thượng Thanh, Long Biên, HN", "meta": {}, "annotation_approver": null, "labels": [[11, 51, "address"]]}
+{"id": 9080, "text": "Số điện thoại: 0941 073 863", "meta": {}, "annotation_approver": null, "labels": [[20, 32, "phone"]]}
+{"id": 9081, "text": "Email: maittn21@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 25, "email"]]}
+{"id": 9082, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9083, "text": "EMAIL", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9084, "text": "hanhvu0702@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 9085, "text": "PHONE", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9086, "text": "091 950 1239", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 9087, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9088, "text": "Nguyễn Hoàng Phương Quyên Nguyễn Hoàng Phương Quyên", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "name"], [32, 63, "name"]]}
+{"id": 9089, "text": "VỊ TRÍ ỨNG TUYỂN: CTV MARKETING", "meta": {}, "annotation_approver": null, "labels": [[24, 37, "title"]]}
+{"id": 9090, "text": "Số 33C - ngõ 603 - đường", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 9091, "text": "Lạc Long Quân - quận Tây", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "address"]]}
+{"id": 9092, "text": "Hồ - Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "address"]]}
+{"id": 9093, "text": "facebook.com/phuongquyen", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9094, "text": "2022", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9095, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9096, "text": "25b ngõ 133, phố Hồng", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "address"]]}
+{"id": 9097, "text": "Mai, Quận Hai Bà Trưng, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "address"]]}
+{"id": 9098, "text": "091.612.4602", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 9099, "text": "caothanhhien95@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 9100, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9101, "text": "Lê Thị Ánh", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "name"]]}
+{"id": 9102, "text": "Thực Tập Sinh Marketing", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "title"]]}
+{"id": 9103, "text": "22/08/1998", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9104, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9105, "text": "0332096118", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9106, "text": "anhmartmu@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 9107, "text": "Số 10 ngõ 63/5 đường Lê Đức Thọ, Hà Nội https://www.facebook.com/anhmar321", "meta": {}, "annotation_approver": null, "labels": [[0, 52, "address"]]}
+{"id": 9108, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9109, "text": "NGUYỄN KHẮC TÙNG", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9110, "text": "29/12/1991", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9111, "text": "NGUYENKHACTUNG2912@GMAIL.COM", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "email"]]}
+{"id": 9112, "text": "0969997774", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9113, "text": "66A NGÕ 514 THỤY KHUÊ", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "address"]]}
+{"id": 9114, "text": "TÂY HỒ - HÀ NỘI", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 9115, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9116, "text": "HÀ THUỲ LINH", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 9117, "text": "20.11.1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9118, "text": "Ngày sinh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9119, "text": "(+84)374593978", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "phone"]]}
+{"id": 9120, "text": "Số điện thoại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9121, "text": "hathuylinh101@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 9122, "text": "Địa chỉ email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9123, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9124, "text": "huyentrang6866@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 9125, "text": "7A, Lê Đức Thọ, Mai Dịch, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 40, "address"]]}
+{"id": 9126, "text": "SOCIAL", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9127, "text": "https://www.facebook.com/", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9128, "text": "trangsmilesmile@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "email"]]}
+{"id": 9129, "text": "huyentrang30791", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9130, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9131, "text": "11|Page1Page", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9132, "text": "NGUYỄN THANH HUYỀN", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "name"]]}
+{"id": 9133, "text": "Thông tin Ngày sinh: 21/08/1990", "meta": {}, "annotation_approver": null, "labels": [[23, 33, "dob"]]}
+{"id": 9134, "text": "cơ bản Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[23, 27, "sex"]]}
+{"id": 9135, "text": "Địa chỉ: 45 ngõ 110 phố Sơn Tây, Kim Mã, Ba Đình, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 68, "address"]]}
+{"id": 9136, "text": "Điện thoại: 0945 210890", "meta": {}, "annotation_approver": null, "labels": [[15, 26, "phone"]]}
+{"id": 9137, "text": "Email: huyen.tjm.0405@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 31, "email"]]}
+{"id": 9138, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9139, "text": "Nguyễn Thị Hường", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "name"]]}
+{"id": 9140, "text": "TRỢ LÝ QUẢN LÝ DỰ ÁN", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "title"]]}
+{"id": 9141, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9142, "text": "Ngày sinh 26/11/1996", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9143, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 9144, "text": "Điện thoại 0372052697", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "phone"]]}
+{"id": 9145, "text": "Email nghuongneu04@gmail.co", "meta": {}, "annotation_approver": null, "labels": [[6, 27, "email"]]}
+{"id": 9146, "text": "Địa chỉ Số 213 Trần Đại Nghĩa,", "meta": {}, "annotation_approver": null, "labels": [[10, 38, "address"]]}
+{"id": 9147, "text": "Hai Bà Trưng, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "address"]]}
+{"id": 9148, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9149, "text": "NGUYỄN CHANG HOÀNG", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9150, "text": "NHÂN VIÊN HÀNH CHÍNH VĂN PHÒNG", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "title"]]}
+{"id": 9151, "text": "MỤC TIÊU", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9152, "text": "Tôi mong muốn làm việc trong một môi trường năng động", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9153, "text": "Góp phần làm công ty phát triển, gắn bó lâu dài với công", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9154, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9155, "text": "nguyenchanghoang990@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "email"]]}
+{"id": 9156, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9157, "text": "0866908990", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9158, "text": "CAO ĐẲNG KINH TẾ KỸ THUẬT VIỆT TRÌ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9159, "text": "Chuyên ngành: Kế toán", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9160, "text": "Bằng cấp: Cao đẳng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9161, "text": "Loại Tốt Nghiệp: Trung bình khá", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9162, "text": "10-2013 - 04-2015", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9163, "text": "Chuyên ngành: Tiếng Nhật", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9164, "text": "Bằng cấp: Chứng chỉ tiếng Nhật", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9165, "text": "Loại Tốt Nghiệp: Trung bình khá", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9166, "text": "TIẾNG NHẬT", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9167, "text": "KINH NGHIỆM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9168, "text": "Nghe", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9169, "text": "Nói", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9170, "text": "NHÂN VIÊN KINH DOANH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9171, "text": "CÔNG TY CP NTC TOÀN CẦU", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9172, "text": "Đọc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9173, "text": "Mô tả công việc:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9174, "text": "Viết", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9175, "text": "Tìm kiếm khách hàng thông qua mạng xã hội như", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9176, "text": "Facebook và Zalo. Tư vấn cho các bạn học sinh, sinh viên", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9177, "text": "có nhu cầu đi Xuất Khẩu Lao Động, Du học Nhật Bản và", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9178, "text": "SỞ THÍCH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9179, "text": "Hàn Quốc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9180, "text": "Nghe nhạc, Nấu ăn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9181, "text": "KỸ NĂNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9182, "text": "Kỹ năng chính:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9183, "text": "Kỹ năng khác: Giao tiếp và tạo lập quan hệ, Tư duy sáng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9184, "text": "tạo, Làm việc nhóm, Phát triển cá nhân sự nghiệp, Học và", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9185, "text": "tự học, Lắng nghe", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9186, "text": "Vieclam24h.vn 10", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9187, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9188, "text": "NGUYỄN MINH HOÀNG", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9189, "text": "Nhân viên bán hàng", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 9190, "text": "Ngày sinh: 06/07/1997", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9191, "text": "0832671997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9192, "text": "hoangnm.hvnh@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 9193, "text": "Địa chỉ: 203 khu tập thể KHXHNV,", "meta": {}, "annotation_approver": null, "labels": [[11, 38, "address"]]}
+{"id": 9194, "text": "phường Cống Vị, quận Ba Đình, Hà", "meta": {}, "annotation_approver": null, "labels": [[0, 42, "address"]]}
+{"id": 9195, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 9196, "text": "Địa chỉ Face: https://www.facebo", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9197, "text": "ok.com/hoang0607", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9198, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9199, "text": "NGUYỄN QUỲNH TRANG", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9200, "text": "CONTENTWRITER", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "title"]]}
+{"id": 9201, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9202, "text": "06.05.1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9203, "text": "+84 394 644 436", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "phone"]]}
+{"id": 9204, "text": "trangtrang5656@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 9205, "text": "72 Nguyễn Trãi, Thanh Xuân,", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "address"]]}
+{"id": 9206, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 9207, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9208, "text": "NGUYỄN ĐỨC TRUNG", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9209, "text": "NHÂN VIÊN KINH DOANH", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 9210, "text": "THÔNG TIN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9211, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9212, "text": "ndtrung1408@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 9213, "text": "0869101191", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9214, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 9215, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9216, "text": "Nguyễn Hoàng Phúc Hải", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "name"]]}
+{"id": 9217, "text": "Nhân viên Telesales", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "title"]]}
+{"id": 9218, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9219, "text": "11/12/1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9220, "text": "0906572868", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9221, "text": "Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "address"]]}
+{"id": 9222, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9223, "text": "***", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9224, "text": "1. THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9225, "text": "Họ tên : VŨ THẠCH MINH ĐỨC", "meta": {}, "annotation_approver": null, "labels": [[11, 32, "name"]]}
+{"id": 9226, "text": "Giới tính : Nam", "meta": {}, "annotation_approver": null, "labels": [[15, 18, "sex"]]}
+{"id": 9227, "text": "Ngày sinh: 11/12/1995.", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9228, "text": "Quốc tịch: Việt Nam.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9229, "text": "Hộ khẩu thường trú : Thạch Lỗi – Cẩm Giàng – Hải Dương", "meta": {}, "annotation_approver": null, "labels": [[29, 71, "address"]]}
+{"id": 9230, "text": "Nơi sinh :", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9231, "text": "Hải Dương", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "address"]]}
+{"id": 9232, "text": "Tình Trạng hôn nhân : Độc thân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9233, "text": "Tôn giáo :", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9234, "text": "Không", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9235, "text": "Địa chỉ liên hệ: CT6 – Khu đô thị Xa La – Kiến Hưng – Hà Đông – Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[22, 85, "address"]]}
+{"id": 9236, "text": "CMTND:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9237, "text": "142801048 Ngày cấp: 29/12/2011", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9238, "text": "Điện thoại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9239, "text": "0909 863 000 Email: me@ducvtm.com", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"], [20, 33, "email"]]}
+{"id": 9240, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9241, "text": "VŨ THỊ LƯƠNG", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 9242, "text": "PHƯƠNG CHÂM SỐNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9243, "text": "LIÊN H Ệ:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9244, "text": "ĐỊA CHỈ:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9245, "text": "35/245 L", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9246, "text": "Email: vuluong2891996@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 31, "email"]]}
+{"id": 9247, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9248, "text": "NGUYỄN THANH THỦY", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9249, "text": "NHÂN VIÊN KẾ TOÁN", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 9250, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9251, "text": "Nguyễn Hương Linh", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9252, "text": "Kế toán viên", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "title"]]}
+{"id": 9253, "text": "Ngày sinh: 06/06/1996", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9254, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9255, "text": "Điện thoại: 0968632247", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9256, "text": "Email: nguyenhuonglinh96@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 34, "email"]]}
+{"id": 9257, "text": "Địa chỉ: Khu nhà ở xã hội ecohome 2, Tân Xuân, Bắc Từ Liêm,", "meta": {}, "annotation_approver": null, "labels": [[11, 74, "address"]]}
+{"id": 9258, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 9259, "text": "Website: https://www.facebook.com/nguyenhuonglinh6696", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9260, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9261, "text": "Trần Tuấn Anh Trần Tuấn Anh", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"], [18, 35, "name"]]}
+{"id": 9262, "text": "ỨNG TUYỂN VỊ TRÍ NHÂN VIÊN VẬN HÀNH", "meta": {}, "annotation_approver": null, "labels": [[23, 46, "title"]]}
+{"id": 9263, "text": "29/12/1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9264, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9265, "text": "0387754328", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9266, "text": "Tuananh29129595@gmail.c", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 9267, "text": "om", "meta": {}, "annotation_approver": null, "labels": [[0, 2, "email"]]}
+{"id": 9268, "text": "Số nhà 25, Đường Khúc", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "address"]]}
+{"id": 9269, "text": "Thừa Dụ, Phường Dịch Vọng,", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "address"]]}
+{"id": 9270, "text": "Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "address"]]}
+{"id": 9271, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9272, "text": "VŨ THỊ QUỲNH TRANG", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9273, "text": "Nhân viên content, quản trị page", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "title"]]}
+{"id": 9274, "text": "THÔNG TIN LIÊN HỆ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9275, "text": "10/03/1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9276, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9277, "text": "0347032975", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9278, "text": "hachii1997@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 9279, "text": "Số nhà 11A, ngõ 85, Xuân Thủy, Cầu", "meta": {}, "annotation_approver": null, "labels": [[0, 42, "address"]]}
+{"id": 9280, "text": "giấy, Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "address"]]}
+{"id": 9281, "text": "https://www.facebook.com/profile.ph", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9282, "text": "p?id=100013217072408", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9283, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9284, "text": "LÊ THỊ CHI", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "name"]]}
+{"id": 9285, "text": "27/03/1994", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9286, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9287, "text": "0868227394", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9288, "text": "thuychi394@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 9289, "text": "số 45 ngõ 42 an dương vương - phú thượng -", "meta": {}, "annotation_approver": null, "labels": [[0, 53, "address"]]}
+{"id": 9290, "text": "tây hồ - hà nội", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 9291, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9292, "text": "Trịnh Long Biên", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 9293, "text": "Ngày sinh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9294, "text": "23/09/1996", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9295, "text": "Giới tính", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9296, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9297, "text": "Điện thoại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9298, "text": "0962181023", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9299, "text": "Email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9300, "text": "trinhbien95@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 9301, "text": "Địa chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9302, "text": "Số 98 đường Trần Bình, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 40, "address"]]}
+{"id": 9303, "text": "Website", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9304, "text": "https://www.facebook.com/profile.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9305, "text": "php?id=100009473535796", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9306, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9307, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9308, "text": "0929695410", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9309, "text": "dohongnhung095@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 9310, "text": "Tổ 2 , Phúc Đồng , Quận Long", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "address"]]}
+{"id": 9311, "text": "Biên ,Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "address"]]}
+{"id": 9312, "text": "1. kênh facebook:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9313, "text": "https://www.facebook.com/x", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9314, "text": "2. Kênh Youtube : h", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9315, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9316, "text": "VŨ THỊ THU VŨ THỊ THU", "meta": {}, "annotation_approver": null, "labels": [[13, 25, "name"], [0, 12, "name"]]}
+{"id": 9317, "text": "24/11/1996", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9318, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9319, "text": "0865450096", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9320, "text": "VUTHUNC2411@GMAIL.COM", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 9321, "text": "Ngõ 162 Nguyễn Văn Cừ, Long", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "address"]]}
+{"id": 9322, "text": "Biên", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 9323, "text": "https://www.facebook.com/T", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9324, "text": "© topcv.vn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9325, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9326, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9327, "text": "Ngày sinh 30.10.1990", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9328, "text": "Giới tính Nam", "meta": {}, "annotation_approver": null, "labels": [[13, 16, "sex"]]}
+{"id": 9329, "text": "SDT 0983998336", "meta": {}, "annotation_approver": null, "labels": [[4, 14, "phone"]]}
+{"id": 9330, "text": "Địa chỉ HH3C Linh Đàm – Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 36, "address"]]}
+{"id": 9331, "text": "Email Leanhnam3010@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 28, "email"]]}
+{"id": 9332, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9333, "text": "NGUYỄN THỊ LỘC", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 9334, "text": "Số điện thoại: 0167 313 5521", "meta": {}, "annotation_approver": null, "labels": [[20, 33, "phone"]]}
+{"id": 9335, "text": "Email: nguyenthiloc0602@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 33, "email"]]}
+{"id": 9336, "text": "Địa chỉ: Ngõ 347/57, số nhà 26, Cổ Nhuế, Từ Liêm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 72, "address"]]}
+{"id": 9337, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9338, "text": "Ngày sinh: 06/02/1993", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9339, "text": "Quê quán: Nam Định", "meta": {}, "annotation_approver": null, "labels": [[12, 21, "address"]]}
+{"id": 9340, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9341, "text": "LÊ MINH TIẾN", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 9342, "text": "NHÂN VIÊN CONTENT MARKETING", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "title"]]}
+{"id": 9343, "text": "THÔNG TIN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9344, "text": "04-01-1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9345, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9346, "text": "letien0401@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 9347, "text": "0387443365", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9348, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 9349, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9350, "text": "Nguyễn Viết Cảnh", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9351, "text": "Số 7, Ngõ 23 Xuân La,", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "address"]]}
+{"id": 9352, "text": "Quận Tây Hồ, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "address"]]}
+{"id": 9353, "text": "nvc1081992@gmail.co", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "email"]]}
+{"id": 9354, "text": "0971780582", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9355, "text": "10/08/1992", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9356, "text": "facebook.com/chipnet9", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9357, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9358, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9359, "text": "Ngày sinh 15/09/1993", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9360, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 9361, "text": "Điện thoại 0979991862", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "phone"]]}
+{"id": 9362, "text": "Email dothuhuong159@gmail.co", "meta": {}, "annotation_approver": null, "labels": [[6, 28, "email"]]}
+{"id": 9363, "text": "Địa chỉ Mỹ Đình, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 30, "address"]]}
+{"id": 9364, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9365, "text": "Nguyễn Thị Loan Lành Nguyễn Thị Loan Lành", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "name"], [25, 49, "name"]]}
+{"id": 9366, "text": "NHÂN VIÊN SEO ( CONTENT MARKETING)", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "title"]]}
+{"id": 9367, "text": "29/01/1994", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9368, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9369, "text": "0163.602.5192", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"]]}
+{"id": 9370, "text": "loanlanh291@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 9371, "text": "Số 45, đường Mộ Lao, Hà", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "address"]]}
+{"id": 9372, "text": "Đông, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "address"]]}
+{"id": 9373, "text": "https://www.facebook.com/pr", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9374, "text": "ofile.php?id=10000442042646", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9375, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9376, "text": "Nguyễn Quỳnh Lưu", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9377, "text": "Project Manager Part-time", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "title"]]}
+{"id": 9378, "text": "Date of birth: 25/05/1997", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "dob"]]}
+{"id": 9379, "text": "Gender: Nữ", "meta": {}, "annotation_approver": null, "labels": [[8, 12, "sex"]]}
+{"id": 9380, "text": "Phone: 0971122023", "meta": {}, "annotation_approver": null, "labels": [[7, 17, "phone"]]}
+{"id": 9381, "text": "Email: nguyenquynhluu255@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 34, "email"]]}
+{"id": 9382, "text": "Address: Hanoi, Vietnam", "meta": {}, "annotation_approver": null, "labels": [[9, 23, "address"]]}
+{"id": 9383, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9384, "text": "Đức Thị Loan", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 9385, "text": "Ứng Tuyển Kế Toán", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "title"]]}
+{"id": 9386, "text": "Lam20041997@gmail.com 0969293954", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"], [22, 32, "phone"]]}
+{"id": 9387, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9388, "text": "20/04/1997", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9389, "text": "Phú Diễn, Quận Bắc Từ Liêm, Thành", "meta": {}, "annotation_approver": null, "labels": [[0, 44, "address"]]}
+{"id": 9390, "text": "Phố Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "address"]]}
+{"id": 9391, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9392, "text": "BÙI HÀ BÍCH PHƯƠNG", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "name"]]}
+{"id": 9393, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9394, "text": "22/07/1998", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9395, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9396, "text": "BÙI HÀ BÍCH PHƯƠNG", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "name"]]}
+{"id": 9397, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9398, "text": "22/07/1998", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9399, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9400, "text": "CHUYÊN VIÊN DỊCH VỤ KHÁCH HÀNG", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "title"]]}
+{"id": 9401, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9402, "text": "Ngày sinh 03/07/1994", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9403, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 9404, "text": "Điện thoại 0943701094", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "phone"]]}
+{"id": 9405, "text": "Email bethuhoai19437@gmail.co", "meta": {}, "annotation_approver": null, "labels": [[6, 29, "email"]]}
+{"id": 9406, "text": "Địa chỉ 472 Đường Ngọc Lâm,", "meta": {}, "annotation_approver": null, "labels": [[10, 34, "address"]]}
+{"id": 9407, "text": "Long Biên, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 9408, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9409, "text": "Họ và tên Đỗ Thị Oanh", "meta": {}, "annotation_approver": null, "labels": [[13, 27, "name"]]}
+{"id": 9410, "text": "Ngày sinh 05/12/1996", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9411, "text": "Địa chỉ 144 Xuân Thủy_ Cầu Giấy _Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 50, "address"]]}
+{"id": 9412, "text": "SĐT 01649 168 033", "meta": {}, "annotation_approver": null, "labels": [[4, 17, "phone"]]}
+{"id": 9413, "text": "Email Dooanhk59@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[6, 25, "email"]]}
+{"id": 9414, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9415, "text": "DOÃN MẠNH HẢI", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 9416, "text": "04/03/1991", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9417, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9418, "text": "0983.443.198", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 9419, "text": "doanhai431991@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 9420, "text": "Tôn Thất Tùng - Đống Đa - Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "address"]]}
+{"id": 9421, "text": "http://fb.com/doanhai43", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9422, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9423, "text": "Đặng Đình Đạt", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 9424, "text": "Ngày sinh: 25/10/1993", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9425, "text": "Giới tính: Nam", "meta": {}, "annotation_approver": null, "labels": [[14, 17, "sex"]]}
+{"id": 9426, "text": "Điện thoại: 0972277031", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9427, "text": "Email: dddat93@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 24, "email"]]}
+{"id": 9428, "text": "Địa chỉ: Số 26 ngách 378/65 Thụy Khuê, Tây Hồ, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 66, "address"]]}
+{"id": 9429, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9430, "text": "Hà Thị Hải Yến", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 9431, "text": "Điện thoại: 0917.629.282", "meta": {}, "annotation_approver": null, "labels": [[15, 27, "phone"]]}
+{"id": 9432, "text": "Email: hahaiyen2410@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"]]}
+{"id": 9433, "text": "Thông tin cá nhân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9434, "text": "Họ tên: Hà Thị Hải Yến Giới tính : Nữ", "meta": {}, "annotation_approver": null, "labels": [[10, 29, "name"], [45, 49, "sex"]]}
+{"id": 9435, "text": "Ngày sinh: 24/10/1990 Nơi sinh: Quỳ Hợp – Nghệ An", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"], [34, 56, "address"]]}
+{"id": 9436, "text": "Tình trạng hôn nhân: Độc thân Sức khỏe: Tốt", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9437, "text": "Địa chỉ thường trú: Thành Xuân – Nghĩa Xuân – Quỳ Hợp –Nghệ An.", "meta": {}, "annotation_approver": null, "labels": [[26, 77, "address"]]}
+{"id": 9438, "text": "Địa chỉ tạm trú: Số nhà17- Ngõ 78 – Võ Chí Công – Tây Hồ - Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[21, 82, "address"]]}
+{"id": 9439, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9440, "text": "Hà Thị Quế Hà Thị Quế", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"], [15, 29, "name"]]}
+{"id": 9441, "text": "16/09/1993", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9442, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9443, "text": "033.977.6534", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 9444, "text": "hqbongtuyet@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "email"]]}
+{"id": 9445, "text": "Tân Ninh - Tân Dân - Sóc Sơn", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "address"]]}
+{"id": 9446, "text": "- Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "address"]]}
+{"id": 9447, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9448, "text": "13/10/1999", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9449, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9450, "text": "0912378150", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9451, "text": "hanhan131099@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 9452, "text": "Số 315 Kim Ngưu, quận Hai Bà Trưng, thành phố Hà", "meta": {}, "annotation_approver": null, "labels": [[0, 59, "address"]]}
+{"id": 9453, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 9454, "text": "http://fb.com/giahan", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9455, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9456, "text": "Lê Thị Ly", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "name"]]}
+{"id": 9457, "text": "Ngày sinh: 12/07/1995", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9458, "text": "Số điện thoại: 0366 229 339", "meta": {}, "annotation_approver": null, "labels": [[20, 32, "phone"]]}
+{"id": 9459, "text": "Email: lylethi712@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 27, "email"]]}
+{"id": 9460, "text": "Địa chỉ: Số 117A, phố 8-3, quận Hai Bà Trưng, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 65, "address"]]}
+{"id": 9461, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9462, "text": "NGUYỄN MẠNH LINH", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 9463, "text": "Digital Marketing", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "title"]]}
+{"id": 9464, "text": "9/11/1994", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "dob"]]}
+{"id": 9465, "text": "0969880165", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9466, "text": "linhnguyen.ai.cs@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 9467, "text": "Đại Từ, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "address"]]}
+{"id": 9468, "text": "fb.com/manhlinh.nguyen.98499", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9469, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9470, "text": "Chu Thị Hồng Nhung", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9471, "text": "Vị trí ứng tuyển: Support Customer", "meta": {}, "annotation_approver": null, "labels": [[24, 40, "title"]]}
+{"id": 9472, "text": "Ngày sinh: 27/11/1999", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9473, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9474, "text": "Điện thoại: 0948550840", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9475, "text": "Email: nhungchu.bg.ftu@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 32, "email"]]}
+{"id": 9476, "text": "Địa chỉ: 898/30 Đường Láng, Đống Đa, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 54, "address"]]}
+{"id": 9477, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9478, "text": "Ngô Thị Thu Hiền", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9479, "text": "Nhân viên/ Cộng tác viên Part-time", "meta": {}, "annotation_approver": null, "labels": [[0, 40, "title"]]}
+{"id": 9480, "text": "P403, CT3, Đơn nguyên 2, Khu đô thị thuhienhlu99@gmail.com 0918 265 099", "meta": {}, "annotation_approver": null, "labels": [[0, 39, "address"], [40, 62, "email"], [63, 75, "phone"]]}
+{"id": 9481, "text": "Từ Liêm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 9482, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9483, "text": "Toeic Certificate of Achievement", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9484, "text": "755", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9485, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9486, "text": "NGUYỄN KHẮC BÌNH", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9487, "text": "Ngày sinh: 11/10/1998", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9488, "text": "Gi ới tính: Nam", "meta": {}, "annotation_approver": null, "labels": [[15, 18, "sex"]]}
+{"id": 9489, "text": "Điện thoại: 01248791969", "meta": {}, "annotation_approver": null, "labels": [[15, 26, "phone"]]}
+{"id": 9490, "text": "Email: nguyenkhacbinh11101998@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 39, "email"]]}
+{"id": 9491, "text": "Địa chỉ: chung cư 3B, số 45 Phương Liệt, Thanh Xuân, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 72, "address"]]}
+{"id": 9492, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9493, "text": "Ngô Ngọc Sơn", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 9494, "text": "E-mail ngongocson95@gmail.com Điện thoại 0972775920", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"], [44, 54, "phone"]]}
+{"id": 9495, "text": "Địa chỉ Ứng Hòa - Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 32, "address"]]}
+{"id": 9496, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9497, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9498, "text": "2014 - 2018", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9499, "text": "Đại học Kinh tế Quốc dân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9500, "text": "Chuyên ngành: Quản trị Doanh nghiệp", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9501, "text": "Điểm trung bình hiện tại: 8.51", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9502, "text": "KINH NGHIỆM LÀM VIỆC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9503, "text": "Hồ Thu Trang", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 9504, "text": "Nhân Viên Telesales", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "title"]]}
+{"id": 9505, "text": "Công ty Cổ phần Bkav", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9506, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9507, "text": "01652566269", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "phone"]]}
+{"id": 9508, "text": "Gọi điện thoại chăm sóc, hỗ trợ khách hàng mua thẻ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9509, "text": "hotrang96.neu@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 9510, "text": "BKAV.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9511, "text": "Tiền Phong, Mê Linh, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "address"]]}
+{"id": 9512, "text": "https://www.facebook.com/tranght.269", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9513, "text": "Nhân viên bán hàng", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 9514, "text": "Bán hàng, chuẩn bị đồ cho khách, dọn dẹp cửa hàng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9515, "text": "MỤC TIÊU NGHỀ NGHIỆP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9516, "text": "Tôi muốn được trau dồi kĩ năng bán hàng và thuyết phục", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9517, "text": "khách hàng.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9518, "text": "HOẠT ĐỘNG XÃ HỘI", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9519, "text": "KỸ NĂNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9520, "text": "Làm việc nhóm", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9521, "text": "Thuyết phục", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9522, "text": "Viết", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9523, "text": "Tin học văn phòng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9524, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9525, "text": "Trương Thị Thùy", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 9526, "text": "Nhân viên kiểm thử phần mềm", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "title"]]}
+{"id": 9527, "text": "Ngày sinh: 03/04/1995", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9528, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9529, "text": "Điện thoại: 0972769625", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9530, "text": "Email: truongthuy95vcu@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 32, "email"]]}
+{"id": 9531, "text": "Địa chỉ: Khu tập thể A11, Thanh Xuân Bắc, Thanh Xuân, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 73, "address"]]}
+{"id": 9532, "text": "Website: https://www.facebook.com/truongthuy95vcu", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9533, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9534, "text": "NGUYỄN HỒNG NGỌC", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9535, "text": "NHÂN VIÊN HÀNH CHÍNH NHÂN SỰ", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "title"]]}
+{"id": 9536, "text": "THÔNG TIN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9537, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9538, "text": "18/04/1998", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9539, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 9540, "text": "0358967555", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9541, "text": "ngocnguyen0202hb@g", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "email"]]}
+{"id": 9542, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9543, "text": "NHÂN VIÊN KẾ TOÁN", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 9544, "text": "22/8/1996", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "dob"]]}
+{"id": 9545, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9546, "text": "0393488467", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9547, "text": "vietduc66hvtc@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 9548, "text": "© topcv.vn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9549, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9550, "text": "https://drive.google.com/drive/folders/", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9551, "text": "1TISzJY6YZ1fA0m10OsA6mQdUROniA6g", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9552, "text": "R?usp=sharing", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9553, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9554, "text": "20/08/1998", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9555, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9556, "text": "0962255282", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9557, "text": "pquynh.fsc@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 9558, "text": "Hoàng Quốc Việt, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "address"]]}
+{"id": 9559, "text": "https://www.facebook.com/quynh.chulxik", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9560, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9561, "text": "0826665682", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9562, "text": "hiencaoo12@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 9563, "text": "204 Trần Duy Hưng, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "address"]]}
+{"id": 9564, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9565, "text": "LÊ HỒNG ANH", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 9566, "text": "CTV CONTENT", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "title"]]}
+{"id": 9567, "text": "01634 872 856", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "phone"]]}
+{"id": 9568, "text": "lehonganh.pisces@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 9569, "text": "Đống Đa, TP. Hà Nội Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 9570, "text": "fb.com/lehonganh140296", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9571, "text": "Facebook)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9572, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9573, "text": "LIÊN HỆ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9574, "text": "+84 784 455 556", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "phone"]]}
+{"id": 9575, "text": "vuledinhhoang.93@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 9576, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9577, "text": "Hoàng Thúy Hiền", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 9578, "text": "Ngày sinh: 30/07/1993", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9579, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9580, "text": "Điện thoại: 01687462212", "meta": {}, "annotation_approver": null, "labels": [[15, 26, "phone"]]}
+{"id": 9581, "text": "Email: hoangthuyhien.vbk1@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 35, "email"]]}
+{"id": 9582, "text": "Địa chỉ: Số nhà 24, ngõ 36 Thịnh Quang, quận Đống Đa, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 74, "address"]]}
+{"id": 9583, "text": "Website: https://www.facebook.com/Khy.qy.tox", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9584, "text": "SN 24, ngõ 36 Thịnh Quang, quận Đống Đa, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 56, "address"]]}
+{"id": 9585, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9586, "text": "Phạm Thị Kiều Trinh", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "name"]]}
+{"id": 9587, "text": "Content Writer", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "title"]]}
+{"id": 9588, "text": "Ngày sinh: 22/09/1992", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9589, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9590, "text": "Điện thoại:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9591, "text": "[protected data]", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9592, "text": "Email: protected@topcv.vn", "meta": {}, "annotation_approver": null, "labels": [[7, 25, "email"]]}
+{"id": 9593, "text": "Địa chỉ: Số 1, ngõ 162/130/28 Khương Trung, Thanh Xuân, Hà", "meta": {}, "annotation_approver": null, "labels": [[11, 67, "address"]]}
+{"id": 9594, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 9595, "text": "Website:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9596, "text": "[protected data]", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9597, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9598, "text": "Vũ Bích Ngọc", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 9599, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9600, "text": "Năm sinh: 19/12/1993", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9601, "text": "Facebook: https://www.facebook.com/nhmieev", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9602, "text": "Email: nhmieev@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 24, "email"]]}
+{"id": 9603, "text": "Số điện thoại: 0975 884 345", "meta": {}, "annotation_approver": null, "labels": [[20, 32, "phone"]]}
+{"id": 9604, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9605, "text": "Nguyễn Thúy Hằng 0941938825", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"], [22, 32, "phone"]]}
+{"id": 9606, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9607, "text": "nguyenthuyhanghh@gmail.c 28/12/1992", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"], [25, 35, "dob"]]}
+{"id": 9608, "text": "om", "meta": {}, "annotation_approver": null, "labels": [[0, 2, "email"]]}
+{"id": 9609, "text": "Nam Triều - Phú Xuyên - Hà", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "address"]]}
+{"id": 9610, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 9611, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9612, "text": "Đậu Văn Chương", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 9613, "text": "Lập trình viên ngôn ngữ PHP", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "title"]]}
+{"id": 9614, "text": "Ngày sinh: 23/08/1989", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9615, "text": "Giới tính: Nam", "meta": {}, "annotation_approver": null, "labels": [[14, 17, "sex"]]}
+{"id": 9616, "text": "Điện thoại: 0962.785.793", "meta": {}, "annotation_approver": null, "labels": [[15, 27, "phone"]]}
+{"id": 9617, "text": "Email: dvcgtvt@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 24, "email"]]}
+{"id": 9618, "text": "Địa chỉ: Mai Dịch, Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 45, "address"]]}
+{"id": 9619, "text": "Website: https://www.webtopvn.com", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9620, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9621, "text": "TRẦN VĂN TRƯỜNG", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9622, "text": "Năm sinh: 28/02/1992", "meta": {}, "annotation_approver": null, "labels": [[10, 21, "dob"]]}
+{"id": 9623, "text": "Số điện thoại: 01635.766.570", "meta": {}, "annotation_approver": null, "labels": [[20, 33, "phone"]]}
+{"id": 9624, "text": "Email: tranvantruongnd92@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 34, "email"]]}
+{"id": 9625, "text": "Hộ khẩu thường trú: Xã Giao Xuân - Huyện Giao Thủy - Tỉnh Nam Định.", "meta": {}, "annotation_approver": null, "labels": [[28, 81, "address"]]}
+{"id": 9626, "text": "Địa chỉ liên hệ: Nhà tập thể A12 Nghĩa Tân - Phường Nghĩa Tân - Quận Cầu Giấy - TP Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[22, 115, "address"]]}
+{"id": 9627, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9628, "text": "Nguyễn Vũ Tâm Anh 55/241 ngõ Chợ Khâm Thiên, Đống Đa, HN", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"], [22, 67, "address"]]}
+{"id": 9629, "text": "anhnvt92@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "email"]]}
+{"id": 9630, "text": "Designer", "meta": {}, "annotation_approver": null, "labels": [[0, 8, "title"]]}
+{"id": 9631, "text": "0986665092", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9632, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9633, "text": "MỤC TIÊU NGHỀ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9634, "text": "ĐẠI HỌC MỸ THUẬT CÔNG NGHIỆP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9635, "text": "Với kinh nghiệm làm việc với nhiều đối", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9636, "text": "Chuyên ngành: Thiết Kế Trang Sức", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9637, "text": "tượng khách hàng khác nhau, bản thân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9638, "text": "Bảo lưu kết quả học", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9639, "text": "tôi đã trau dồi được rất nhiều kiến thức,", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9640, "text": "kĩ năng và kinh nghiệm để có thể áp", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9641, "text": "FPT ARENA MULTIMEDIA", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9642, "text": "Chuyên ngành: Thiết Kế Đồ Họa", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9643, "text": "triển lớn mạnh, mở rộng đối tượng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9644, "text": "cùng quý công ty.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9645, "text": "KỸ NĂNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9646, "text": "Tiếng Anh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9647, "text": "SỞ THÍCH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9648, "text": "Vẽ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9649, "text": "diện thương hiệu", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9650, "text": "Xem phim", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9651, "text": "Nhân viên thiết kế", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9652, "text": "Nghe nhạc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9653, "text": "Du lịch", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9654, "text": "Chụp ảnh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9655, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9656, "text": "Lê Hữu Mạnh", "meta": {}, "annotation_approver": null, "labels": [[0, 15, "name"]]}
+{"id": 9657, "text": "Số 4, tổ 27, phố Yên Sở, quận Hoàng", "meta": {}, "annotation_approver": null, "labels": [[0, 47, "address"]]}
+{"id": 9658, "text": "Mai, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "address"]]}
+{"id": 9659, "text": "Account Manager - Marketing Online", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "title"]]}
+{"id": 9660, "text": "lehuumanh136@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 9661, "text": "01673957399", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "phone"]]}
+{"id": 9662, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9663, "text": "CV ỨNG TUYỂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9664, "text": "ị trí ứng tuyển: NHÂN VIÊN DIGITAL MARKETING", "meta": {}, "annotation_approver": null, "labels": [[23, 52, "title"]]}
+{"id": 9665, "text": "I. Thông tin cá nhân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9666, "text": "ọ và tên : NGUYỄN BÁ THỌ", "meta": {}, "annotation_approver": null, "labels": [[14, 31, "name"]]}
+{"id": 9667, "text": "Ngày/tháng/năm sinh: 25/06/1995", "meta": {}, "annotation_approver": null, "labels": [[24, 34, "dob"]]}
+{"id": 9668, "text": "Nơi sinh: Nam Định", "meta": {}, "annotation_approver": null, "labels": [[11, 20, "address"]]}
+{"id": 9669, "text": "Ch ỗ ở hiện nay: Láng Hạ, Đống Đa, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[23, 54, "address"]]}
+{"id": 9670, "text": "Điện thoại: 0888.608.761 Email: thonb.95@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[15, 27, "phone"], [35, 53, "email"]]}
+{"id": 9671, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9672, "text": "Marketing Planner", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "title"]]}
+{"id": 9673, "text": "16/08/1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9674, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9675, "text": "01687474952", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "phone"]]}
+{"id": 9676, "text": "giangnd@growthmarketing.top", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "email"]]}
+{"id": 9677, "text": "Ngõ 75, Hồ Tùng Mậu, Mai Dịch,", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "address"]]}
+{"id": 9678, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 9679, "text": "https://www.facebook.com/poon.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9680, "text": "popper", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9681, "text": "MỤC TIÊU", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9682, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9683, "text": "Nguyễn Hải Nguyên Anh", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "name"]]}
+{"id": 9684, "text": "Ngày sinh: 03/05/1995", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9685, "text": "Giới tính: Nam", "meta": {}, "annotation_approver": null, "labels": [[14, 17, "sex"]]}
+{"id": 9686, "text": "Điện thoại: 0932219395", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9687, "text": "Email: nghnanh95@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 26, "email"]]}
+{"id": 9688, "text": "Địa chỉ: 6/99 ngõ An Trạch 2, Đoàn Thị Điểm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 62, "address"]]}
+{"id": 9689, "text": "Website: https://www.facebook.com/profile.php?", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9690, "text": "id=100006820446206", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9691, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9692, "text": "Trình độ ngoại ngữ Eng lis h Eng lis h - Trung cấp", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9693, "text": "Địa chỉ email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9694, "text": "ma ima r4 8 a . ne u@g ma il. c o m ma ima r4 8 a . ne u@g ma il. c o m", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "email"], [36, 71, "email"]]}
+{"id": 9695, "text": "Điện thoại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9696, "text": "0 9 7 8 39 4 6 8 8 0 9 7 8 39 4 6 8 8", "meta": {}, "annotation_approver": null, "labels": [[0, 18, "phone"], [19, 37, "phone"]]}
+{"id": 9697, "text": "Địa chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9698, "text": "Khu đ ô t hi T ứ H iệ p H ồ ng H à - T ha nh T rì - H à Khu đ ô t hi T ứ H iệ p H ồ ng H à - T ha nh T rì - H à", "meta": {}, "annotation_approver": null, "labels": [[0, 65, "address"], [66, 131, "address"]]}
+{"id": 9699, "text": "Nộ i, H uy ệ n T ha nh T rì , T hà nh p hố H à Nộ i", "meta": {}, "annotation_approver": null, "labels": [[0, 62, "address"]]}
+{"id": 9700, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 9701, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9702, "text": "Nguyễn Mạnh Quang", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9703, "text": "13/11/1993", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9704, "text": "096 224 8493", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 9705, "text": "manhquangng1311@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "email"]]}
+{"id": 9706, "text": "Số 12, Ngách 612/24 Lạc Long Quân,", "meta": {}, "annotation_approver": null, "labels": [[0, 39, "address"]]}
+{"id": 9707, "text": "Tây Hồ, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "address"]]}
+{"id": 9708, "text": "TRÌNH ĐỘ HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9709, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9710, "text": "Nguyễn Văn Huy", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "name"]]}
+{"id": 9711, "text": "Chuyên Viên Marketing Online, Thiết Kế, IT Quản Trị", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "title"], [32, 44, "title"], [46, 59, "title"]]}
+{"id": 9712, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9713, "text": "dinh.huedt.hue", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "email"]]}
+{"id": 9714, "text": "@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "email"]]}
+{"id": 9715, "text": "Hoàng Mai, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "address"]]}
+{"id": 9716, "text": "Đinh Thị Thanh Huệ", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9717, "text": "01 – 09 - 1986", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "dob"]]}
+{"id": 9718, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9719, "text": "THÔNG TIN CÁ NHÂN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9720, "text": "Họ và Tên : BÙI HẢI TRƯỜNG", "meta": {}, "annotation_approver": null, "labels": [[15, 34, "name"]]}
+{"id": 9721, "text": "Ngày sinh : 03 – 11 – 1983", "meta": {}, "annotation_approver": null, "labels": [[13, 27, "dob"]]}
+{"id": 9722, "text": "Điện thoại : 0912 792 183 – 0945 96 46 26", "meta": {}, "annotation_approver": null, "labels": [[16, 28, "phone"], [31, 44, "phone"]]}
+{"id": 9723, "text": "Email : buihaitruong@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 30, "email"]]}
+{"id": 9724, "text": "Địa chỉ : SN 54, ngõ 102/20, Pháo Đài Láng, Q. Đống Đa, TP. HN.", "meta": {}, "annotation_approver": null, "labels": [[12, 71, "address"]]}
+{"id": 9725, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9726, "text": "Yên Viên- Yên Viên- Gia Lâm- Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 43, "address"]]}
+{"id": 9727, "text": "hoant.k51i3@dhtm.edu.vn", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "email"]]}
+{"id": 9728, "text": "0354162197", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9729, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9730, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9731, "text": " 09/03/1994", "meta": {}, "annotation_approver": null, "labels": [[2, 12, "dob"]]}
+{"id": 9732, "text": " baduy0903@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[2, 21, "email"]]}
+{"id": 9733, "text": " Bắc Từ Liêm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[2, 29, "address"]]}
+{"id": 9734, "text": " 0976.950.250", "meta": {}, "annotation_approver": null, "labels": [[2, 14, "phone"]]}
+{"id": 9735, "text": " fb.com/neu.5406", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9736, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9737, "text": "0969 262 305 namanhkt1144@gmail.com https://www.facebook.com/groups", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"], [13, 35, "email"]]}
+{"id": 9738, "text": "NGUYỄN NAM ANH", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 9739, "text": "NIỀM TIN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9740, "text": "THÔNG TIN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9741, "text": "Sinh ngày : 26/09/1995", "meta": {}, "annotation_approver": null, "labels": [[13, 23, "dob"]]}
+{"id": 9742, "text": "Địa chỉ liên hệ : Đình Thôn, Mỹ Đình", "meta": {}, "annotation_approver": null, "labels": [[23, 45, "address"]]}
+{"id": 9743, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9744, "text": "0983.227.224", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 9745, "text": "duymanh_tc@yahoo.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 9746, "text": "29 Phố Châu Đài, Bắc Từ", "meta": {}, "annotation_approver": null, "labels": [[0, 31, "address"]]}
+{"id": 9747, "text": "Liêm, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "address"]]}
+{"id": 9748, "text": "https://fb.com/manhnv09", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9749, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9750, "text": "NHÂN VIÊN HÀNH CHÍNH", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "title"]]}
+{"id": 9751, "text": "Nguyễn Đỗ Hồng Trang", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "name"]]}
+{"id": 9752, "text": "Giới tính: Nữ | Ngày sinh: 23/06/1991", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"], [33, 43, "dob"]]}
+{"id": 9753, "text": "Email: hongtrang2306@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 30, "email"]]}
+{"id": 9754, "text": "Điện thoại: 0918518155", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9755, "text": "Địa chỉ hiện tại: Tân Quang Văn Lâm Hưng Yên", "meta": {}, "annotation_approver": null, "labels": [[23, 54, "address"]]}
+{"id": 9756, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9757, "text": "Hôn nhân: Đã có gia đình", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9758, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9759, "text": "NGUYEN THI MEN", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "name"]]}
+{"id": 9760, "text": "Ngày sinh : 01/01/1997", "meta": {}, "annotation_approver": null, "labels": [[13, 23, "dob"]]}
+{"id": 9761, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 9762, "text": "Địa chỉ : HaiDuong, VietNam", "meta": {}, "annotation_approver": null, "labels": [[12, 29, "address"]]}
+{"id": 9763, "text": "Điện thoại : 0326.294.721", "meta": {}, "annotation_approver": null, "labels": [[16, 28, "phone"]]}
+{"id": 9764, "text": "❑ EDUCATION", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9765, "text": "Email : nguyenthimenhd97@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[8, 34, "email"]]}
+{"id": 9766, "text": "KINH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9767, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9768, "text": "Nguyễn Thành Đạt", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9769, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9770, "text": "Ngày sinh 01/12/1995", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9771, "text": "Giới tính Nam", "meta": {}, "annotation_approver": null, "labels": [[13, 16, "sex"]]}
+{"id": 9772, "text": "Điện thoại 0968751837", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "phone"]]}
+{"id": 9773, "text": "Email nguyenthanhdat.tmu@gma", "meta": {}, "annotation_approver": null, "labels": [[6, 28, "email"]]}
+{"id": 9774, "text": "il.com", "meta": {}, "annotation_approver": null, "labels": [[0, 6, "email"]]}
+{"id": 9775, "text": "Địa chỉ Ngõ 68 đường Cầu Giấy,", "meta": {}, "annotation_approver": null, "labels": [[10, 40, "address"]]}
+{"id": 9776, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 9777, "text": "Website www.facebook.com/ntd", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9778, "text": "95", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9779, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9780, "text": "Nguyễn Thị Diệp", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9781, "text": "Giới tính: Nữ | Ngày sinh: 20/02/1992", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"], [33, 43, "dob"]]}
+{"id": 9782, "text": "Email: diep.dnt2002@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"]]}
+{"id": 9783, "text": "Điện thoại: 0913946292", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9784, "text": "Địa chỉ hiện tại: Phố Dịch Vọng, Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[23, 65, "address"]]}
+{"id": 9785, "text": "Cấp bậc hiện tại: Chuyên viên - Nhân viên Cấp bậc mong muốn: Quản lý nhóm - giám sát", "meta": {}, "annotation_approver": null, "labels": [[25, 52, "title"]]}
+{"id": 9786, "text": "Kinh nghiệm: 4 năm", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9787, "text": "Địa điểm mong muốn: Hà Nội", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9788, "text": "Ngành nghề mong muốn: Hành chính-Văn phòng,", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9789, "text": "Nhân sự, Thư ký-Trợ lý", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9790, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9791, "text": "Mong muốn mức lương tối thiểu: 9,000,000 VND", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9792, "text": "Hôn nhân: Độc thân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9793, "text": "Hình thức làm việc: Toàn thời gian cố định", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9794, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9795, "text": "Nguyễn Anh Tuấn", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 9796, "text": "Nhân Viên Vận Hành", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "title"]]}
+{"id": 9797, "text": "Ngày sinh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9798, "text": "Giới tính", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9799, "text": "18/05/1998", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9800, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9801, "text": "Điện thoại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9802, "text": "Email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9803, "text": "0902127904", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9804, "text": "tuanna06.rec@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 9805, "text": "Địa chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9806, "text": "Website", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9807, "text": "91 Chùa Láng, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "address"]]}
+{"id": 9808, "text": "https://www.facebook.com/nguyenanhtuan1851998", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9809, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9810, "text": "Nguyễn Anh Tuấn", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 9811, "text": "Cộng Tác Viên Telesales", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "title"]]}
+{"id": 9812, "text": "Ngày sinh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9813, "text": "Giới tính", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9814, "text": "18/05/1998", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9815, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9816, "text": "Điện thoại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9817, "text": "Email", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9818, "text": "0902127904", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9819, "text": "tuanna06.rec@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 9820, "text": "Địa chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9821, "text": "Website", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9822, "text": "91 Chùa Láng, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "address"]]}
+{"id": 9823, "text": "https://www.facebook.com/nguyenanhtuan1851998", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9824, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9825, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9826, "text": "TỐT NGHIỆP HỌC VIỆN NGÂN HÀNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9827, "text": "Chuyên ngành: Kinh doanh Quốc tế", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9828, "text": "KINH NGHIỆM LÀM VIỆC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9829, "text": "NGUYỄN ĐÌNH ĐỨC CEI VIETNAM (HTTPS://VIETNAM.CANADA-EDU.ORG/)", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9830, "text": "Cộng tác viên tổ chức sự kiện", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "title"]]}
+{"id": 9831, "text": "Ngày sinh:30/12/1997", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9832, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9833, "text": "0388662212", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9834, "text": "ducnguyendinh.ibc@gmail.co", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "email"]]}
+{"id": 9835, "text": "Địa chỉ: 2309 - CT4A Khu đô", "meta": {}, "annotation_approver": null, "labels": [[11, 30, "address"]]}
+{"id": 9836, "text": "thị Xa La - Hà Đông - Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 34, "address"]]}
+{"id": 9837, "text": "https://www.facebook.com/g", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9838, "text": "ahalacha", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9839, "text": "MỤC TIÊU NGHỀ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9840, "text": "NGHIỆP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9841, "text": "Học hỏi, tích lũy thêm nhiều kiến", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9842, "text": "thức, kinh nghiệm để hoàn thiện", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9843, "text": "bản thân hơn, từ đó mang đến", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9844, "text": "nhiều giá trị cho khách hàng, góp", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9845, "text": "phần giúp công ty phát triển hơn KHEN THƯỞNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9846, "text": "nữa trong tương lai", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9847, "text": "KỸ NĂNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9848, "text": "Tham gia đội hình lọt Top 2 và Top 3 cuộc thi văn nghệ chào", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9849, "text": "mừng ngày nhà giáo Việt Nam 20-11 do Học viện Ngân hàng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9850, "text": "Tin học văn phòng", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9851, "text": "tổ chức trong 2 năm liên tiếp", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9852, "text": "Tiếng Anh", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9853, "text": "SỞ THÍCH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9854, "text": "Ăn uống với bạn bè", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9855, "text": "Âm nhạc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9856, "text": "Chơi cầu lông", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9857, "text": "Cân nặng: 81kg", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9858, "text": "Đọc sách", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9859, "text": "Xem phim", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9860, "text": "Đi du lịch", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9861, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9862, "text": "NGUYỄN MẠNH LINH", "meta": {}, "annotation_approver": null, "labels": [[0, 19, "name"]]}
+{"id": 9863, "text": "02/12/1994", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9864, "text": "Nam", "meta": {}, "annotation_approver": null, "labels": [[0, 3, "sex"]]}
+{"id": 9865, "text": "0965906134", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9866, "text": "manhlinh9416@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 9867, "text": "Số 8 ngõ 64 ngách 64/21đường", "meta": {}, "annotation_approver": null, "labels": [[0, 35, "address"]]}
+{"id": 9868, "text": "Vũ Trọng Phụng, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "address"]]}
+{"id": 9869, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9870, "text": "Nguyễn Minh Trọng", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9871, "text": "Ngày sinh: 16/11/1988", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9872, "text": "Giới tính: Nam", "meta": {}, "annotation_approver": null, "labels": [[14, 17, "sex"]]}
+{"id": 9873, "text": "Điện thoại: 0948242208", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9874, "text": "Email: nguyenminhtrong88@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 34, "email"]]}
+{"id": 9875, "text": "Địa chỉ: 64b, quốc lộ 2, Phú Minh, Sóc Sơn, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 62, "address"]]}
+{"id": 9876, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9877, "text": "Nguyễn Thị Quỳnh Dung Nguyễn Thị Quỳnh Dung", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "name"], [26, 51, "name"]]}
+{"id": 9878, "text": "CƯ NHÂN KẾ TOÁN", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "title"]]}
+{"id": 9879, "text": "06/06/1996", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9880, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9881, "text": "0974.875.132", "meta": {}, "annotation_approver": null, "labels": [[0, 12, "phone"]]}
+{"id": 9882, "text": "thuongthuog850@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 9883, "text": "Phường Lê Lợi, Thành phố", "meta": {}, "annotation_approver": null, "labels": [[0, 33, "address"]]}
+{"id": 9884, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9885, "text": "Vương Thị Phương", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9886, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9887, "text": "Ngày sinh 27/12/1997", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9888, "text": "Giới tính nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 9889, "text": "Điện thoại 01685089510", "meta": {}, "annotation_approver": null, "labels": [[14, 25, "phone"]]}
+{"id": 9890, "text": "Email phuongvt.cie.ulis@gmail.c", "meta": {}, "annotation_approver": null, "labels": [[6, 31, "email"]]}
+{"id": 9891, "text": "om", "meta": {}, "annotation_approver": null, "labels": [[0, 2, "email"]]}
+{"id": 9892, "text": "Địa chỉ Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[10, 19, "address"]]}
+{"id": 9893, "text": "Website https://www.facebook.c", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9894, "text": "om/hattieu.cobe.9421", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9895, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9896, "text": "NGUY ỄN THỊ THANH HUYỀN", "meta": {}, "annotation_approver": null, "labels": [[0, 28, "name"]]}
+{"id": 9897, "text": "Ngày sinh: 08/08/1996", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9898, "text": "Gi ới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[15, 19, "sex"]]}
+{"id": 9899, "text": "ố điện thoại: 0963.024.933", "meta": {}, "annotation_approver": null, "labels": [[19, 31, "phone"]]}
+{"id": 9900, "text": "Email: huyenntt.0896@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 30, "email"]]}
+{"id": 9901, "text": "Địa chỉ: Dương Quảng Hàm, Cầu Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 55, "address"]]}
+{"id": 9902, "text": "– NAY", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9903, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9904, "text": "NGUYỄN PHẠM THANH", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9905, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9906, "text": "0986125503", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9907, "text": "ail.com", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9908, "text": "đường đê Tô Hoàng, quận HBT,", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "address"]]}
+{"id": 9909, "text": "HN", "meta": {}, "annotation_approver": null, "labels": [[0, 2, "address"]]}
+{"id": 9910, "text": "http://fb.com/pham.nguyen.161", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9911, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9912, "text": "TRẦN NGỌC MAI", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 9913, "text": "Địa chỉ: Số 138, đường Trần Bình, phường Mỹ Đình 2, quận Nam Từ Liêm, thành phố Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 112, "address"]]}
+{"id": 9914, "text": "Email: maitn1004@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 26, "email"]]}
+{"id": 9915, "text": "Số điện thoại: 0826 186 788", "meta": {}, "annotation_approver": null, "labels": [[20, 32, "phone"]]}
+{"id": 9916, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9917, "text": "Nguyễn Ngọc Linh Chi", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "name"]]}
+{"id": 9918, "text": "Số 75 Tam Trinh, Hoàng Mai, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 40, "address"]]}
+{"id": 9919, "text": "0399851528  linhchi.hanu1307@gmail.com  facebook.com/chi.nguyenn.904", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"], [13, 39, "email"]]}
+{"id": 9920, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9921, "text": "Đinh Trung Kiên", "meta": {}, "annotation_approver": null, "labels": [[0, 16, "name"]]}
+{"id": 9922, "text": "Truy ền thông Marketing.", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "title"]]}
+{"id": 9923, "text": "Ngày sinh: 13/10/1994", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9924, "text": "Gi ới tính: Nam", "meta": {}, "annotation_approver": null, "labels": [[15, 18, "sex"]]}
+{"id": 9925, "text": "Điện thoại: 0906225397", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9926, "text": "Email: dinhkien.bbc@gmail.com / kiendinh34@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"], [32, 52, "email"]]}
+{"id": 9927, "text": "Địa chỉ: Bách Khoa/Hai Bà Trưng/Ha Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 45, "address"]]}
+{"id": 9928, "text": "Website: https://www.facebook.com/profile.php?", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9929, "text": "id=100004949497417", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9930, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9931, "text": "34 Nguyễn Thị Định", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "address"]]}
+{"id": 9932, "text": "thaokhanhxd@gmai.com", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 9933, "text": "0843122000", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9934, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9935, "text": "19/09/1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9936, "text": "Địa chỉ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9937, "text": "Đặng Thai Mai, Tây Hồ, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 37, "address"]]}
+{"id": 9938, "text": "KẾ HOẠCH 3", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9939, "text": "NĂM SẮP TỚI", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9940, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9941, "text": "Bạch Văn Hoạch", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9942, "text": "Lập Trình Viên .NET", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "title"]]}
+{"id": 9943, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9944, "text": "0961530318", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9945, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 9946, "text": "8/12/1998", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "dob"]]}
+{"id": 9947, "text": "bebichdiep98@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 9948, "text": "0961530318", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9949, "text": "1096 Đường Láng, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 30, "address"]]}
+{"id": 9950, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9951, "text": "Nguyễn Hồng Nhung", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 9952, "text": "Nhân Viên Hành Chính Văn Phòng", "meta": {}, "annotation_approver": null, "labels": [[0, 36, "title"]]}
+{"id": 9953, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9954, "text": "Ngày sinh: 06/08/1997", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9955, "text": "0329262751", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 9956, "text": "nhungcat681997@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 9957, "text": "Tổ 16, Bồ Đề, Long Biên, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 41, "address"]]}
+{"id": 9958, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9959, "text": "NGÔ THỊ NGỌC ÁNH NGÔ THỊ NGỌC ÁNH", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"], [21, 41, "name"]]}
+{"id": 9960, "text": "CONTENT LEADER", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "title"]]}
+{"id": 9961, "text": "11/04/1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 9962, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9963, "text": "01644360157", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "phone"]]}
+{"id": 9964, "text": "ngocanhngo.ftu@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 9965, "text": "Cầu Giấy, Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "address"]]}
+{"id": 9966, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9967, "text": "QUÁCH HƯƠNG GIANG", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 9968, "text": "Nhân Viên Kinh Doanh", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "title"]]}
+{"id": 9969, "text": "MỤC TIÊU NGHỀ NGHIỆP", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9970, "text": "HỌC VẤN", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9971, "text": "TRƯỜNG ĐẠI HỌC THƯƠNG MẠI", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9972, "text": "Họ và tên: Quách Hương Giang", "meta": {}, "annotation_approver": null, "labels": [[14, 34, "name"]]}
+{"id": 9973, "text": "Chuyên ngành: Luật Thương Mại", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9974, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 9975, "text": "Bằng cấp: Đại Học", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9976, "text": "Mail:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9977, "text": "Loại tốt nghiệp: Khá", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9978, "text": "quachhuonggiang.tma@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "email"]]}
+{"id": 9979, "text": "Ngày sinh: 26-08-1996", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 9980, "text": "Điện thoại: 0829260896", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 9981, "text": "Điạ chỉ: Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 20, "address"]]}
+{"id": 9982, "text": "KỸ NĂNG", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9983, "text": "Kỹ năng chính:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9984, "text": "Kỹ năng khác: Tư duy sáng tạo, Làm việc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9985, "text": "nhóm, Học và tự học, Lắng nghe, Tổ chức", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9986, "text": "công việc hiệu quả", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9987, "text": "TIẾNG ANH", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9988, "text": "TIN HỌC", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9989, "text": "Nghe", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9990, "text": "Nói", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9991, "text": "Đọc", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9992, "text": "Viết", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9993, "text": "Vieclam24h.vn", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9994, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9995, "text": "Nguyễn Thị Hồng Hoa", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "name"]]}
+{"id": 9996, "text": "THIẾT KẾ ĐỒ HỌA 2D", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "title"]]}
+{"id": 9997, "text": "Thông tin liên hệ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 9998, "text": "Ngày sinh 04/03/1999", "meta": {}, "annotation_approver": null, "labels": [[11, 21, "dob"]]}
+{"id": 9999, "text": "Giới tính Nữ", "meta": {}, "annotation_approver": null, "labels": [[13, 17, "sex"]]}
+{"id": 10000, "text": "Điện thoại 0943856442", "meta": {}, "annotation_approver": null, "labels": [[14, 24, "phone"]]}
+{"id": 10001, "text": "Email HoaNTHM04096@arena.e", "meta": {}, "annotation_approver": null, "labels": [[6, 26, "email"]]}
+{"id": 10002, "text": "Địa chỉ Nhà A23 - Khu tập thể", "meta": {}, "annotation_approver": null, "labels": [[10, 36, "address"]]}
+{"id": 10003, "text": "Nghĩa Tân, quận Cầu", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "address"]]}
+{"id": 10004, "text": "Giấy, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 17, "address"]]}
+{"id": 10005, "text": "Website https://www.facebook.c", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10006, "text": "om/profile.php?", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10007, "text": "id=100014252778264 41", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10008, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10009, "text": "Thiết Kế Đồ Họa", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10010, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10011, "text": "Nguyễn Thị Phương", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "name"]]}
+{"id": 10012, "text": "“Gà chưa gáy thì", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10013, "text": "trời chưa sáng”", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10014, "text": "06/11/1999", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 10015, "text": "Số nhà 150, Ngõ 318", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "address"]]}
+{"id": 10016, "text": "Đê La Thành", "meta": {}, "annotation_approver": null, "labels": [[0, 13, "address"]]}
+{"id": 10017, "text": "Ntphuonghd99@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 22, "email"]]}
+{"id": 10018, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10019, "text": "NGUYỄN THỊ HẰNG", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 10020, "text": "ỨNG TUYỂN VỊ TRÍ : CTV Nội dung Partime", "meta": {}, "annotation_approver": null, "labels": [[25, 47, "title"]]}
+{"id": 10021, "text": "24/09/2000", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 10022, "text": "Nữ", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "sex"]]}
+{"id": 10023, "text": "0945776928", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 10024, "text": "hangnttc.ibc57@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 24, "email"]]}
+{"id": 10025, "text": "Ngõ 1194 Đường Láng, Đống Đa, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 46, "address"]]}
+{"id": 10026, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10027, "text": "ĐẶNG PHƯƠNG NGỌC", "meta": {}, "annotation_approver": null, "labels": [[0, 21, "name"]]}
+{"id": 10028, "text": "Địa chỉ: 12 Lương Khánh Thiện, quận Hoàng Mai, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 66, "address"]]}
+{"id": 10029, "text": "Ngày sinh: 21/04/1996 | Số điện thoại: 0943299174", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"], [45, 55, "phone"]]}
+{"id": 10030, "text": "Email: ngocdang1123@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"]]}
+{"id": 10031, "text": "Vị trí ứng tuyển:", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10032, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10033, "text": "SALES – ACCOUNT MANAGER", "meta": {}, "annotation_approver": null, "labels": [[0, 23, "title"]]}
+{"id": 10034, "text": "CONTACT DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10035, "text": "Address", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10036, "text": "No. 49B, 168/1 Hao Nam st., O", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "address"]]}
+{"id": 10037, "text": "Cho Dua w., Dong Da dist., Hanoi", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "address"]]}
+{"id": 10038, "text": "Mobile", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10039, "text": "+8489 669 0809", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "phone"]]}
+{"id": 10040, "text": "E-mail", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10041, "text": ": 2017 – 2018 (a year)", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10042, "text": "valentineginnie@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "email"]]}
+{"id": 10043, "text": "Birthday", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10044, "text": "08 – 09 – 1989", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "dob"]]}
+{"id": 10045, "text": "CONTACT DETAILS", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10046, "text": "Address", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10047, "text": "No. 49B, 168/1 Hao Nam st., O", "meta": {}, "annotation_approver": null, "labels": [[0, 29, "address"]]}
+{"id": 10048, "text": "Cho Dua w., Dong Da dist., Hanoi", "meta": {}, "annotation_approver": null, "labels": [[0, 32, "address"]]}
+{"id": 10049, "text": "Mobile", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10050, "text": "(089) 669 0809", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "phone"]]}
+{"id": 10051, "text": "E-mail", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10052, "text": "valentineginnie@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[0, 25, "email"]]}
+{"id": 10053, "text": "Birthday", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10054, "text": "08 – 09 – 1989", "meta": {}, "annotation_approver": null, "labels": [[0, 14, "dob"]]}
+{"id": 10055, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10056, "text": "NGUYỄN DIỆU LINH", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "name"]]}
+{"id": 10057, "text": "Ngày sinh: 28/11/1998", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 10058, "text": "Giới tính: Nữ", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"]]}
+{"id": 10059, "text": "Điện thoại: 0375512128", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 10060, "text": "Email: linhlinhs123@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"]]}
+{"id": 10061, "text": "Địa chỉ: Phường Thụy Khuê, Q. Tây Hồ, Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[11, 57, "address"]]}
+{"id": 10062, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10063, "text": "Giới tính: Nam | Ngày sinh: 30/11/1987", "meta": {}, "annotation_approver": null, "labels": [[14, 18, "sex"], [32, 42, "dob"]]}
+{"id": 10064, "text": "Email: buidinhthihn@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 29, "email"]]}
+{"id": 10065, "text": "Điện thoại: 0969552229", "meta": {}, "annotation_approver": null, "labels": [[15, 25, "phone"]]}
+{"id": 10066, "text": "Địa chỉ hiện tại: 291a, Âu cơ, Tây hồ, Hà nội", "meta": {}, "annotation_approver": null, "labels": [[23, 58, "address"]]}
+{"id": 10067, "text": "Cấp bậc hiện tại: Chuyên viên - Nhân viên Cấp bậc mong muốn: Chuyên viên - Nhân viên", "meta": {}, "annotation_approver": null, "labels": [[25, 52, "title"]]}
+{"id": 10068, "text": "Địa điểm mong muốn: Hà Nội", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10069, "text": "Ngành nghề mong muốn: Thiết kế-Mỹ thuật, Thiết kế đồ", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10070, "text": "hoạ web", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10071, "text": "Giới tính: Nam", "meta": {}, "annotation_approver": null, "labels": [[14, 17, "sex"]]}
+{"id": 10072, "text": "Hôn nhân: Độc thân", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10073, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10074, "text": "ĐỒNG THƯ", "meta": {}, "annotation_approver": null, "labels": [[0, 11, "name"]]}
+{"id": 10075, "text": "Địa chỉ: Đống Đa, HN. Email: dongthu.dt.ftu@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[11, 24, "address"], [33, 57, "email"]]}
+{"id": 10076, "text": "SĐT: 0971 870 327", "meta": {}, "annotation_approver": null, "labels": [[5, 17, "phone"]]}
+{"id": 10077, "text": "Facebook: Đồng Thư", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10078, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10079, "text": "Ngõ 79 Cầu Giấy , Hà", "meta": {}, "annotation_approver": null, "labels": [[0, 26, "address"]]}
+{"id": 10080, "text": "Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 5, "address"]]}
+{"id": 10081, "text": "dohoangloi0702@gmail", "meta": {}, "annotation_approver": null, "labels": [[0, 20, "email"]]}
+{"id": 10082, "text": ".com", "meta": {}, "annotation_approver": null, "labels": [[0, 4, "email"]]}
+{"id": 10083, "text": "0963407975", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "phone"]]}
+{"id": 10084, "text": "Hà Nội", "meta": {}, "annotation_approver": null, "labels": [[0, 9, "address"]]}
+{"id": 10085, "text": "07/02/1995", "meta": {}, "annotation_approver": null, "labels": [[0, 10, "dob"]]}
+{"id": 10086, "text": "https://www.facebook.", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10087, "text": "VIMENTOR.COM", "meta": {}, "annotation_approver": null, "labels": []}
+{"id": 10088, "text": "Vị trí ứng tuyển: Kế toán", "meta": {}, "annotation_approver": null, "labels": [[24, 34, "title"]]}
+{"id": 10089, "text": "Họ và tên: ĐỖ ÁNH TUYẾT", "meta": {}, "annotation_approver": null, "labels": [[14, 31, "name"]]}
+{"id": 10090, "text": "Ngày sinh: 02/07/1995", "meta": {}, "annotation_approver": null, "labels": [[12, 22, "dob"]]}
+{"id": 10091, "text": "Hộ khẩu thường trú: Số 370,Tổ 12, Hoàng Văn", "meta": {}, "annotation_approver": null, "labels": [[28, 57, "address"]]}
+{"id": 10092, "text": "Thụ, Hoàng Mai, Hà Nội.", "meta": {}, "annotation_approver": null, "labels": [[0, 27, "address"]]}
+{"id": 10093, "text": "SĐT: 0985056508", "meta": {}, "annotation_approver": null, "labels": [[5, 15, "phone"]]}
+{"id": 10094, "text": "Email: Anhtuyet020795@gmail.com", "meta": {}, "annotation_approver": null, "labels": [[7, 31, "email"]]}
