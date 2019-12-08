@@ -42,7 +42,7 @@ if __name__ == '__main__':
                    ((en_info_model, en_info_params), (vn_info_model, vn_info_params)),
                    ((en_edu_model, en_edu_params),(vn_edu_model, vn_edu_params)),
                    ((en_exp_model, en_exp_params),(vn_exp_model, vn_exp_params)),
-                   "test/HR_Management_Operation_Management_Administration_office_1572835027.pdf")
+                   "test/AI_Researcher_Data_Analyst_1572093899.pdf")
 
     print(tag['type'])
     del tag['type']

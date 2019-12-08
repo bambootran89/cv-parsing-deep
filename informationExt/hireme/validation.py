@@ -5,7 +5,7 @@ import unicodedata
 
 
 def date_parsing(value, end=None, get_text = False):
-    value = unicodedata.normalize("NFD",value).split(" ")
+    value = unicodedata.normalize("NFD"," %s " % value).split(" ")
     end_date = ""
     start_date = ""
     left_end = ""
@@ -44,8 +44,6 @@ def date_parsing(value, end=None, get_text = False):
             else:
                 end_date = end.strftime("%d/%m/%Y")
 
-
-
     if start_date == end_date:
         end_date = ""
 
@@ -61,7 +59,7 @@ def date_parsing(value, end=None, get_text = False):
 
 
 if __name__ == '__main__':
-    print(date_parsing("April 2019 - 21/10/2019 YGAME.VN", get_text=True))
+    print(date_parsing("23 8 1990", get_text=False))
 
 
 
