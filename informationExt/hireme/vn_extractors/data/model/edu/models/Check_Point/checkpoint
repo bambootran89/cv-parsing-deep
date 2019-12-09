@@ -1,1 +1,6 @@
-model_checkpoint_path: "model_the_best.ckpt-4208"
+model_checkpoint_path: "model_the_end.ckpt-5700"
+all_model_checkpoint_paths: "model_the_best.ckpt-4522"
+all_model_checkpoint_paths: "model_the_best.ckpt-4864"
+all_model_checkpoint_paths: "model_the_best.ckpt-4883"
+all_model_checkpoint_paths: "model_the_best.ckpt-5244"
+all_model_checkpoint_paths: "model_the_end.ckpt-5700"
