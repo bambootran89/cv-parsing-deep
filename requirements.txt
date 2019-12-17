@@ -20,3 +20,5 @@ beautifulsoup4==4.8.1
 python_dateutil==2.8.0
 sip==5.0.0
 scikit_learn==0.21.3
+pymagnitude==0.1.120
+python-levenshtein==0.12.0
