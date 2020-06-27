@@ -1,4 +1,4 @@
-certifi==2019.3.9
+=certifi==2019.3.9
 cffi==1.11.5
 chardet==3.0.4
 click==6.7
@@ -25,4 +25,4 @@ torchtext==0.2.3
 torchvision==0.2.1
 unicode==2.6
 embeddings==0.0.4
-pymagnitude=0.1.143
+pymagnitude==0.1.143
