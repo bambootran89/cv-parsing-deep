@@ -10,7 +10,7 @@ normal_x = 650
 normal_y = 850
 OFFSET_SIZE = 17
 
-
+# verified
 def get_textline(a_l, page_size, pass_result={}, offset=0, count=0, drop_threshold=2, boxes =[], name=None):
     off = 0
     tag_classes = []

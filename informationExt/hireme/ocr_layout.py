@@ -43,8 +43,7 @@ def pdftotext_converter(inputfile):
     return pages, page_size
 
 
-def pdftohtml_converter(inputfile):
-
+def pdftohtml_converter(inputfile): # verified
     pages = []
     page_size = []
     try:
@@ -53,7 +52,7 @@ def pdftohtml_converter(inputfile):
         pdf = None
         print(e)
 
-    subpro = subprocess.Popen(['pdftohtml', '-xml', "-fontfullname","-i", inputfile],
+    subpro = subprocess.Popen(['pdftohtml', '-xml', "-fontfullname","-nodrm", "-i", inputfile],
                                   stdout=subprocess.PIPE,
                                   stderr=subprocess.STDOUT)
     stdout, stderr = subpro.communicate()

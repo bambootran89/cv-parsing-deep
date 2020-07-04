@@ -5,6 +5,8 @@ from functools import cmp_to_key
 from sklearn.metrics.pairwise import manhattan_distances
 import numpy as np
 import re
+import copy
+from Levenshtein import ratio
 from gensim.parsing.preprocessing import strip_non_alphanum, strip_punctuation, \
     strip_multiple_whitespaces, split_alphanum, strip_tags
 
@@ -61,7 +63,8 @@ def __cmp_func(a, b):
         return 0
 
 
-def get_limit_box(cv):
+
+def get_limit_box(cv): # confirmed
     boxes = dict()
     set_of_lines = set()
 
@@ -77,8 +80,10 @@ def get_limit_box(cv):
             l_i = sorted_index[i]
 
             if conf[l_i] < settings[tag['name']] and tag['line'][l_i] in set_of_lines:
+
                 continue
             if tag['name'] == 'tag_info' and loc[i][0] > 2500:
+
                 continue
 
             if i == 0:
@@ -135,6 +140,8 @@ def get_limit_box(cv):
 
 
 def is_in_box(loc, box, offset=0):
+    if len(box) == 0:
+        return False
     if (max(0, box[0] - offset) <= loc[0] <= box[-2] + offset) \
             and (max(0, box[1] - offset) <= loc[1] <= box[-1] + offset):
         return True
@@ -191,10 +198,27 @@ def join_text(tag, is_sorted=False):
         return outputs
 
 
-def rules(json_input, predicted):
+def rule_check_tag(tag, value):
+    if tag == 'tag_info':
+        for w in ['email', 'phone', 'gender', 'name', 'mobile']:
+            if w in value.lower():
+                return True
+    if tag == 'tag_edu':
+        for w in ['University', 'GPA', 'Major', 'Academy', 'Degree', 'MSc', 'BSc', "Phd", "B.S", "M.S"]:
+            if w in value:
+                return True
+    if tag == 'tag_exp':
+        for w in ['Company', 'LTD', 'Position', 'Project', 'Junior', 'Developer', 'Engineer', 'startup', 'Commercial', 'Roles', 'duties']:
+            if w in value:
+                return True
 
+    return False
+
+
+def rules(json_input, predicted):
     cv = []
-    for tag in ['tag_info', 'tag_edu', 'tag_skill', 'tag_exp']:
+    tags_name = ['tag_info', 'tag_edu', 'tag_skill', 'tag_exp']
+    for tag in tags_name:
         for p in predicted:
             if p['name'] == tag:
                 cv.append(p)
@@ -217,7 +241,8 @@ def rules(json_input, predicted):
     result = {}
     ls = []
     accepted_lines =  []
-    for tag in boxes:
+
+    for tag in tags_name:
         rs = []
         vs = []
         cons = []
@@ -233,16 +258,16 @@ def rules(json_input, predicted):
                         ls_inside += [item['line'][i]]
 
         accepted_lines+=ls_inside
-        if len(cons) <= ENALBE_RULE_THRESHOLD[tag]:
-            rs = []
-            vs = []
-            cons = []
+        if True: # len(cons) <= ENALBE_RULE_THRESHOLD[tag]:
+            # rs = []
+            # vs = []
+            # cons = []
             offset = 20
             ls_inside = set()
             for i in range(len(values)):
-                if is_in_box(rects[i], boxes[tag], offset=offset) \
+                if (is_in_box(rects[i], boxes.get(tag, []), offset=offset) \
                         and (lines[i] not in ls_inside) \
-                        and graphcnn_confidences[i] > settings[tag]:
+                        and graphcnn_confidences[i] > settings[tag]) or rule_check_tag(tag, values[i]):
                     vs.append(values[i])
                     rs.append(rects[i])
                     ls.append(lines[i])
@@ -253,13 +278,19 @@ def rules(json_input, predicted):
         result[tag] = []
         for i in sorted_index:
             result[tag].append([vs[i], rs[i], cons[i]])
+
+
+    if len(rects) == 0:
+        return {}
     iqr_score_high = np.percentile([r[2] - r[0] for r in rects], [75 ,25])[0]
     add_info = [(values[i], rects[i], graphcnn_confidences[i]) for i in range(len(values))
                             if (lines[i] not in accepted_lines) and (rects[i][2] - rects[i][0] > iqr_score_high)] + result.get('tag_info', [])
+
     if len(add_info)>0:
         add_info[0] = ("%s %s" % ("name", add_info[0][0]),add_info[0][1], add_info[0][2] )
         result['tag_info'] = add_info
     output = {}
+
     for tag in result:
         if len(result[tag]) == 0:
             continue
